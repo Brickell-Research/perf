@@ -81,6 +81,7 @@
     vpn_gateway_slo_param_8: 139,
     vpn_gateway_slo_param_9: 13
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_vpn_gateway_slo_6":
   Guarantees 95.55% over 90d window as measured by "vpn_gateway_slo" with: {
@@ -151,6 +152,7 @@
     vpn_gateway_slo_param_8: 187,
     vpn_gateway_slo_param_9: 71
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_vpn_gateway_slo_11":
   Guarantees 99.24% over 7d window as measured by "vpn_gateway_slo" with: {
@@ -179,6 +181,7 @@
     vpn_gateway_slo_param_8: 444,
     vpn_gateway_slo_param_9: 91
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_vpn_gateway_slo_13":
   Guarantees 99.02% over 90d window as measured by "vpn_gateway_slo" with: {

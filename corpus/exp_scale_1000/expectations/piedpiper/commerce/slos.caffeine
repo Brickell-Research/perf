@@ -7,6 +7,7 @@
     billing_slo_param_4: 49.05,
     billing_slo_param_5: 17.83
   }
+  Escalates to "@slack-commerce_4_16-oncall", "@pagerduty-commerce_4_16"
 
 "commerce_4_16_billing_slo_1":
   Guarantees 98.53% over 7d window as measured by "billing_slo" with: {
@@ -102,6 +103,7 @@
     analytics_slo_param_4: 1.85,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-commerce_4_16-oncall"
 
 "commerce_4_16_orders_slo_0":
   Guarantees 95.17% over 30d window as measured by "orders_slo" with: {
@@ -137,3 +139,4 @@
     req_0_field_1: false,
     req_0_field_2: 32.88
   }
+  Escalates to "@slack-commerce_4_16-oncall", "@pagerduty-commerce_4_16"

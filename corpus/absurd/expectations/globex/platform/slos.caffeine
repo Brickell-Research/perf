@@ -16,6 +16,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_cache_slo_1":
   Guarantees 95.7% over 7d window as measured by "cache_slo" with: {
@@ -54,6 +55,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_3":
   Guarantees 95.12% over 90d window as measured by "cache_slo" with: {
@@ -92,6 +94,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_cache_slo_5":
   Guarantees 99.22% over 7d window as measured by "cache_slo" with: {
@@ -111,6 +114,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_6":
   Guarantees 97.64% over 7d window as measured by "cache_slo" with: {
@@ -168,6 +172,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_9":
   Guarantees 98.22% over 90d window as measured by "cache_slo" with: {
@@ -225,6 +230,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_12":
   Guarantees 96.72% over 7d window as measured by "cache_slo" with: {
@@ -301,6 +307,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_cache_slo_16":
   Guarantees 97.5% over 7d window as measured by "cache_slo" with: {
@@ -320,6 +327,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_17":
   Guarantees 97.09% over 30d window as measured by "cache_slo" with: {
@@ -396,6 +404,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_cache_slo_21":
   Guarantees 97.31% over 30d window as measured by "cache_slo" with: {

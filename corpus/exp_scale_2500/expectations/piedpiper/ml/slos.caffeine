@@ -59,6 +59,7 @@
     req_0_field_1: true,
     req_0_field_2: 29.83
   }
+  Escalates to "@slack-ml_4_12-oncall", "@pagerduty-ml_4_12"
 
 "ml_4_12_messaging_slo_1":
   Guarantees 97.3% over 90d window as measured by "messaging_slo" with: {
@@ -121,6 +122,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "lczvbmsmvvcevyz"
   }
+  Escalates to "@slack-ml_4_12-oncall"
 
 "ml_12_12_messaging_slo_0":
   Guarantees 97.21% over 7d window as measured by "messaging_slo" with: {
@@ -169,6 +171,7 @@
     req_0_field_1: true,
     req_0_field_2: 22.5
   }
+  Escalates to "@slack-ml_12_12-oncall"
 
 "ml_12_12_auth_slo_0":
   Guarantees 95.89% over 30d window as measured by "auth_slo" with: {
@@ -197,6 +200,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "cxeoaikoim"
   }
+  Escalates to "@slack-ml_12_12-oncall"
 
 "ml_12_12_search_slo_1":
   Guarantees 96.85% over 90d window as measured by "search_slo" with: {
@@ -207,6 +211,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "mthngtwxixp"
   }
+  Escalates to "@slack-ml_12_12-oncall", "@pagerduty-ml_12_12"
 
 "ml_12_12_search_slo_2":
   Guarantees 96.82% over 30d window as measured by "search_slo" with: {
@@ -217,6 +222,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "asunydpxknk"
   }
+  Escalates to "@slack-ml_12_12-oncall", "@pagerduty-ml_12_12"
 
 "ml_12_12_search_slo_3":
   Guarantees 96.29% over 7d window as measured by "search_slo" with: {
@@ -227,6 +233,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "qttuoxscxlzck"
   }
+  Escalates to "@slack-ml_12_12-oncall", "@pagerduty-ml_12_12"
 
 "ml_12_12_orders_slo_0":
   Guarantees 95.86% over 30d window as measured by "orders_slo" with: {
@@ -279,6 +286,7 @@
     monitoring_slo_param_5: 20.09,
     monitoring_slo_param_6: 32.46
   }
+  Escalates to "@slack-ml_12_12-oncall", "@pagerduty-ml_12_12"
 
 "ml_12_12_monitoring_slo_4":
   Guarantees 96.36% over 7d window as measured by "monitoring_slo" with: {

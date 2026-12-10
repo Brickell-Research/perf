@@ -27,6 +27,7 @@
     notifications_slo_param_4: 84.96,
     notifications_slo_param_5: 65.36
   }
+  Escalates to "@slack-sre_4_11-oncall", "@pagerduty-sre_4_11"
 
 "sre_4_11_monitoring_slo_0":
   Guarantees 95.68% over 30d window as measured by "monitoring_slo" with: {
@@ -60,6 +61,7 @@
     monitoring_slo_param_5: 33.52,
     monitoring_slo_param_6: 20.39
   }
+  Escalates to "@slack-sre_4_11-oncall"
 
 "sre_4_11_orders_slo_0":
   Guarantees 98.14% over 90d window as measured by "orders_slo" with: {
@@ -101,6 +103,7 @@
     orders_slo_param_2: 241,
     orders_slo_param_3: "rmxygmgjroulm"
   }
+  Escalates to "@slack-sre_12_11-oncall", "@pagerduty-sre_12_11"
 
 "sre_12_11_orders_slo_2":
   Guarantees 99.33% over 30d window as measured by "orders_slo" with: {
@@ -254,6 +257,7 @@
     orders_slo_param_2: 411,
     orders_slo_param_3: "oqbxsg"
   }
+  Escalates to "@slack-sre_20_11-oncall", "@pagerduty-sre_20_11"
 
 "sre_20_11_orders_slo_4":
   Guarantees 96.34% over 7d window as measured by "orders_slo" with: {
@@ -282,6 +286,7 @@
     analytics_slo_param_4: 51.53,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-sre_20_11-oncall", "@pagerduty-sre_20_11"
 
 "sre_20_11_messaging_slo_0":
   Guarantees 96.54% over 30d window as measured by "messaging_slo" with: {
@@ -294,6 +299,7 @@
     req_0_field_1: false,
     req_0_field_2: 80.03
   }
+  Escalates to "@slack-sre_20_11-oncall"
 
 "sre_20_11_billing_slo_0":
   Guarantees 95.48% over 90d window as measured by "billing_slo" with: {
@@ -314,6 +320,7 @@
     billing_slo_param_4: 31.22,
     billing_slo_param_5: 96.39
   }
+  Escalates to "@slack-sre_20_11-oncall", "@pagerduty-sre_20_11"
 
 "sre_20_11_billing_slo_2":
   Guarantees 98.22% over 90d window as measured by "billing_slo" with: {
@@ -364,6 +371,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "eeyereyinyued"
   }
+  Escalates to "@slack-sre_20_11-oncall"
 
 "sre_20_11_search_slo_2":
   Guarantees 97.3% over 90d window as measured by "search_slo" with: {
@@ -384,3 +392,4 @@
     search_slo_param_4: "archived",
     req_1_field_0: "qcclfkbd"
   }
+  Escalates to "@slack-sre_20_11-oncall", "@pagerduty-sre_20_11"

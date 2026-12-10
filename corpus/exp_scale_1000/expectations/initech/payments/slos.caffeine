@@ -73,6 +73,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 62.34
   }
+  Escalates to "@slack-payments_2_1-oncall", "@pagerduty-payments_2_1"
 
 "payments_2_1_scheduler_slo_0":
   Guarantees 96.51% over 7d window as measured by "scheduler_slo" with: {
@@ -84,6 +85,7 @@
     req_0_field_1: false,
     req_0_field_2: 45.46
   }
+  Escalates to "@slack-payments_2_1-oncall"
 
 "payments_2_1_scheduler_slo_1":
   Guarantees 98.66% over 30d window as measured by "scheduler_slo" with: {
@@ -95,6 +97,7 @@
     req_0_field_1: true,
     req_0_field_2: 7.33
   }
+  Escalates to "@slack-payments_2_1-oncall"
 
 "payments_2_1_scheduler_slo_2":
   Guarantees 97.52% over 90d window as measured by "scheduler_slo" with: {
@@ -106,6 +109,7 @@
     req_0_field_1: true,
     req_0_field_2: 38.92
   }
+  Escalates to "@slack-payments_2_1-oncall", "@pagerduty-payments_2_1"
 
 "payments_2_1_scheduler_slo_3":
   Guarantees 98.52% over 30d window as measured by "scheduler_slo" with: {

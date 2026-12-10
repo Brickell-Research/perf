@@ -27,6 +27,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_2":
   Guarantees 95.95% over 7d window as measured by "scheduler_slo" with: {
@@ -147,6 +148,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_10":
   Guarantees 97.89% over 30d window as measured by "scheduler_slo" with: {
@@ -162,6 +164,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_11":
   Guarantees 98.54% over 90d window as measured by "scheduler_slo" with: {
@@ -192,6 +195,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_13":
   Guarantees 96.2% over 7d window as measured by "scheduler_slo" with: {
@@ -207,6 +211,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_scheduler_slo_14":
   Guarantees 99.08% over 30d window as measured by "scheduler_slo" with: {
@@ -222,6 +227,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_15":
   Guarantees 98.3% over 30d window as measured by "scheduler_slo" with: {
@@ -237,6 +243,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_16":
   Guarantees 95.84% over 7d window as measured by "scheduler_slo" with: {
@@ -297,6 +304,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_20":
   Guarantees 97.23% over 7d window as measured by "scheduler_slo" with: {
@@ -342,6 +350,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_scheduler_slo_23":
   Guarantees 95.04% over 30d window as measured by "scheduler_slo" with: {
@@ -372,3 +381,4 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"

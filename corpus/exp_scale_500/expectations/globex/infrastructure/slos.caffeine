@@ -21,6 +21,7 @@
     gateway_slo_param_6: 26.77,
     req_1_field_0: "jhbdt"
   }
+  Escalates to "@slack-infrastructure_1_3-oncall", "@pagerduty-infrastructure_1_3"
 
 "infrastructure_1_3_gateway_slo_2":
   Guarantees 96.33% over 30d window as measured by "gateway_slo" with: {
@@ -45,6 +46,7 @@
     gateway_slo_param_6: 44.85,
     req_1_field_0: "lrozrotztt"
   }
+  Escalates to "@slack-infrastructure_1_3-oncall", "@pagerduty-infrastructure_1_3"
 
 "infrastructure_1_3_checkout_slo_0":
   Guarantees 98.28% over 7d window as measured by "checkout_slo" with: {
@@ -147,6 +149,7 @@
     auth_slo_param_3: { key_0: 8861, key_1: 8444 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-infrastructure_1_3-oncall", "@pagerduty-infrastructure_1_3"
 
 "infrastructure_1_3_auth_slo_2":
   Guarantees 95.84% over 7d window as measured by "auth_slo" with: {

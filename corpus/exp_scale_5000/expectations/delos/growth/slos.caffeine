@@ -42,6 +42,7 @@
     req_0_field_1: false,
     req_0_field_2: 67.31
   }
+  Escalates to "@slack-growth_6_2-oncall", "@pagerduty-growth_6_2"
 
 "growth_6_2_gateway_slo_0":
   Guarantees 98.72% over 30d window as measured by "gateway_slo" with: {
@@ -123,6 +124,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "lfjyhjvvq"
   }
+  Escalates to "@slack-growth_14_2-oncall"
 
 "growth_14_2_profiles_slo_4":
   Guarantees 96.79% over 7d window as measured by "profiles_slo" with: {
@@ -176,6 +178,7 @@
     gateway_slo_param_6: 78.17,
     req_1_field_0: "uaovzkvaf"
   }
+  Escalates to "@slack-growth_22_2-oncall", "@pagerduty-growth_22_2"
 
 "growth_22_2_gateway_slo_1":
   Guarantees 98.68% over 90d window as measured by "gateway_slo" with: {
@@ -188,6 +191,7 @@
     gateway_slo_param_6: 24.76,
     req_1_field_0: "vrhcb"
   }
+  Escalates to "@slack-growth_22_2-oncall", "@pagerduty-growth_22_2"
 
 "growth_22_2_messaging_slo_0":
   Guarantees 99.97% over 30d window as measured by "messaging_slo" with: {
@@ -200,6 +204,7 @@
     req_0_field_1: true,
     req_0_field_2: 31.31
   }
+  Escalates to "@slack-growth_22_2-oncall", "@pagerduty-growth_22_2"
 
 "growth_22_2_messaging_slo_1":
   Guarantees 98.31% over 7d window as measured by "messaging_slo" with: {

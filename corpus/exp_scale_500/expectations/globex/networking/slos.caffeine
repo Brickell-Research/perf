@@ -36,6 +36,7 @@
     inventory_slo_param_7: 53.43,
     req_1_field_0: "qelznb"
   }
+  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
 
 "networking_1_19_inventory_slo_3":
   Guarantees 98.68% over 7d window as measured by "inventory_slo" with: {
@@ -49,6 +50,7 @@
     inventory_slo_param_7: 32.49,
     req_1_field_0: "lriakpcakohy"
   }
+  Escalates to "@slack-networking_1_19-oncall"
 
 "networking_1_19_catalog_slo_0":
   Guarantees 97.05% over 30d window as measured by "catalog_slo" with: {
@@ -69,6 +71,7 @@
     catalog_slo_param_4: 60.75,
     catalog_slo_param_5: 21.88
   }
+  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
 
 "networking_1_19_checkout_slo_0":
   Guarantees 96.57% over 30d window as measured by "checkout_slo" with: {
@@ -78,6 +81,7 @@
     checkout_slo_param_3: 73.65,
     req_2_field_0: "dlxhruvbcir"
   }
+  Escalates to "@slack-networking_1_19-oncall"
 
 "networking_1_19_checkout_slo_1":
   Guarantees 97.55% over 30d window as measured by "checkout_slo" with: {
@@ -105,6 +109,7 @@
     auth_slo_param_3: { key_0: 580, key_1: 5560 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
 
 "networking_1_19_auth_slo_2":
   Guarantees 99.44% over 30d window as measured by "auth_slo" with: {
@@ -114,6 +119,7 @@
     auth_slo_param_3: { key_0: 7325, key_1: 5931, key_2: 1297 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
 
 "networking_1_19_auth_slo_3":
   Guarantees 95.63% over 7d window as measured by "auth_slo" with: {
@@ -132,6 +138,7 @@
     auth_slo_param_3: { key_0: 6746, key_1: 2575, key_2: 7858 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
 
 "networking_1_19_gateway_slo_0":
   Guarantees 96.31% over 30d window as measured by "gateway_slo" with: {

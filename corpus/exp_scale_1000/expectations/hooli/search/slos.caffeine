@@ -35,6 +35,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 17.83
   }
+  Escalates to "@slack-search_3_13-oncall", "@pagerduty-search_3_13"
 
 "search_3_13_recommendations_slo_3":
   Guarantees 98.0% over 30d window as measured by "recommendations_slo" with: {
@@ -45,6 +46,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 55.28
   }
+  Escalates to "@slack-search_3_13-oncall", "@pagerduty-search_3_13"
 
 "search_3_13_profiles_slo_0":
   Guarantees 98.43% over 30d window as measured by "profiles_slo" with: {
@@ -67,6 +69,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "rajdpc"
   }
+  Escalates to "@slack-search_3_13-oncall"
 
 "search_3_13_profiles_slo_2":
   Guarantees 98.14% over 7d window as measured by "profiles_slo" with: {
@@ -89,6 +92,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "rbqqclbhnuasn"
   }
+  Escalates to "@slack-search_3_13-oncall"
 
 "search_3_13_messaging_slo_0":
   Guarantees 96.88% over 90d window as measured by "messaging_slo" with: {
@@ -101,6 +105,7 @@
     req_0_field_1: true,
     req_0_field_2: 44.52
   }
+  Escalates to "@slack-search_3_13-oncall"
 
 "search_3_13_messaging_slo_1":
   Guarantees 95.24% over 90d window as measured by "messaging_slo" with: {
@@ -125,6 +130,7 @@
     req_0_field_1: false,
     req_0_field_2: 38.12
   }
+  Escalates to "@slack-search_3_13-oncall"
 
 "search_3_13_search_slo_0":
   Guarantees 98.13% over 30d window as measured by "search_slo" with: {
@@ -175,3 +181,4 @@
     search_slo_param_4: "active",
     req_1_field_0: "sgutjrcdf"
   }
+  Escalates to "@slack-search_3_13-oncall", "@pagerduty-search_3_13"

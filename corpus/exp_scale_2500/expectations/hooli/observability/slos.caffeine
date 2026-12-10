@@ -15,6 +15,7 @@
     checkout_slo_param_3: 53.4,
     req_2_field_0: "thqmzygzyjdt"
   }
+  Escalates to "@slack-observability_3_18-oncall"
 
 "observability_3_18_shipping_slo_0":
   Guarantees 97.82% over 7d window as measured by "shipping_slo" with: {
@@ -39,6 +40,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "ulncxehleq"
   }
+  Escalates to "@slack-observability_3_18-oncall", "@pagerduty-observability_3_18"
 
 "observability_11_18_inventory_slo_0":
   Guarantees 95.12% over 30d window as measured by "inventory_slo" with: {

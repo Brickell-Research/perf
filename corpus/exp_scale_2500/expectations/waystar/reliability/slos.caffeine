@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 32.27
   }
+  Escalates to "@slack-reliability_5_9-oncall"
 
 "reliability_5_9_notifications_slo_0":
   Guarantees 95.38% over 30d window as measured by "notifications_slo" with: {
@@ -27,6 +28,7 @@
     notifications_slo_param_4: 13.39,
     notifications_slo_param_5: 86.75
   }
+  Escalates to "@slack-reliability_5_9-oncall", "@pagerduty-reliability_5_9"
 
 "reliability_13_9_payments_slo_0":
   Guarantees 95.32% over 7d window as measured by "payments_slo" with: {
@@ -47,6 +49,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 6227
   }
+  Escalates to "@slack-reliability_13_9-oncall", "@pagerduty-reliability_13_9"
 
 "reliability_13_9_payments_slo_2":
   Guarantees 98.61% over 7d window as measured by "payments_slo" with: {
@@ -67,6 +70,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 9931
   }
+  Escalates to "@slack-reliability_13_9-oncall", "@pagerduty-reliability_13_9"
 
 "reliability_13_9_payments_slo_4":
   Guarantees 98.96% over 30d window as measured by "payments_slo" with: {
@@ -77,6 +81,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 4624
   }
+  Escalates to "@slack-reliability_13_9-oncall", "@pagerduty-reliability_13_9"
 
 "reliability_13_9_gateway_slo_0":
   Guarantees 95.93% over 30d window as measured by "gateway_slo" with: {
@@ -113,6 +118,7 @@
     gateway_slo_param_6: 32.87,
     req_1_field_0: "polxraec"
   }
+  Escalates to "@slack-reliability_13_9-oncall", "@pagerduty-reliability_13_9"
 
 "reliability_13_9_gateway_slo_3":
   Guarantees 95.9% over 90d window as measured by "gateway_slo" with: {

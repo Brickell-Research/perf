@@ -29,6 +29,7 @@
     circuit_breaker_slo_param_10: "yuzgwomixjdaf",
     circuit_breaker_slo_param_11: { key_0: false }
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_circuit_breaker_slo_2":
   Guarantees 96.18% over 90d window as measured by "circuit_breaker_slo" with: {
@@ -93,6 +94,7 @@
     circuit_breaker_slo_param_10: "vbxuxciu",
     circuit_breaker_slo_param_11: { key_0: false }
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_circuit_breaker_slo_6":
   Guarantees 98.43% over 7d window as measured by "circuit_breaker_slo" with: {
@@ -157,6 +159,7 @@
     circuit_breaker_slo_param_10: "wklkvs",
     circuit_breaker_slo_param_11: { key_0: false, key_1: true }
   }
+  Escalates to "@slack-security-oncall"
 
 "security_circuit_breaker_slo_10":
   Guarantees 97.37% over 7d window as measured by "circuit_breaker_slo" with: {
@@ -189,6 +192,7 @@
     circuit_breaker_slo_param_10: "freecamadxtt",
     circuit_breaker_slo_param_11: { key_0: true, key_1: true }
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_circuit_breaker_slo_12":
   Guarantees 96.98% over 30d window as measured by "circuit_breaker_slo" with: {
@@ -221,6 +225,7 @@
     circuit_breaker_slo_param_10: "oroulnazjyruua",
     circuit_breaker_slo_param_11: { key_0: true }
   }
+  Escalates to "@slack-security-oncall"
 
 "security_circuit_breaker_slo_14":
   Guarantees 96.95% over 30d window as measured by "circuit_breaker_slo" with: {
@@ -237,3 +242,4 @@
     circuit_breaker_slo_param_10: "hoilzrpqqjoufqn",
     circuit_breaker_slo_param_11: { key_0: false, key_1: true }
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"

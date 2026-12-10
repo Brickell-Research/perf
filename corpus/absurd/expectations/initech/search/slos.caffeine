@@ -11,6 +11,7 @@
     orders_slo_param_8: "fynreqemnle",
     orders_slo_param_9: 78.1
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_orders_slo_1":
   Guarantees 95.19% over 90d window as measured by "orders_slo" with: {
@@ -53,6 +54,7 @@
     orders_slo_param_8: "cqnzvotkqkhcnvy",
     orders_slo_param_9: 52.93
   }
+  Escalates to "@slack-search-oncall"
 
 "search_orders_slo_4":
   Guarantees 95.55% over 30d window as measured by "orders_slo" with: {
@@ -81,6 +83,7 @@
     orders_slo_param_8: "flggogxh",
     orders_slo_param_9: 37.31
   }
+  Escalates to "@slack-search-oncall"
 
 "search_orders_slo_6":
   Guarantees 99.73% over 7d window as measured by "orders_slo" with: {
@@ -123,6 +126,7 @@
     orders_slo_param_8: "nfznqwllummf",
     orders_slo_param_9: 2.24
   }
+  Escalates to "@slack-search-oncall"
 
 "search_orders_slo_9":
   Guarantees 97.68% over 30d window as measured by "orders_slo" with: {
@@ -137,6 +141,7 @@
     orders_slo_param_8: "skbbg",
     orders_slo_param_9: 64.49
   }
+  Escalates to "@slack-search-oncall"
 
 "search_orders_slo_10":
   Guarantees 97.92% over 90d window as measured by "orders_slo" with: {
@@ -179,6 +184,7 @@
     orders_slo_param_8: "eljcicaxlpb",
     orders_slo_param_9: 71.33
   }
+  Escalates to "@slack-search-oncall"
 
 "search_orders_slo_13":
   Guarantees 99.2% over 90d window as measured by "orders_slo" with: {
@@ -263,6 +269,7 @@
     orders_slo_param_8: "gnkwsqstyzz",
     orders_slo_param_9: 4.76
   }
+  Escalates to "@slack-search-oncall"
 
 "search_orders_slo_19":
   Guarantees 97.31% over 7d window as measured by "orders_slo" with: {
@@ -319,6 +326,7 @@
     orders_slo_param_8: "vddlbymllgyshpi",
     orders_slo_param_9: 21.15
   }
+  Escalates to "@slack-search-oncall"
 
 "search_orders_slo_23":
   Guarantees 99.56% over 90d window as measured by "orders_slo" with: {
@@ -333,6 +341,7 @@
     orders_slo_param_8: "vhjuyaewn",
     orders_slo_param_9: 3.53
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_orders_slo_24":
   Guarantees 99.17% over 30d window as measured by "orders_slo" with: {
@@ -347,3 +356,4 @@
     orders_slo_param_8: "bghgielrhcssibk",
     orders_slo_param_9: 30.13
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"

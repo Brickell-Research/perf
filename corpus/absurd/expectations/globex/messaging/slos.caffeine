@@ -81,6 +81,7 @@
     webhook_relay_slo_param_10: "staging",
     webhook_relay_slo_param_11: 3.61
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_webhook_relay_slo_5":
   Guarantees 99.15% over 30d window as measured by "webhook_relay_slo" with: {
@@ -253,6 +254,7 @@
     webhook_relay_slo_param_10: "canary",
     webhook_relay_slo_param_11: 75.97
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_webhook_relay_slo_15":
   Guarantees 96.44% over 7d window as measured by "webhook_relay_slo" with: {
@@ -269,6 +271,7 @@
     webhook_relay_slo_param_10: "demo",
     webhook_relay_slo_param_11: 71.27
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_webhook_relay_slo_16":
   Guarantees 95.92% over 90d window as measured by "webhook_relay_slo" with: {
@@ -301,6 +304,7 @@
     webhook_relay_slo_param_10: "staging",
     webhook_relay_slo_param_11: 71.02
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_webhook_relay_slo_18":
   Guarantees 96.22% over 30d window as measured by "webhook_relay_slo" with: {
@@ -349,6 +353,7 @@
     webhook_relay_slo_param_10: "demo",
     webhook_relay_slo_param_11: 17.75
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_webhook_relay_slo_21":
   Guarantees 99.09% over 90d window as measured by "webhook_relay_slo" with: {
@@ -365,6 +370,7 @@
     webhook_relay_slo_param_10: "test",
     webhook_relay_slo_param_11: 38.03
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_webhook_relay_slo_22":
   Guarantees 95.12% over 7d window as measured by "webhook_relay_slo" with: {

@@ -47,6 +47,7 @@
     monitoring_slo_param_4: 54.07,
     monitoring_slo_param_5: 53.88
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_5":
   Guarantees 99.22% over 30d window as measured by "monitoring_slo" with: {
@@ -87,6 +88,7 @@
     monitoring_slo_param_4: 68.89,
     monitoring_slo_param_5: 52.11
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_9":
   Guarantees 96.9% over 7d window as measured by "monitoring_slo" with: {
@@ -97,6 +99,7 @@
     monitoring_slo_param_4: 50.02,
     monitoring_slo_param_5: 60.71
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_10":
   Guarantees 97.16% over 90d window as measured by "monitoring_slo" with: {
@@ -107,6 +110,7 @@
     monitoring_slo_param_4: 69.22,
     monitoring_slo_param_5: 57.13
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_monitoring_slo_11":
   Guarantees 98.98% over 7d window as measured by "monitoring_slo" with: {
@@ -147,6 +151,7 @@
     monitoring_slo_param_4: 84.25,
     monitoring_slo_param_5: 56.01
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_15":
   Guarantees 96.82% over 90d window as measured by "monitoring_slo" with: {
@@ -157,6 +162,7 @@
     monitoring_slo_param_4: 62.38,
     monitoring_slo_param_5: 58.36
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_monitoring_slo_16":
   Guarantees 96.88% over 7d window as measured by "monitoring_slo" with: {
@@ -167,6 +173,7 @@
     monitoring_slo_param_4: 84.12,
     monitoring_slo_param_5: 59.69
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_17":
   Guarantees 99.58% over 7d window as measured by "monitoring_slo" with: {
@@ -177,6 +184,7 @@
     monitoring_slo_param_4: 37.26,
     monitoring_slo_param_5: 53.69
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_18":
   Guarantees 98.08% over 30d window as measured by "monitoring_slo" with: {
@@ -227,6 +235,7 @@
     monitoring_slo_param_4: 53.46,
     monitoring_slo_param_5: 61.29
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_23":
   Guarantees 98.11% over 90d window as measured by "monitoring_slo" with: {
@@ -237,6 +246,7 @@
     monitoring_slo_param_4: 68.0,
     monitoring_slo_param_5: 54.57
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_monitoring_slo_24":
   Guarantees 96.06% over 30d window as measured by "monitoring_slo" with: {

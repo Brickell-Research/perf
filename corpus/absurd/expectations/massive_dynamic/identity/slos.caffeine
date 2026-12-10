@@ -27,6 +27,7 @@
     shipping_slo_param_9: 7563,
     shipping_slo_param_10: 55.7
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_shipping_slo_2":
   Guarantees 98.6% over 7d window as measured by "shipping_slo" with: {
@@ -117,6 +118,7 @@
     shipping_slo_param_9: 1135,
     shipping_slo_param_10: 39.5
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_shipping_slo_8":
   Guarantees 98.22% over 90d window as measured by "shipping_slo" with: {
@@ -147,6 +149,7 @@
     shipping_slo_param_9: 8757,
     shipping_slo_param_10: 48.79
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_shipping_slo_10":
   Guarantees 95.84% over 7d window as measured by "shipping_slo" with: {
@@ -192,6 +195,7 @@
     shipping_slo_param_9: 9377,
     shipping_slo_param_10: 82.27
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_shipping_slo_13":
   Guarantees 95.93% over 7d window as measured by "shipping_slo" with: {
@@ -222,6 +226,7 @@
     shipping_slo_param_9: 3452,
     shipping_slo_param_10: 37.93
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_shipping_slo_15":
   Guarantees 98.2% over 90d window as measured by "shipping_slo" with: {
@@ -237,6 +242,7 @@
     shipping_slo_param_9: 9769,
     shipping_slo_param_10: 70.0
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_shipping_slo_16":
   Guarantees 99.14% over 30d window as measured by "shipping_slo" with: {
@@ -282,6 +288,7 @@
     shipping_slo_param_9: 7486,
     shipping_slo_param_10: 93.71
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_shipping_slo_19":
   Guarantees 98.59% over 7d window as measured by "shipping_slo" with: {
@@ -297,6 +304,7 @@
     shipping_slo_param_9: 3049,
     shipping_slo_param_10: 91.33
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_shipping_slo_20":
   Guarantees 95.69% over 30d window as measured by "shipping_slo" with: {
@@ -342,6 +350,7 @@
     shipping_slo_param_9: 4925,
     shipping_slo_param_10: 70.12
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_shipping_slo_23":
   Guarantees 95.7% over 90d window as measured by "shipping_slo" with: {
@@ -372,3 +381,4 @@
     shipping_slo_param_9: 6996,
     shipping_slo_param_10: 80.29
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"

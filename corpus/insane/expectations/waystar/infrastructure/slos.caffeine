@@ -67,6 +67,7 @@
     orders_slo_param_4: 56,
     orders_slo_param_5: "ulydqhzjmvnlg"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_orders_slo_7":
   Guarantees 96.25% over 30d window as measured by "orders_slo" with: {
@@ -77,6 +78,7 @@
     orders_slo_param_4: 93,
     orders_slo_param_5: "hvisefwazs"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_orders_slo_8":
   Guarantees 98.28% over 30d window as measured by "orders_slo" with: {
@@ -87,6 +89,7 @@
     orders_slo_param_4: 56,
     orders_slo_param_5: "xmhfafisha"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_orders_slo_9":
   Guarantees 95.16% over 30d window as measured by "orders_slo" with: {

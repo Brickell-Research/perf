@@ -8,6 +8,7 @@
     checkout_slo_param_5: "draft",
     checkout_slo_param_6: "active"
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_checkout_slo_1":
   Guarantees 97.68% over 30d window as measured by "checkout_slo" with: {
@@ -19,6 +20,7 @@
     checkout_slo_param_5: "draft",
     checkout_slo_param_6: "published"
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_checkout_slo_2":
   Guarantees 96.24% over 90d window as measured by "checkout_slo" with: {
@@ -30,6 +32,7 @@
     checkout_slo_param_5: "archived",
     checkout_slo_param_6: "inactive"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_checkout_slo_3":
   Guarantees 95.57% over 7d window as measured by "checkout_slo" with: {
@@ -133,6 +136,7 @@
     auth_slo_param_6: [60.68, 40.02],
     req_2_field_0: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_auth_slo_4":
   Guarantees 99.6% over 90d window as measured by "auth_slo" with: {
@@ -145,6 +149,7 @@
     auth_slo_param_6: [66.6, 95.15, 67.06],
     req_2_field_0: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_auth_slo_5":
   Guarantees 98.85% over 90d window as measured by "auth_slo" with: {
@@ -157,6 +162,7 @@
     auth_slo_param_6: [84.71, 97.99],
     req_2_field_0: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_auth_slo_6":
   Guarantees 99.9% over 30d window as measured by "auth_slo" with: {
@@ -317,3 +323,4 @@
     payments_slo_param_11: ["uwzudd", "sumbpyhczeki", "mzpqdyxjoom"],
     req_2_field_0: true
   }
+  Escalates to "@slack-platform-oncall"

@@ -33,6 +33,7 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 60.78
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_3":
   Guarantees 95.29% over 30d window as measured by "audit_log_slo" with: {
@@ -81,6 +82,7 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 60.3
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_7":
   Guarantees 98.03% over 90d window as measured by "audit_log_slo" with: {
@@ -117,6 +119,7 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 50.94
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_audit_log_slo_10":
   Guarantees 97.3% over 7d window as measured by "audit_log_slo" with: {
@@ -129,6 +132,7 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 48.53
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_audit_log_slo_11":
   Guarantees 97.16% over 90d window as measured by "audit_log_slo" with: {
@@ -141,6 +145,7 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 60.71
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_audit_log_slo_12":
   Guarantees 95.81% over 30d window as measured by "audit_log_slo" with: {
@@ -177,6 +182,7 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 61.62
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_audit_log_slo_15":
   Guarantees 97.86% over 7d window as measured by "audit_log_slo" with: {
@@ -189,6 +195,7 @@
     audit_log_slo_param_6: false,
     audit_log_slo_param_7: 60.74
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_16":
   Guarantees 98.21% over 90d window as measured by "audit_log_slo" with: {
@@ -201,6 +208,7 @@
     audit_log_slo_param_6: false,
     audit_log_slo_param_7: 56.14
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_audit_log_slo_17":
   Guarantees 98.04% over 30d window as measured by "audit_log_slo" with: {
@@ -261,6 +269,7 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 57.16
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_22":
   Guarantees 99.78% over 30d window as measured by "audit_log_slo" with: {

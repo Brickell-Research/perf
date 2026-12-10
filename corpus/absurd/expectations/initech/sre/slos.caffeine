@@ -9,6 +9,7 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_auth_slo_1":
   Guarantees 96.82% over 90d window as measured by "auth_slo" with: {
@@ -21,6 +22,7 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_auth_slo_2":
   Guarantees 98.82% over 7d window as measured by "auth_slo" with: {
@@ -105,6 +107,7 @@
     auth_slo_param_6: true,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_auth_slo_9":
   Guarantees 96.9% over 7d window as measured by "auth_slo" with: {
@@ -153,6 +156,7 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_auth_slo_13":
   Guarantees 97.66% over 90d window as measured by "auth_slo" with: {
@@ -297,3 +301,4 @@
     auth_slo_param_6: false,
     auth_slo_param_7: true
   }
+  Escalates to "@slack-sre-oncall"

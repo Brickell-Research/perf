@@ -7,6 +7,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "nmlllfjmz"
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_logging_slo_0":
   Guarantees 96.63% over 7d window as measured by "logging_slo" with: {
@@ -22,6 +23,7 @@
     req_0_field_1: false,
     req_0_field_2: 96.92
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_messaging_slo_0":
   Guarantees 96.3% over 30d window as measured by "messaging_slo" with: {
@@ -58,6 +60,7 @@
     req_0_field_1: false,
     req_0_field_2: 62.65
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_messaging_slo_3":
   Guarantees 98.99% over 7d window as measured by "messaging_slo" with: {
@@ -70,6 +73,7 @@
     req_0_field_1: false,
     req_0_field_2: 32.75
   }
+  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
 
 "platform_0_0_messaging_slo_4":
   Guarantees 95.6% over 7d window as measured by "messaging_slo" with: {
@@ -102,6 +106,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 31.62
   }
+  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
 
 "platform_0_0_recommendations_slo_2":
   Guarantees 96.11% over 30d window as measured by "recommendations_slo" with: {
@@ -112,6 +117,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 39.66
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_recommendations_slo_3":
   Guarantees 99.18% over 90d window as measured by "recommendations_slo" with: {
@@ -122,6 +128,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 50.46
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_recommendations_slo_4":
   Guarantees 95.21% over 30d window as measured by "recommendations_slo" with: {

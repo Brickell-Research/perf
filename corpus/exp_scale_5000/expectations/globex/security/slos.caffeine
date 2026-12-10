@@ -30,6 +30,7 @@
     monitoring_slo_param_5: 24.19,
     monitoring_slo_param_6: 62.95
   }
+  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
 
 "security_1_8_search_slo_0":
   Guarantees 98.23% over 7d window as measured by "search_slo" with: {
@@ -90,6 +91,7 @@
     notifications_slo_param_4: 38.15,
     notifications_slo_param_5: 53.15
   }
+  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
 
 "security_1_8_notifications_slo_1":
   Guarantees 96.74% over 90d window as measured by "notifications_slo" with: {
@@ -249,6 +251,7 @@
     cart_slo_param_4: 44.31,
     cart_slo_param_5: 793
   }
+  Escalates to "@slack-security_17_8-oncall"
 
 "security_17_8_messaging_slo_0":
   Guarantees 96.82% over 90d window as measured by "messaging_slo" with: {
@@ -285,6 +288,7 @@
     req_0_field_1: false,
     req_0_field_2: 86.72
   }
+  Escalates to "@slack-security_17_8-oncall"
 
 "security_17_8_messaging_slo_3":
   Guarantees 95.87% over 7d window as measured by "messaging_slo" with: {
@@ -338,6 +342,7 @@
     req_0_field_1: true,
     req_0_field_2: 84.29
   }
+  Escalates to "@slack-security_17_8-oncall"
 
 "security_17_8_scheduler_slo_1":
   Guarantees 99.64% over 90d window as measured by "scheduler_slo" with: {
@@ -349,6 +354,7 @@
     req_0_field_1: false,
     req_0_field_2: 41.28
   }
+  Escalates to "@slack-security_17_8-oncall"
 
 "security_17_8_scheduler_slo_2":
   Guarantees 99.19% over 7d window as measured by "scheduler_slo" with: {
@@ -371,6 +377,7 @@
     req_0_field_1: true,
     req_0_field_2: 42.85
   }
+  Escalates to "@slack-security_17_8-oncall", "@pagerduty-security_17_8"
 
 "security_17_8_scheduler_slo_4":
   Guarantees 98.6% over 90d window as measured by "scheduler_slo" with: {
@@ -392,6 +399,7 @@
     catalog_slo_param_4: 48.86,
     catalog_slo_param_5: 43.35
   }
+  Escalates to "@slack-security_25_8-oncall", "@pagerduty-security_25_8"
 
 "security_25_8_catalog_slo_1":
   Guarantees 95.52% over 90d window as measured by "catalog_slo" with: {

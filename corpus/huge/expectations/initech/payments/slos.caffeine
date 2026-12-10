@@ -149,6 +149,7 @@
     req_3_field_1: 4523,
     req_3_field_2: 532
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_webhook_relay_slo_0":
   Guarantees 99.78% over 30d window as measured by "webhook_relay_slo" with: {
@@ -275,6 +276,7 @@
     req_1_field_0: 99.49,
     req_1_field_1: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_webhook_relay_slo_7":
   Guarantees 97.77% over 30d window as measured by "webhook_relay_slo" with: {
@@ -293,6 +295,7 @@
     req_1_field_0: 89.35,
     req_1_field_1: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_media_processor_slo_0":
   Guarantees 97.37% over 90d window as measured by "media_processor_slo" with: {
@@ -305,6 +308,7 @@
     media_processor_slo_param_6: 83.02,
     media_processor_slo_param_7: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_media_processor_slo_1":
   Guarantees 99.14% over 90d window as measured by "media_processor_slo" with: {
@@ -317,6 +321,7 @@
     media_processor_slo_param_6: 86.82,
     media_processor_slo_param_7: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_media_processor_slo_2":
   Guarantees 95.3% over 90d window as measured by "media_processor_slo" with: {
@@ -377,6 +382,7 @@
     media_processor_slo_param_6: 57.75,
     media_processor_slo_param_7: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_media_processor_slo_7":
   Guarantees 97.92% over 7d window as measured by "media_processor_slo" with: {

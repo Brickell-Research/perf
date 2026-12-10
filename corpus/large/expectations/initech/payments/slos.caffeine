@@ -27,6 +27,7 @@
     monitoring_slo_param_4: 7240,
     req_0_field_0: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_monitoring_slo_3":
   Guarantees 97.35% over 7d window as measured by "monitoring_slo" with: {
@@ -37,6 +38,7 @@
     monitoring_slo_param_4: 1064,
     req_0_field_0: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_monitoring_slo_4":
   Guarantees 97.8% over 90d window as measured by "monitoring_slo" with: {
@@ -57,6 +59,7 @@
     logging_slo_param_4: false,
     req_1_field_0: 78.4
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_logging_slo_1":
   Guarantees 95.58% over 30d window as measured by "logging_slo" with: {
@@ -97,3 +100,4 @@
     logging_slo_param_4: false,
     req_1_field_0: 31.25
   }
+  Escalates to "@slack-payments-oncall"

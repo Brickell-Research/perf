@@ -135,6 +135,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "qspmlhzeoo"
   }
+  Escalates to "@slack-search_0_13-oncall"
 
 "search_0_13_profiles_slo_2":
   Guarantees 98.83% over 7d window as measured by "profiles_slo" with: {
@@ -166,6 +167,7 @@
     notifications_slo_param_4: 24.98,
     notifications_slo_param_5: 23.26
   }
+  Escalates to "@slack-search_0_13-oncall", "@pagerduty-search_0_13"
 
 "search_8_13_logging_slo_0":
   Guarantees 98.01% over 90d window as measured by "logging_slo" with: {
@@ -181,6 +183,7 @@
     req_0_field_1: true,
     req_0_field_2: 88.61
   }
+  Escalates to "@slack-search_8_13-oncall"
 
 "search_8_13_logging_slo_1":
   Guarantees 96.1% over 90d window as measured by "logging_slo" with: {
@@ -236,6 +239,7 @@
     billing_slo_param_4: 33.07,
     billing_slo_param_5: 58.55
   }
+  Escalates to "@slack-search_8_13-oncall", "@pagerduty-search_8_13"
 
 "search_8_13_billing_slo_1":
   Guarantees 95.41% over 7d window as measured by "billing_slo" with: {
@@ -282,6 +286,7 @@
     gateway_slo_param_6: 50.02,
     req_1_field_0: "jqpvjycdjiuui"
   }
+  Escalates to "@slack-search_8_13-oncall"
 
 "search_8_13_gateway_slo_3":
   Guarantees 97.39% over 30d window as measured by "gateway_slo" with: {
@@ -324,6 +329,7 @@
     analytics_slo_param_4: 28.5,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-search_8_13-oncall", "@pagerduty-search_8_13"
 
 "search_16_13_monitoring_slo_0":
   Guarantees 98.28% over 90d window as measured by "monitoring_slo" with: {
@@ -346,6 +352,7 @@
     monitoring_slo_param_5: 46.87,
     monitoring_slo_param_6: 49.56
   }
+  Escalates to "@slack-search_16_13-oncall"
 
 "search_16_13_billing_slo_0":
   Guarantees 95.68% over 30d window as measured by "billing_slo" with: {
@@ -366,6 +373,7 @@
     billing_slo_param_4: 32.56,
     billing_slo_param_5: 80.59
   }
+  Escalates to "@slack-search_16_13-oncall", "@pagerduty-search_16_13"
 
 "search_16_13_billing_slo_2":
   Guarantees 96.02% over 30d window as measured by "billing_slo" with: {
@@ -385,6 +393,7 @@
     checkout_slo_param_3: 65.49,
     req_2_field_0: "ieefydxyezoyyt"
   }
+  Escalates to "@slack-search_24_13-oncall"
 
 "search_24_13_checkout_slo_1":
   Guarantees 98.43% over 30d window as measured by "checkout_slo" with: {

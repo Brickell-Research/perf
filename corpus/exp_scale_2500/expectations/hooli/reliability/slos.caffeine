@@ -104,6 +104,7 @@
     orders_slo_param_2: 308,
     orders_slo_param_3: "nrvmopkfxhwl"
   }
+  Escalates to "@slack-reliability_11_9-oncall", "@pagerduty-reliability_11_9"
 
 "reliability_11_9_orders_slo_1":
   Guarantees 95.93% over 30d window as measured by "orders_slo" with: {
@@ -146,6 +147,7 @@
     cart_slo_param_4: 51.61,
     cart_slo_param_5: 214
   }
+  Escalates to "@slack-reliability_11_9-oncall", "@pagerduty-reliability_11_9"
 
 "reliability_11_9_notifications_slo_0":
   Guarantees 97.78% over 7d window as measured by "notifications_slo" with: {
@@ -156,3 +158,4 @@
     notifications_slo_param_4: 95.79,
     notifications_slo_param_5: 44.76
   }
+  Escalates to "@slack-reliability_11_9-oncall", "@pagerduty-reliability_11_9"

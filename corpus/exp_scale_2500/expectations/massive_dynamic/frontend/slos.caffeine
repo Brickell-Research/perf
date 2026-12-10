@@ -7,6 +7,7 @@
     billing_slo_param_4: 57.89,
     billing_slo_param_5: 50.77
   }
+  Escalates to "@slack-frontend_7_6-oncall", "@pagerduty-frontend_7_6"
 
 "frontend_7_6_billing_slo_1":
   Guarantees 97.47% over 30d window as measured by "billing_slo" with: {
@@ -37,6 +38,7 @@
     billing_slo_param_4: 24.27,
     billing_slo_param_5: 87.52
   }
+  Escalates to "@slack-frontend_7_6-oncall", "@pagerduty-frontend_7_6"
 
 "frontend_7_6_shipping_slo_0":
   Guarantees 99.38% over 7d window as measured by "shipping_slo" with: {
@@ -83,6 +85,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 58.47
   }
+  Escalates to "@slack-frontend_7_6-oncall"
 
 "frontend_7_6_recommendations_slo_1":
   Guarantees 99.87% over 7d window as measured by "recommendations_slo" with: {
@@ -93,6 +96,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 21.7
   }
+  Escalates to "@slack-frontend_7_6-oncall", "@pagerduty-frontend_7_6"
 
 "frontend_7_6_recommendations_slo_2":
   Guarantees 97.07% over 30d window as measured by "recommendations_slo" with: {
@@ -113,6 +117,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 49.48
   }
+  Escalates to "@slack-frontend_7_6-oncall"
 
 "frontend_7_6_recommendations_slo_4":
   Guarantees 97.88% over 90d window as measured by "recommendations_slo" with: {
@@ -152,6 +157,7 @@
     analytics_slo_param_4: 65.24,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-frontend_7_6-oncall", "@pagerduty-frontend_7_6"
 
 "frontend_7_6_analytics_slo_2":
   Guarantees 97.23% over 30d window as measured by "analytics_slo" with: {

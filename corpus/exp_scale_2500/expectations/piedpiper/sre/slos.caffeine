@@ -7,6 +7,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 2823
   }
+  Escalates to "@slack-sre_4_11-oncall"
 
 "sre_4_11_payments_slo_1":
   Guarantees 98.2% over 90d window as measured by "payments_slo" with: {
@@ -17,6 +18,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 7248
   }
+  Escalates to "@slack-sre_4_11-oncall"
 
 "sre_4_11_analytics_slo_0":
   Guarantees 98.22% over 7d window as measured by "analytics_slo" with: {
@@ -46,6 +48,7 @@
     users_slo_param_3: ["faotjlqgfl", "tmwwdkaddxr"],
     users_slo_param_4: 87.99
   }
+  Escalates to "@slack-sre_4_11-oncall"
 
 "sre_4_11_users_slo_1":
   Guarantees 99.75% over 7d window as measured by "users_slo" with: {
@@ -99,6 +102,7 @@
     inventory_slo_param_7: 86.67,
     req_1_field_0: "knkcxwg"
   }
+  Escalates to "@slack-sre_4_11-oncall"
 
 "sre_4_11_inventory_slo_1":
   Guarantees 97.93% over 30d window as measured by "inventory_slo" with: {
@@ -125,6 +129,7 @@
     inventory_slo_param_7: 26.84,
     req_1_field_0: "qtbfkljevhgzu"
   }
+  Escalates to "@slack-sre_4_11-oncall"
 
 "sre_4_11_inventory_slo_3":
   Guarantees 99.32% over 30d window as measured by "inventory_slo" with: {
@@ -138,6 +143,7 @@
     inventory_slo_param_7: 42.16,
     req_1_field_0: "wghmcgjebn"
   }
+  Escalates to "@slack-sre_4_11-oncall"
 
 "sre_4_11_inventory_slo_4":
   Guarantees 97.59% over 30d window as measured by "inventory_slo" with: {
@@ -269,6 +275,7 @@
     auth_slo_param_3: { key_0: 8820, key_1: 5870 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-sre_12_11-oncall", "@pagerduty-sre_12_11"
 
 "sre_12_11_auth_slo_2":
   Guarantees 99.85% over 90d window as measured by "auth_slo" with: {
@@ -278,6 +285,7 @@
     auth_slo_param_3: { key_0: 2959, key_1: 9075 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-sre_12_11-oncall", "@pagerduty-sre_12_11"
 
 "sre_12_11_auth_slo_3":
   Guarantees 99.55% over 7d window as measured by "auth_slo" with: {
@@ -287,3 +295,4 @@
     auth_slo_param_3: { key_0: 1726 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-sre_12_11-oncall", "@pagerduty-sre_12_11"

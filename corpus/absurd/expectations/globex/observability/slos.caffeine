@@ -11,6 +11,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_1":
   Guarantees 97.45% over 90d window as measured by "sms_gateway_slo" with: {
@@ -39,6 +40,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_3":
   Guarantees 95.25% over 7d window as measured by "sms_gateway_slo" with: {
@@ -67,6 +69,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_5":
   Guarantees 97.14% over 90d window as measured by "sms_gateway_slo" with: {
@@ -95,6 +98,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_7":
   Guarantees 95.03% over 7d window as measured by "sms_gateway_slo" with: {
@@ -137,6 +141,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_10":
   Guarantees 97.41% over 30d window as measured by "sms_gateway_slo" with: {
@@ -165,6 +170,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_12":
   Guarantees 96.53% over 30d window as measured by "sms_gateway_slo" with: {
@@ -179,6 +185,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_13":
   Guarantees 97.6% over 30d window as measured by "sms_gateway_slo" with: {
@@ -193,6 +200,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_14":
   Guarantees 96.1% over 90d window as measured by "sms_gateway_slo" with: {
@@ -221,6 +229,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_16":
   Guarantees 98.73% over 90d window as measured by "sms_gateway_slo" with: {
@@ -291,6 +300,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_21":
   Guarantees 98.17% over 7d window as measured by "sms_gateway_slo" with: {
@@ -305,6 +315,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_22":
   Guarantees 96.93% over 30d window as measured by "sms_gateway_slo" with: {
@@ -319,6 +330,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_23":
   Guarantees 97.42% over 30d window as measured by "sms_gateway_slo" with: {
@@ -333,6 +345,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_24":
   Guarantees 96.53% over 30d window as measured by "sms_gateway_slo" with: {

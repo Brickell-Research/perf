@@ -15,6 +15,7 @@
     checkout_slo_param_3: 21.54,
     req_2_field_0: "zgowdynnouh"
   }
+  Escalates to "@slack-frontend_5_6-oncall", "@pagerduty-frontend_5_6"
 
 "frontend_5_6_checkout_slo_2":
   Guarantees 98.69% over 7d window as measured by "checkout_slo" with: {
@@ -42,6 +43,7 @@
     checkout_slo_param_3: 40.34,
     req_2_field_0: "uzizkholetvwkwi"
   }
+  Escalates to "@slack-frontend_5_6-oncall"
 
 "frontend_5_6_orders_slo_0":
   Guarantees 95.77% over 7d window as measured by "orders_slo" with: {
@@ -58,6 +60,7 @@
     orders_slo_param_2: 454,
     orders_slo_param_3: "bjvcagfiwllnhh"
   }
+  Escalates to "@slack-frontend_5_6-oncall", "@pagerduty-frontend_5_6"
 
 "frontend_5_6_orders_slo_2":
   Guarantees 97.92% over 90d window as measured by "orders_slo" with: {
@@ -66,6 +69,7 @@
     orders_slo_param_2: 180,
     orders_slo_param_3: "dgqaxkpudll"
   }
+  Escalates to "@slack-frontend_5_6-oncall", "@pagerduty-frontend_5_6"
 
 "frontend_5_6_catalog_slo_0":
   Guarantees 97.07% over 90d window as measured by "catalog_slo" with: {
@@ -96,6 +100,7 @@
     analytics_slo_param_4: 26.3,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-frontend_5_6-oncall", "@pagerduty-frontend_5_6"
 
 "frontend_5_6_analytics_slo_2":
   Guarantees 96.34% over 7d window as measured by "analytics_slo" with: {
@@ -106,6 +111,7 @@
     analytics_slo_param_4: 43.07,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-frontend_5_6-oncall", "@pagerduty-frontend_5_6"
 
 "frontend_5_6_analytics_slo_3":
   Guarantees 95.9% over 30d window as measured by "analytics_slo" with: {
@@ -164,6 +170,7 @@
     users_slo_param_3: ["ywhll", "gdrfv", "mqcgcpj", "uvxup"],
     users_slo_param_4: 49.92
   }
+  Escalates to "@slack-frontend_13_6-oncall"
 
 "frontend_13_6_users_slo_2":
   Guarantees 99.98% over 30d window as measured by "users_slo" with: {
@@ -173,6 +180,7 @@
     users_slo_param_3: ["muzznxflrdr", "qsehymrd"],
     users_slo_param_4: 11.45
   }
+  Escalates to "@slack-frontend_13_6-oncall", "@pagerduty-frontend_13_6"
 
 "frontend_13_6_users_slo_3":
   Guarantees 98.62% over 7d window as measured by "users_slo" with: {
@@ -204,6 +212,7 @@
     monitoring_slo_param_5: 49.37,
     monitoring_slo_param_6: 43.86
   }
+  Escalates to "@slack-frontend_21_6-oncall", "@pagerduty-frontend_21_6"
 
 "frontend_21_6_monitoring_slo_2":
   Guarantees 98.27% over 30d window as measured by "monitoring_slo" with: {
@@ -215,6 +224,7 @@
     monitoring_slo_param_5: 60.51,
     monitoring_slo_param_6: 62.38
   }
+  Escalates to "@slack-frontend_21_6-oncall"
 
 "frontend_21_6_monitoring_slo_3":
   Guarantees 99.5% over 90d window as measured by "monitoring_slo" with: {
@@ -237,6 +247,7 @@
     monitoring_slo_param_5: 35.82,
     monitoring_slo_param_6: 30.75
   }
+  Escalates to "@slack-frontend_21_6-oncall"
 
 "frontend_21_6_auth_slo_0":
   Guarantees 95.05% over 7d window as measured by "auth_slo" with: {
@@ -264,6 +275,7 @@
     auth_slo_param_3: { key_0: 7275 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-frontend_21_6-oncall"
 
 "frontend_21_6_auth_slo_3":
   Guarantees 98.97% over 30d window as measured by "auth_slo" with: {
@@ -273,6 +285,7 @@
     auth_slo_param_3: { key_0: 5912, key_1: 9751 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-frontend_21_6-oncall"
 
 "frontend_21_6_auth_slo_4":
   Guarantees 97.04% over 30d window as measured by "auth_slo" with: {
@@ -297,6 +310,7 @@
     req_0_field_1: true,
     req_0_field_2: 43.12
   }
+  Escalates to "@slack-frontend_21_6-oncall", "@pagerduty-frontend_21_6"
 
 "frontend_21_6_logging_slo_1":
   Guarantees 99.94% over 90d window as measured by "logging_slo" with: {
@@ -351,6 +365,7 @@
     req_0_field_1: true,
     req_0_field_2: 13.52
   }
+  Escalates to "@slack-frontend_21_6-oncall"
 
 "frontend_21_6_messaging_slo_2":
   Guarantees 96.6% over 7d window as measured by "messaging_slo" with: {
@@ -363,6 +378,7 @@
     req_0_field_1: true,
     req_0_field_2: 60.21
   }
+  Escalates to "@slack-frontend_21_6-oncall"
 
 "frontend_21_6_messaging_slo_3":
   Guarantees 96.69% over 30d window as measured by "messaging_slo" with: {
@@ -405,6 +421,7 @@
     catalog_slo_param_4: 61.95,
     catalog_slo_param_5: 58.99
   }
+  Escalates to "@slack-frontend_21_6-oncall", "@pagerduty-frontend_21_6"
 
 "frontend_21_6_catalog_slo_3":
   Guarantees 96.86% over 30d window as measured by "catalog_slo" with: {
@@ -415,6 +432,7 @@
     catalog_slo_param_4: 54.21,
     catalog_slo_param_5: 19.56
   }
+  Escalates to "@slack-frontend_21_6-oncall", "@pagerduty-frontend_21_6"
 
 "frontend_21_6_catalog_slo_4":
   Guarantees 97.5% over 30d window as measured by "catalog_slo" with: {

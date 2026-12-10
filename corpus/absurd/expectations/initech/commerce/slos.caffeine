@@ -42,6 +42,7 @@
     notifications_slo_param_9: { key_0: 14.1, key_1: 92.48 },
     req_0_field_0: true
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_notifications_slo_3":
   Guarantees 97.76% over 7d window as measured by "notifications_slo" with: {
@@ -57,6 +58,7 @@
     notifications_slo_param_9: { key_0: 15.85 },
     req_0_field_0: false
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_4":
   Guarantees 95.14% over 7d window as measured by "notifications_slo" with: {
@@ -166,6 +168,7 @@
     notifications_slo_param_9: { key_0: 14.13, key_1: 84.49, key_2: 73.85 },
     req_0_field_0: true
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_11":
   Guarantees 97.23% over 90d window as measured by "notifications_slo" with: {
@@ -196,6 +199,7 @@
     notifications_slo_param_9: { key_0: 90.87, key_1: 83.13, key_2: 95.49 },
     req_0_field_0: true
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_notifications_slo_13":
   Guarantees 99.46% over 7d window as measured by "notifications_slo" with: {
@@ -211,6 +215,7 @@
     notifications_slo_param_9: { key_0: 30.19, key_1: 71.84 },
     req_0_field_0: false
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_14":
   Guarantees 95.78% over 90d window as measured by "notifications_slo" with: {
@@ -256,6 +261,7 @@
     notifications_slo_param_9: { key_0: 65.86, key_1: 21.37, key_2: 75.8 },
     req_0_field_0: false
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_notifications_slo_17":
   Guarantees 96.1% over 7d window as measured by "notifications_slo" with: {
@@ -354,6 +360,7 @@
     notifications_slo_param_9: { key_0: 18.77, key_1: 5.52 },
     req_0_field_0: false
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_23":
   Guarantees 96.62% over 30d window as measured by "notifications_slo" with: {

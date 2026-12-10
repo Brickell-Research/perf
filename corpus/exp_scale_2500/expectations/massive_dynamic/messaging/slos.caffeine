@@ -12,6 +12,7 @@
     req_0_field_1: true,
     req_0_field_2: 62.32
   }
+  Escalates to "@slack-messaging_7_14-oncall", "@pagerduty-messaging_7_14"
 
 "messaging_7_14_logging_slo_1":
   Guarantees 96.11% over 90d window as measured by "logging_slo" with: {
@@ -75,6 +76,7 @@
     gateway_slo_param_6: 44.93,
     req_1_field_0: "nuevzwjx"
   }
+  Escalates to "@slack-messaging_7_14-oncall", "@pagerduty-messaging_7_14"
 
 "messaging_7_14_inventory_slo_0":
   Guarantees 96.14% over 7d window as measured by "inventory_slo" with: {
@@ -127,3 +129,4 @@
     inventory_slo_param_7: 66.83,
     req_1_field_0: "oyyrabtqx"
   }
+  Escalates to "@slack-messaging_7_14-oncall"

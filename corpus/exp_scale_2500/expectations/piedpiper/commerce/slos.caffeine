@@ -15,6 +15,7 @@
     analytics_slo_param_4: 25.41,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-commerce_12_16-oncall", "@pagerduty-commerce_12_16"
 
 "commerce_12_16_users_slo_0":
   Guarantees 95.17% over 7d window as measured by "users_slo" with: {
@@ -33,6 +34,7 @@
     users_slo_param_3: ["spaqudubegqqn"],
     users_slo_param_4: 87.22
   }
+  Escalates to "@slack-commerce_12_16-oncall"
 
 "commerce_12_16_users_slo_2":
   Guarantees 97.21% over 30d window as measured by "users_slo" with: {
@@ -80,6 +82,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "szoiz"
   }
+  Escalates to "@slack-commerce_12_16-oncall"
 
 "commerce_12_16_search_slo_2":
   Guarantees 99.52% over 7d window as measured by "search_slo" with: {

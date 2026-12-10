@@ -8,6 +8,7 @@
     monitoring_slo_param_5: 63.89,
     monitoring_slo_param_6: 37.83
   }
+  Escalates to "@slack-data_2_7-oncall", "@pagerduty-data_2_7"
 
 "data_2_7_recommendations_slo_0":
   Guarantees 98.92% over 90d window as measured by "recommendations_slo" with: {
@@ -18,6 +19,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 39.56
   }
+  Escalates to "@slack-data_2_7-oncall"
 
 "data_2_7_recommendations_slo_1":
   Guarantees 99.77% over 7d window as measured by "recommendations_slo" with: {
@@ -68,3 +70,4 @@
     cart_slo_param_4: 18.19,
     cart_slo_param_5: 561
   }
+  Escalates to "@slack-data_2_7-oncall"

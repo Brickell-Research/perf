@@ -17,6 +17,7 @@
     cart_slo_param_4: 62.48,
     cart_slo_param_5: 50
   }
+  Escalates to "@slack-platform_6_0-oncall"
 
 "platform_6_0_inventory_slo_0":
   Guarantees 99.66% over 30d window as measured by "inventory_slo" with: {
@@ -30,6 +31,7 @@
     inventory_slo_param_7: 75.65,
     req_1_field_0: "krzpkmf"
   }
+  Escalates to "@slack-platform_6_0-oncall", "@pagerduty-platform_6_0"
 
 "platform_6_0_monitoring_slo_0":
   Guarantees 99.02% over 7d window as measured by "monitoring_slo" with: {
@@ -52,6 +54,7 @@
     monitoring_slo_param_5: 20.8,
     monitoring_slo_param_6: 23.92
   }
+  Escalates to "@slack-platform_6_0-oncall"
 
 "platform_6_0_monitoring_slo_2":
   Guarantees 99.08% over 30d window as measured by "monitoring_slo" with: {
@@ -87,6 +90,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "bhmddpb"
   }
+  Escalates to "@slack-platform_6_0-oncall", "@pagerduty-platform_6_0"
 
 "platform_6_0_notifications_slo_0":
   Guarantees 95.26% over 7d window as measured by "notifications_slo" with: {
@@ -107,6 +111,7 @@
     notifications_slo_param_4: 24.27,
     notifications_slo_param_5: 22.94
   }
+  Escalates to "@slack-platform_6_0-oncall"
 
 "platform_6_0_notifications_slo_2":
   Guarantees 95.33% over 30d window as measured by "notifications_slo" with: {
@@ -127,6 +132,7 @@
     catalog_slo_param_4: 37.09,
     catalog_slo_param_5: 9.45
   }
+  Escalates to "@slack-platform_14_0-oncall"
 
 "platform_14_0_catalog_slo_1":
   Guarantees 98.76% over 7d window as measured by "catalog_slo" with: {
@@ -166,6 +172,7 @@
     checkout_slo_param_3: 22.25,
     req_2_field_0: "mnqdfuq"
   }
+  Escalates to "@slack-platform_14_0-oncall"
 
 "platform_22_0_messaging_slo_0":
   Guarantees 97.76% over 90d window as measured by "messaging_slo" with: {
@@ -202,6 +209,7 @@
     req_0_field_1: true,
     req_0_field_2: 29.48
   }
+  Escalates to "@slack-platform_22_0-oncall", "@pagerduty-platform_22_0"
 
 "platform_22_0_messaging_slo_3":
   Guarantees 96.44% over 7d window as measured by "messaging_slo" with: {

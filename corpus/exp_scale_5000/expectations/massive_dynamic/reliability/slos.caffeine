@@ -7,6 +7,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "duhddfxm"
   }
+  Escalates to "@slack-reliability_7_9-oncall", "@pagerduty-reliability_7_9"
 
 "reliability_7_9_search_slo_1":
   Guarantees 95.96% over 90d window as measured by "search_slo" with: {
@@ -47,6 +48,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "tdxjxxp"
   }
+  Escalates to "@slack-reliability_7_9-oncall", "@pagerduty-reliability_7_9"
 
 "reliability_7_9_recommendations_slo_0":
   Guarantees 98.56% over 90d window as measured by "recommendations_slo" with: {
@@ -77,6 +79,7 @@
     analytics_slo_param_4: 44.79,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-reliability_7_9-oncall", "@pagerduty-reliability_7_9"
 
 "reliability_7_9_analytics_slo_2":
   Guarantees 97.9% over 30d window as measured by "analytics_slo" with: {
@@ -107,6 +110,7 @@
     analytics_slo_param_4: 64.33,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-reliability_7_9-oncall", "@pagerduty-reliability_7_9"
 
 "reliability_15_9_recommendations_slo_0":
   Guarantees 95.85% over 90d window as measured by "recommendations_slo" with: {
@@ -147,3 +151,4 @@
     notifications_slo_param_4: 31.04,
     notifications_slo_param_5: 22.08
   }
+  Escalates to "@slack-reliability_23_9-oncall", "@pagerduty-reliability_23_9"

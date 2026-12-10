@@ -45,6 +45,7 @@
     req_0_field_1: true,
     req_0_field_2: 58.17
   }
+  Escalates to "@slack-payments_2_1-oncall", "@pagerduty-payments_2_1"
 
 "payments_2_1_messaging_slo_4":
   Guarantees 97.88% over 7d window as measured by "messaging_slo" with: {
@@ -67,6 +68,7 @@
     analytics_slo_param_4: 54.89,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-payments_2_1-oncall"
 
 "payments_2_1_analytics_slo_1":
   Guarantees 99.25% over 7d window as measured by "analytics_slo" with: {
@@ -97,6 +99,7 @@
     analytics_slo_param_4: 88.87,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-payments_2_1-oncall"
 
 "payments_2_1_analytics_slo_4":
   Guarantees 98.75% over 30d window as measured by "analytics_slo" with: {
@@ -117,6 +120,7 @@
     catalog_slo_param_4: 69.24,
     catalog_slo_param_5: 6.61
   }
+  Escalates to "@slack-payments_2_1-oncall"
 
 "payments_2_1_catalog_slo_1":
   Guarantees 96.35% over 7d window as measured by "catalog_slo" with: {
@@ -127,6 +131,7 @@
     catalog_slo_param_4: 38.2,
     catalog_slo_param_5: 20.86
   }
+  Escalates to "@slack-payments_2_1-oncall"
 
 "payments_2_1_payments_slo_0":
   Guarantees 96.1% over 30d window as measured by "payments_slo" with: {
@@ -169,6 +174,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 770
   }
+  Escalates to "@slack-payments_10_1-oncall", "@pagerduty-payments_10_1"
 
 "payments_10_1_payments_slo_1":
   Guarantees 99.18% over 7d window as measured by "payments_slo" with: {
@@ -189,6 +195,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 9351
   }
+  Escalates to "@slack-payments_10_1-oncall", "@pagerduty-payments_10_1"
 
 "payments_10_1_notifications_slo_0":
   Guarantees 96.46% over 90d window as measured by "notifications_slo" with: {
@@ -229,6 +236,7 @@
     notifications_slo_param_4: 65.68,
     notifications_slo_param_5: 3.01
   }
+  Escalates to "@slack-payments_10_1-oncall", "@pagerduty-payments_10_1"
 
 "payments_10_1_messaging_slo_0":
   Guarantees 95.15% over 90d window as measured by "messaging_slo" with: {
@@ -285,6 +293,7 @@
     analytics_slo_param_4: 86.75,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-payments_10_1-oncall"
 
 "payments_10_1_analytics_slo_2":
   Guarantees 99.62% over 30d window as measured by "analytics_slo" with: {
@@ -308,6 +317,7 @@
     inventory_slo_param_7: 88.84,
     req_1_field_0: "qpdxcb"
   }
+  Escalates to "@slack-payments_18_1-oncall", "@pagerduty-payments_18_1"
 
 "payments_18_1_inventory_slo_1":
   Guarantees 96.36% over 30d window as measured by "inventory_slo" with: {
@@ -347,6 +357,7 @@
     inventory_slo_param_7: 89.0,
     req_1_field_0: "huuujx"
   }
+  Escalates to "@slack-payments_18_1-oncall", "@pagerduty-payments_18_1"
 
 "payments_18_1_inventory_slo_4":
   Guarantees 97.7% over 30d window as measured by "inventory_slo" with: {
@@ -370,6 +381,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 37.82
   }
+  Escalates to "@slack-payments_26_1-oncall"
 
 "payments_26_1_recommendations_slo_1":
   Guarantees 97.39% over 30d window as measured by "recommendations_slo" with: {
@@ -400,6 +412,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 18.1
   }
+  Escalates to "@slack-payments_26_1-oncall"
 
 "payments_26_1_recommendations_slo_4":
   Guarantees 97.84% over 30d window as measured by "recommendations_slo" with: {
@@ -410,6 +423,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 35.44
   }
+  Escalates to "@slack-payments_26_1-oncall", "@pagerduty-payments_26_1"
 
 "payments_26_1_profiles_slo_0":
   Guarantees 99.41% over 90d window as measured by "profiles_slo" with: {
@@ -436,6 +450,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "lxmsgf"
   }
+  Escalates to "@slack-payments_26_1-oncall", "@pagerduty-payments_26_1"
 
 "payments_26_1_profiles_slo_2":
   Guarantees 96.42% over 90d window as measured by "profiles_slo" with: {
@@ -469,3 +484,4 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "puwgbrhkkh"
   }
+  Escalates to "@slack-payments_26_1-oncall"

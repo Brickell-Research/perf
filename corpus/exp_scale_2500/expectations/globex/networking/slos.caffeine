@@ -27,6 +27,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 4503
   }
+  Escalates to "@slack-networking_1_19-oncall"
 
 "networking_1_19_payments_slo_3":
   Guarantees 95.44% over 30d window as measured by "payments_slo" with: {
@@ -61,6 +62,7 @@
     gateway_slo_param_6: 25.51,
     req_1_field_0: "kgltiqzmsp"
   }
+  Escalates to "@slack-networking_1_19-oncall"
 
 "networking_1_19_profiles_slo_0":
   Guarantees 98.1% over 7d window as measured by "profiles_slo" with: {
@@ -83,6 +85,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "gpghhtfqynfdk"
   }
+  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
 
 "networking_1_19_profiles_slo_2":
   Guarantees 95.75% over 30d window as measured by "profiles_slo" with: {
@@ -170,6 +173,7 @@
     analytics_slo_param_4: 36.77,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-networking_9_19-oncall", "@pagerduty-networking_9_19"
 
 "networking_9_19_analytics_slo_3":
   Guarantees 97.76% over 90d window as measured by "analytics_slo" with: {
@@ -180,6 +184,7 @@
     analytics_slo_param_4: 52.53,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-networking_9_19-oncall", "@pagerduty-networking_9_19"
 
 "networking_9_19_analytics_slo_4":
   Guarantees 99.32% over 90d window as measured by "analytics_slo" with: {

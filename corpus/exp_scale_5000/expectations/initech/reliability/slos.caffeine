@@ -112,6 +112,7 @@
     req_0_field_1: false,
     req_0_field_2: 94.07
   }
+  Escalates to "@slack-reliability_10_9-oncall", "@pagerduty-reliability_10_9"
 
 "reliability_10_9_scheduler_slo_1":
   Guarantees 99.9% over 90d window as measured by "scheduler_slo" with: {
@@ -134,6 +135,7 @@
     req_0_field_1: false,
     req_0_field_2: 60.35
   }
+  Escalates to "@slack-reliability_10_9-oncall", "@pagerduty-reliability_10_9"
 
 "reliability_10_9_scheduler_slo_3":
   Guarantees 96.97% over 90d window as measured by "scheduler_slo" with: {
@@ -145,6 +147,7 @@
     req_0_field_1: false,
     req_0_field_2: 4.85
   }
+  Escalates to "@slack-reliability_10_9-oncall"
 
 "reliability_10_9_recommendations_slo_0":
   Guarantees 99.02% over 7d window as measured by "recommendations_slo" with: {
@@ -165,6 +168,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 35.02
   }
+  Escalates to "@slack-reliability_10_9-oncall", "@pagerduty-reliability_10_9"
 
 "reliability_10_9_recommendations_slo_2":
   Guarantees 95.27% over 30d window as measured by "recommendations_slo" with: {
@@ -197,6 +201,7 @@
     gateway_slo_param_6: 35.1,
     req_1_field_0: "zgowldgt"
   }
+  Escalates to "@slack-reliability_10_9-oncall", "@pagerduty-reliability_10_9"
 
 "reliability_10_9_gateway_slo_1":
   Guarantees 98.39% over 30d window as measured by "gateway_slo" with: {
@@ -230,6 +235,7 @@
     auth_slo_param_3: { key_0: 2422, key_1: 5140 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-reliability_10_9-oncall"
 
 "reliability_10_9_auth_slo_1":
   Guarantees 95.24% over 7d window as measured by "auth_slo" with: {
@@ -258,6 +264,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "nmsmsb"
   }
+  Escalates to "@slack-reliability_18_9-oncall", "@pagerduty-reliability_18_9"
 
 "reliability_18_9_search_slo_1":
   Guarantees 96.06% over 30d window as measured by "search_slo" with: {
@@ -278,6 +285,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "rmzitvrksyp"
   }
+  Escalates to "@slack-reliability_18_9-oncall", "@pagerduty-reliability_18_9"
 
 "reliability_18_9_search_slo_3":
   Guarantees 98.19% over 7d window as measured by "search_slo" with: {
@@ -298,6 +306,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "wfvzzd"
   }
+  Escalates to "@slack-reliability_18_9-oncall", "@pagerduty-reliability_18_9"
 
 "reliability_26_9_recommendations_slo_0":
   Guarantees 95.58% over 90d window as measured by "recommendations_slo" with: {
@@ -318,6 +327,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 40.83
   }
+  Escalates to "@slack-reliability_26_9-oncall", "@pagerduty-reliability_26_9"
 
 "reliability_26_9_recommendations_slo_2":
   Guarantees 98.31% over 7d window as measured by "recommendations_slo" with: {
@@ -348,6 +358,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "tugans"
   }
+  Escalates to "@slack-reliability_26_9-oncall", "@pagerduty-reliability_26_9"
 
 "reliability_26_9_search_slo_2":
   Guarantees 95.47% over 7d window as measured by "search_slo" with: {

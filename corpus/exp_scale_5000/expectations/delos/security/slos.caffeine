@@ -174,6 +174,7 @@
     catalog_slo_param_4: 87.73,
     catalog_slo_param_5: 40.69
   }
+  Escalates to "@slack-security_22_8-oncall", "@pagerduty-security_22_8"
 
 "security_22_8_checkout_slo_0":
   Guarantees 97.73% over 30d window as measured by "checkout_slo" with: {
@@ -203,6 +204,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 53.4
   }
+  Escalates to "@slack-security_22_8-oncall", "@pagerduty-security_22_8"
 
 "security_22_8_recommendations_slo_2":
   Guarantees 97.65% over 7d window as measured by "recommendations_slo" with: {
@@ -213,6 +215,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 25.81
   }
+  Escalates to "@slack-security_22_8-oncall"
 
 "security_22_8_recommendations_slo_3":
   Guarantees 96.92% over 7d window as measured by "recommendations_slo" with: {
@@ -223,6 +226,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 61.95
   }
+  Escalates to "@slack-security_22_8-oncall", "@pagerduty-security_22_8"
 
 "security_22_8_recommendations_slo_4":
   Guarantees 95.77% over 7d window as measured by "recommendations_slo" with: {
@@ -244,6 +248,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "etmcmuznpnwbccc"
   }
+  Escalates to "@slack-security_22_8-oncall", "@pagerduty-security_22_8"
 
 "security_22_8_profiles_slo_1":
   Guarantees 95.92% over 7d window as measured by "profiles_slo" with: {
@@ -277,6 +282,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "kqkcmayibnyhl"
   }
+  Escalates to "@slack-security_22_8-oncall", "@pagerduty-security_22_8"
 
 "security_22_8_profiles_slo_4":
   Guarantees 96.57% over 30d window as measured by "profiles_slo" with: {
@@ -308,3 +314,4 @@
     notifications_slo_param_4: 45.77,
     notifications_slo_param_5: 60.58
   }
+  Escalates to "@slack-security_22_8-oncall"

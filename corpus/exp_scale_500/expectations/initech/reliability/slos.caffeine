@@ -19,6 +19,7 @@
     monitoring_slo_param_5: 54.99,
     monitoring_slo_param_6: 16.37
   }
+  Escalates to "@slack-reliability_2_9-oncall"
 
 "reliability_2_9_monitoring_slo_2":
   Guarantees 99.68% over 7d window as measured by "monitoring_slo" with: {
@@ -62,6 +63,7 @@
     catalog_slo_param_4: 67.05,
     catalog_slo_param_5: 5.43
   }
+  Escalates to "@slack-reliability_2_9-oncall", "@pagerduty-reliability_2_9"
 
 "reliability_2_9_catalog_slo_1":
   Guarantees 96.36% over 7d window as measured by "catalog_slo" with: {
@@ -92,6 +94,7 @@
     catalog_slo_param_4: 36.68,
     catalog_slo_param_5: 99.56
   }
+  Escalates to "@slack-reliability_2_9-oncall", "@pagerduty-reliability_2_9"
 
 "reliability_2_9_users_slo_0":
   Guarantees 96.84% over 7d window as measured by "users_slo" with: {

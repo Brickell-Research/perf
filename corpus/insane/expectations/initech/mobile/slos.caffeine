@@ -72,6 +72,7 @@
     etl_pipeline_slo_param_9: 33.69,
     req_4_field_0: 36.54
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_etl_pipeline_slo_5":
   Guarantees 98.38% over 30d window as measured by "etl_pipeline_slo" with: {
@@ -87,6 +88,7 @@
     etl_pipeline_slo_param_9: 31.38,
     req_4_field_0: 17.54
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_6":
   Guarantees 97.32% over 7d window as measured by "etl_pipeline_slo" with: {
@@ -102,6 +104,7 @@
     etl_pipeline_slo_param_9: 63.57,
     req_4_field_0: 5.45
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_7":
   Guarantees 97.41% over 7d window as measured by "etl_pipeline_slo" with: {
@@ -117,6 +120,7 @@
     etl_pipeline_slo_param_9: 94.89,
     req_4_field_0: 25.67
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_etl_pipeline_slo_8":
   Guarantees 99.77% over 90d window as measured by "etl_pipeline_slo" with: {
@@ -132,6 +136,7 @@
     etl_pipeline_slo_param_9: 52.91,
     req_4_field_0: 48.08
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_9":
   Guarantees 99.57% over 7d window as measured by "etl_pipeline_slo" with: {
@@ -162,6 +167,7 @@
     etl_pipeline_slo_param_9: 2.86,
     req_4_field_0: 24.49
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_11":
   Guarantees 99.16% over 90d window as measured by "etl_pipeline_slo" with: {
@@ -177,6 +183,7 @@
     etl_pipeline_slo_param_9: 7.2,
     req_4_field_0: 50.28
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_etl_pipeline_slo_12":
   Guarantees 95.6% over 7d window as measured by "etl_pipeline_slo" with: {

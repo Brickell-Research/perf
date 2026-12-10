@@ -99,6 +99,7 @@
     analytics_slo_param_4: 80.5,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-frontend_1_6-oncall"
 
 "frontend_1_6_analytics_slo_3":
   Guarantees 98.24% over 7d window as measured by "analytics_slo" with: {

@@ -12,6 +12,7 @@
     req_0_field_1: true,
     req_0_field_2: 85.6
   }
+  Escalates to "@slack-analytics_5_17-oncall", "@pagerduty-analytics_5_17"
 
 "analytics_5_17_logging_slo_1":
   Guarantees 99.62% over 7d window as measured by "logging_slo" with: {
@@ -57,6 +58,7 @@
     req_0_field_1: false,
     req_0_field_2: 86.4
   }
+  Escalates to "@slack-analytics_5_17-oncall"
 
 "analytics_5_17_logging_slo_4":
   Guarantees 96.81% over 7d window as measured by "logging_slo" with: {
@@ -91,6 +93,7 @@
     checkout_slo_param_3: 18.93,
     req_2_field_0: "epyjovilakbion"
   }
+  Escalates to "@slack-analytics_5_17-oncall"
 
 "analytics_5_17_checkout_slo_1":
   Guarantees 95.06% over 7d window as measured by "checkout_slo" with: {

@@ -79,6 +79,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "hqiejrjzxdaszf"
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_2_5_shipping_slo_1":
   Guarantees 99.96% over 30d window as measured by "shipping_slo" with: {
@@ -115,6 +116,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "tteyjgdbctvs"
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_2_5_search_slo_0":
   Guarantees 99.54% over 7d window as measured by "search_slo" with: {
@@ -135,3 +137,4 @@
     search_slo_param_4: "active",
     req_1_field_0: "bkmdnfzzrl"
   }
+  Escalates to "@slack-backend_2_5-oncall", "@pagerduty-backend_2_5"

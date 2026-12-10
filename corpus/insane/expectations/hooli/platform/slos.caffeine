@@ -57,6 +57,7 @@
     req_2_field_0: true,
     req_2_field_1: "cyhzoy"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_dns_resolver_slo_4":
   Guarantees 97.02% over 7d window as measured by "dns_resolver_slo" with: {
@@ -87,6 +88,7 @@
     req_2_field_0: false,
     req_2_field_1: "jgjssaedq"
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_dns_resolver_slo_6":
   Guarantees 99.92% over 90d window as measured by "dns_resolver_slo" with: {
@@ -147,6 +149,7 @@
     req_2_field_0: false,
     req_2_field_1: "uvdkdzxb"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_dns_resolver_slo_10":
   Guarantees 96.26% over 30d window as measured by "dns_resolver_slo" with: {
@@ -162,6 +165,7 @@
     req_2_field_0: true,
     req_2_field_1: "jurizpjirrmu"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_dns_resolver_slo_11":
   Guarantees 95.48% over 7d window as measured by "dns_resolver_slo" with: {

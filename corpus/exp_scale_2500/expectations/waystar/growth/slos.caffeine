@@ -21,6 +21,7 @@
     req_0_field_1: false,
     req_0_field_2: 58.55
   }
+  Escalates to "@slack-growth_5_2-oncall"
 
 "growth_5_2_messaging_slo_2":
   Guarantees 97.1% over 90d window as measured by "messaging_slo" with: {
@@ -77,6 +78,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 40.76
   }
+  Escalates to "@slack-growth_5_2-oncall", "@pagerduty-growth_5_2"
 
 "growth_5_2_recommendations_slo_2":
   Guarantees 98.86% over 30d window as measured by "recommendations_slo" with: {
@@ -139,6 +141,7 @@
     analytics_slo_param_4: 79.57,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-growth_5_2-oncall", "@pagerduty-growth_5_2"
 
 "growth_5_2_analytics_slo_2":
   Guarantees 98.0% over 7d window as measured by "analytics_slo" with: {
@@ -159,6 +162,7 @@
     analytics_slo_param_4: 5.04,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-growth_5_2-oncall"
 
 "growth_5_2_analytics_slo_4":
   Guarantees 96.29% over 90d window as measured by "analytics_slo" with: {
@@ -169,6 +173,7 @@
     analytics_slo_param_4: 10.86,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-growth_5_2-oncall"
 
 "growth_13_2_analytics_slo_0":
   Guarantees 99.54% over 7d window as measured by "analytics_slo" with: {
@@ -179,6 +184,7 @@
     analytics_slo_param_4: 49.14,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-growth_13_2-oncall"
 
 "growth_13_2_analytics_slo_1":
   Guarantees 97.46% over 7d window as measured by "analytics_slo" with: {
@@ -189,6 +195,7 @@
     analytics_slo_param_4: 78.39,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-growth_13_2-oncall"
 
 "growth_13_2_analytics_slo_2":
   Guarantees 99.4% over 30d window as measured by "analytics_slo" with: {
@@ -209,6 +216,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 1822
   }
+  Escalates to "@slack-growth_13_2-oncall", "@pagerduty-growth_13_2"
 
 "growth_13_2_payments_slo_1":
   Guarantees 97.86% over 30d window as measured by "payments_slo" with: {
@@ -229,6 +237,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 981
   }
+  Escalates to "@slack-growth_13_2-oncall", "@pagerduty-growth_13_2"
 
 "growth_13_2_payments_slo_3":
   Guarantees 95.68% over 7d window as measured by "payments_slo" with: {
@@ -249,3 +258,4 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 4288
   }
+  Escalates to "@slack-growth_13_2-oncall", "@pagerduty-growth_13_2"

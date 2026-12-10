@@ -19,6 +19,7 @@
     monitoring_slo_param_5: 31.66,
     monitoring_slo_param_6: 63.44
   }
+  Escalates to "@slack-security_6_8-oncall", "@pagerduty-security_6_8"
 
 "security_6_8_monitoring_slo_2":
   Guarantees 96.15% over 30d window as measured by "monitoring_slo" with: {
@@ -30,6 +31,7 @@
     monitoring_slo_param_5: 42.63,
     monitoring_slo_param_6: 15.09
   }
+  Escalates to "@slack-security_6_8-oncall"
 
 "security_6_8_monitoring_slo_3":
   Guarantees 96.44% over 30d window as measured by "monitoring_slo" with: {
@@ -79,3 +81,4 @@
     auth_slo_param_3: { key_0: 375, key_1: 8521, key_2: 785 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-security_6_8-oncall", "@pagerduty-security_6_8"

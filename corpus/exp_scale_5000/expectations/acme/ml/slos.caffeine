@@ -45,6 +45,7 @@
     gateway_slo_param_6: 60.69,
     req_1_field_0: "vjvdh"
   }
+  Escalates to "@slack-ml_0_12-oncall"
 
 "ml_0_12_gateway_slo_4":
   Guarantees 98.37% over 30d window as measured by "gateway_slo" with: {
@@ -121,6 +122,7 @@
     cart_slo_param_4: 15.93,
     cart_slo_param_5: 836
   }
+  Escalates to "@slack-ml_8_12-oncall", "@pagerduty-ml_8_12"
 
 "ml_8_12_logging_slo_0":
   Guarantees 97.72% over 30d window as measured by "logging_slo" with: {
@@ -136,6 +138,7 @@
     req_0_field_1: true,
     req_0_field_2: 98.44
   }
+  Escalates to "@slack-ml_8_12-oncall"
 
 "ml_16_12_inventory_slo_0":
   Guarantees 99.49% over 30d window as measured by "inventory_slo" with: {
@@ -182,3 +185,4 @@
     search_slo_param_4: "active",
     req_1_field_0: "zbzfhzglw"
   }
+  Escalates to "@slack-ml_24_12-oncall"

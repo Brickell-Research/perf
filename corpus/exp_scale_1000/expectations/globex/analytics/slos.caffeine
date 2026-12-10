@@ -8,6 +8,7 @@
     monitoring_slo_param_5: 53.95,
     monitoring_slo_param_6: 18.11
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_monitoring_slo_1":
   Guarantees 99.96% over 7d window as measured by "monitoring_slo" with: {
@@ -71,6 +72,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 9366
   }
+  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
 
 "analytics_1_17_shipping_slo_0":
   Guarantees 95.56% over 30d window as measured by "shipping_slo" with: {
@@ -107,6 +109,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "lcpmk"
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_logging_slo_0":
   Guarantees 95.19% over 90d window as measured by "logging_slo" with: {
@@ -137,6 +140,7 @@
     req_0_field_1: true,
     req_0_field_2: 49.65
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_logging_slo_2":
   Guarantees 98.57% over 30d window as measured by "logging_slo" with: {
@@ -176,6 +180,7 @@
     gateway_slo_param_6: 47.65,
     req_1_field_0: "ezficogh"
   }
+  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
 
 "analytics_1_17_gateway_slo_2":
   Guarantees 95.95% over 90d window as measured by "gateway_slo" with: {

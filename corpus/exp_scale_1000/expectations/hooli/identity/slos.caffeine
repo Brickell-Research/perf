@@ -17,6 +17,7 @@
     notifications_slo_param_4: 0.16,
     notifications_slo_param_5: 9.95
   }
+  Escalates to "@slack-identity_3_15-oncall"
 
 "identity_3_15_notifications_slo_1":
   Guarantees 96.48% over 90d window as measured by "notifications_slo" with: {
@@ -47,6 +48,7 @@
     notifications_slo_param_4: 7.99,
     notifications_slo_param_5: 47.11
   }
+  Escalates to "@slack-identity_3_15-oncall"
 
 "identity_3_15_notifications_slo_4":
   Guarantees 96.77% over 30d window as measured by "notifications_slo" with: {
@@ -57,6 +59,7 @@
     notifications_slo_param_4: 75.83,
     notifications_slo_param_5: 99.92
   }
+  Escalates to "@slack-identity_3_15-oncall"
 
 "identity_3_15_monitoring_slo_0":
   Guarantees 99.03% over 90d window as measured by "monitoring_slo" with: {
@@ -68,6 +71,7 @@
     monitoring_slo_param_5: 56.27,
     monitoring_slo_param_6: 48.59
   }
+  Escalates to "@slack-identity_3_15-oncall", "@pagerduty-identity_3_15"
 
 "identity_3_15_monitoring_slo_1":
   Guarantees 95.43% over 7d window as measured by "monitoring_slo" with: {
@@ -90,6 +94,7 @@
     monitoring_slo_param_5: 54.16,
     monitoring_slo_param_6: 24.17
   }
+  Escalates to "@slack-identity_3_15-oncall"
 
 "identity_3_15_scheduler_slo_0":
   Guarantees 95.81% over 30d window as measured by "scheduler_slo" with: {
@@ -134,3 +139,4 @@
     req_0_field_1: true,
     req_0_field_2: 3.93
   }
+  Escalates to "@slack-identity_3_15-oncall"

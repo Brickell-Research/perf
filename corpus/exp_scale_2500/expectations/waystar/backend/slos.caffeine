@@ -27,6 +27,7 @@
     req_0_field_1: true,
     req_0_field_2: 36.94
   }
+  Escalates to "@slack-backend_5_5-oncall", "@pagerduty-backend_5_5"
 
 "backend_5_5_logging_slo_2":
   Guarantees 98.68% over 30d window as measured by "logging_slo" with: {
@@ -64,6 +65,7 @@
     req_0_field_1: false,
     req_0_field_2: 65.26
   }
+  Escalates to "@slack-backend_5_5-oncall"
 
 "backend_5_5_scheduler_slo_2":
   Guarantees 99.82% over 90d window as measured by "scheduler_slo" with: {
@@ -75,6 +77,7 @@
     req_0_field_1: false,
     req_0_field_2: 96.68
   }
+  Escalates to "@slack-backend_5_5-oncall"
 
 "backend_5_5_scheduler_slo_3":
   Guarantees 96.02% over 30d window as measured by "scheduler_slo" with: {

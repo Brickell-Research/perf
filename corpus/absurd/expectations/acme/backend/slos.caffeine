@@ -12,6 +12,7 @@
     shipping_slo_param_9: 8674,
     shipping_slo_param_10: 75.67
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_shipping_slo_1":
   Guarantees 95.17% over 90d window as measured by "shipping_slo" with: {
@@ -57,6 +58,7 @@
     shipping_slo_param_9: 8268,
     shipping_slo_param_10: 38.32
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_shipping_slo_4":
   Guarantees 97.76% over 7d window as measured by "shipping_slo" with: {
@@ -102,6 +104,7 @@
     shipping_slo_param_9: 6154,
     shipping_slo_param_10: 49.3
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_shipping_slo_7":
   Guarantees 98.66% over 7d window as measured by "shipping_slo" with: {
@@ -132,6 +135,7 @@
     shipping_slo_param_9: 3321,
     shipping_slo_param_10: 77.48
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_shipping_slo_9":
   Guarantees 96.8% over 7d window as measured by "shipping_slo" with: {
@@ -177,6 +181,7 @@
     shipping_slo_param_9: 1310,
     shipping_slo_param_10: 40.99
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_shipping_slo_12":
   Guarantees 96.22% over 90d window as measured by "shipping_slo" with: {
@@ -222,6 +227,7 @@
     shipping_slo_param_9: 2208,
     shipping_slo_param_10: 48.77
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_shipping_slo_15":
   Guarantees 96.95% over 30d window as measured by "shipping_slo" with: {
@@ -237,6 +243,7 @@
     shipping_slo_param_9: 5638,
     shipping_slo_param_10: 65.01
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_shipping_slo_16":
   Guarantees 97.37% over 7d window as measured by "shipping_slo" with: {
@@ -252,6 +259,7 @@
     shipping_slo_param_9: 3007,
     shipping_slo_param_10: 70.26
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_shipping_slo_17":
   Guarantees 96.43% over 30d window as measured by "shipping_slo" with: {
@@ -282,6 +290,7 @@
     shipping_slo_param_9: 7200,
     shipping_slo_param_10: 65.77
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_shipping_slo_19":
   Guarantees 96.36% over 7d window as measured by "shipping_slo" with: {
@@ -297,6 +306,7 @@
     shipping_slo_param_9: 2668,
     shipping_slo_param_10: 65.4
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_shipping_slo_20":
   Guarantees 97.23% over 7d window as measured by "shipping_slo" with: {
@@ -327,6 +337,7 @@
     shipping_slo_param_9: 6277,
     shipping_slo_param_10: 86.22
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_shipping_slo_22":
   Guarantees 99.15% over 30d window as measured by "shipping_slo" with: {

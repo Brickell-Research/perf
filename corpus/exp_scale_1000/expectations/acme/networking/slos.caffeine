@@ -23,6 +23,7 @@
     inventory_slo_param_7: 68.32,
     req_1_field_0: "mdcbpozx"
   }
+  Escalates to "@slack-networking_0_19-oncall"
 
 "networking_0_19_payments_slo_0":
   Guarantees 97.5% over 90d window as measured by "payments_slo" with: {
@@ -33,6 +34,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 8433
   }
+  Escalates to "@slack-networking_0_19-oncall"
 
 "networking_0_19_payments_slo_1":
   Guarantees 99.03% over 30d window as measured by "payments_slo" with: {
@@ -112,6 +114,7 @@
     auth_slo_param_3: { key_0: 747, key_1: 5525 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-networking_0_19-oncall"
 
 "networking_0_19_auth_slo_1":
   Guarantees 99.52% over 90d window as measured by "auth_slo" with: {

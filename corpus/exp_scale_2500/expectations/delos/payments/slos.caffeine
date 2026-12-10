@@ -24,6 +24,7 @@
     auth_slo_param_3: { key_0: 6942, key_1: 2076 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-payments_6_1-oncall"
 
 "payments_6_1_auth_slo_3":
   Guarantees 96.59% over 30d window as measured by "auth_slo" with: {

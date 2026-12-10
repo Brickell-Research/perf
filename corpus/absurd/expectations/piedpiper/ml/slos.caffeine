@@ -81,6 +81,7 @@
     config_server_slo_param_8: 52.53,
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_config_server_slo_6":
   Guarantees 95.32% over 30d window as measured by "config_server_slo" with: {
@@ -109,6 +110,7 @@
     config_server_slo_param_8: 50.6,
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_config_server_slo_8":
   Guarantees 98.47% over 7d window as measured by "config_server_slo" with: {
@@ -151,6 +153,7 @@
     config_server_slo_param_8: 52.74,
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_config_server_slo_11":
   Guarantees 97.2% over 7d window as measured by "config_server_slo" with: {
@@ -165,6 +168,7 @@
     config_server_slo_param_8: 47.94,
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_config_server_slo_12":
   Guarantees 97.81% over 7d window as measured by "config_server_slo" with: {
@@ -207,6 +211,7 @@
     config_server_slo_param_8: 47.66,
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_config_server_slo_15":
   Guarantees 96.68% over 7d window as measured by "config_server_slo" with: {
@@ -249,6 +254,7 @@
     config_server_slo_param_8: 58.86,
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_config_server_slo_18":
   Guarantees 98.04% over 7d window as measured by "config_server_slo" with: {
@@ -263,6 +269,7 @@
     config_server_slo_param_8: 67.65,
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_config_server_slo_19":
   Guarantees 99.78% over 7d window as measured by "config_server_slo" with: {
@@ -305,6 +312,7 @@
     config_server_slo_param_8: 48.63,
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_config_server_slo_22":
   Guarantees 97.78% over 7d window as measured by "config_server_slo" with: {
@@ -319,6 +327,7 @@
     config_server_slo_param_8: 61.8,
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_config_server_slo_23":
   Guarantees 95.9% over 30d window as measured by "config_server_slo" with: {

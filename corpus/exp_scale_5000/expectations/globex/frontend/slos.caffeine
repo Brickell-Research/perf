@@ -39,6 +39,7 @@
     req_0_field_1: false,
     req_0_field_2: 37.59
   }
+  Escalates to "@slack-frontend_1_6-oncall"
 
 "frontend_1_6_catalog_slo_0":
   Guarantees 96.63% over 7d window as measured by "catalog_slo" with: {
@@ -49,6 +50,7 @@
     catalog_slo_param_4: 73.77,
     catalog_slo_param_5: 61.26
   }
+  Escalates to "@slack-frontend_1_6-oncall", "@pagerduty-frontend_1_6"
 
 "frontend_1_6_catalog_slo_1":
   Guarantees 96.56% over 7d window as measured by "catalog_slo" with: {
@@ -59,6 +61,7 @@
     catalog_slo_param_4: 52.45,
     catalog_slo_param_5: 36.16
   }
+  Escalates to "@slack-frontend_1_6-oncall", "@pagerduty-frontend_1_6"
 
 "frontend_1_6_catalog_slo_2":
   Guarantees 98.75% over 30d window as measured by "catalog_slo" with: {
@@ -81,6 +84,7 @@
     gateway_slo_param_6: 23.02,
     req_1_field_0: "jyytmboxkuof"
   }
+  Escalates to "@slack-frontend_9_6-oncall", "@pagerduty-frontend_9_6"
 
 "frontend_9_6_gateway_slo_1":
   Guarantees 96.24% over 90d window as measured by "gateway_slo" with: {
@@ -117,6 +121,7 @@
     gateway_slo_param_6: 65.56,
     req_1_field_0: "xsmkcab"
   }
+  Escalates to "@slack-frontend_9_6-oncall", "@pagerduty-frontend_9_6"
 
 "frontend_9_6_gateway_slo_4":
   Guarantees 97.81% over 90d window as measured by "gateway_slo" with: {
@@ -189,6 +194,7 @@
     req_0_field_1: true,
     req_0_field_2: 81.69
   }
+  Escalates to "@slack-frontend_17_6-oncall", "@pagerduty-frontend_17_6"
 
 "frontend_17_6_logging_slo_1":
   Guarantees 96.97% over 30d window as measured by "logging_slo" with: {
@@ -254,6 +260,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "bktfnxjupcsgrvw"
   }
+  Escalates to "@slack-frontend_17_6-oncall", "@pagerduty-frontend_17_6"
 
 "frontend_25_6_messaging_slo_0":
   Guarantees 95.16% over 7d window as measured by "messaging_slo" with: {
@@ -278,6 +285,7 @@
     req_0_field_1: true,
     req_0_field_2: 91.15
   }
+  Escalates to "@slack-frontend_25_6-oncall"
 
 "frontend_25_6_search_slo_0":
   Guarantees 96.06% over 90d window as measured by "search_slo" with: {

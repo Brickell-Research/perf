@@ -7,6 +7,7 @@
     billing_slo_param_4: 42.57,
     billing_slo_param_5: 37.58
   }
+  Escalates to "@slack-payments_4_1-oncall"
 
 "payments_4_1_billing_slo_1":
   Guarantees 97.51% over 30d window as measured by "billing_slo" with: {
@@ -112,6 +113,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "nndztbdde"
   }
+  Escalates to "@slack-payments_4_1-oncall"
 
 "payments_4_1_search_slo_1":
   Guarantees 96.57% over 30d window as measured by "search_slo" with: {
@@ -122,3 +124,4 @@
     search_slo_param_4: "draft",
     req_1_field_0: "vdqwyx"
   }
+  Escalates to "@slack-payments_4_1-oncall", "@pagerduty-payments_4_1"

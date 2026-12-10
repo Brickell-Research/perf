@@ -25,6 +25,7 @@
     load_balancer_slo_param_8: 78.12,
     load_balancer_slo_param_9: 4.87
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_2":
   Guarantees 96.36% over 90d window as measured by "load_balancer_slo" with: {
@@ -53,6 +54,7 @@
     load_balancer_slo_param_8: 53.4,
     load_balancer_slo_param_9: 30.2
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_4":
   Guarantees 95.86% over 7d window as measured by "load_balancer_slo" with: {
@@ -123,6 +125,7 @@
     load_balancer_slo_param_8: 42.98,
     load_balancer_slo_param_9: 77.74
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_9":
   Guarantees 96.12% over 7d window as measured by "load_balancer_slo" with: {
@@ -151,6 +154,7 @@
     load_balancer_slo_param_8: 47.51,
     load_balancer_slo_param_9: 35.06
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_11":
   Guarantees 98.42% over 7d window as measured by "load_balancer_slo" with: {
@@ -235,6 +239,7 @@
     load_balancer_slo_param_8: 91.27,
     load_balancer_slo_param_9: 85.32
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_17":
   Guarantees 96.49% over 30d window as measured by "load_balancer_slo" with: {
@@ -249,6 +254,7 @@
     load_balancer_slo_param_8: 97.17,
     load_balancer_slo_param_9: 29.88
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_load_balancer_slo_18":
   Guarantees 95.88% over 90d window as measured by "load_balancer_slo" with: {
@@ -277,6 +283,7 @@
     load_balancer_slo_param_8: 32.43,
     load_balancer_slo_param_9: 97.57
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_20":
   Guarantees 99.73% over 7d window as measured by "load_balancer_slo" with: {
@@ -305,6 +312,7 @@
     load_balancer_slo_param_8: 62.46,
     load_balancer_slo_param_9: 97.09
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_22":
   Guarantees 97.9% over 90d window as measured by "load_balancer_slo" with: {
@@ -319,6 +327,7 @@
     load_balancer_slo_param_8: 35.29,
     load_balancer_slo_param_9: 11.39
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_load_balancer_slo_23":
   Guarantees 98.75% over 30d window as measured by "load_balancer_slo" with: {

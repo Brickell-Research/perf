@@ -12,6 +12,7 @@
     push_notifications_slo_param_9: 8390,
     req_1_field_0: true
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_push_notifications_slo_1":
   Guarantees 96.35% over 90d window as measured by "push_notifications_slo" with: {
@@ -46,6 +47,7 @@
     push_notifications_slo_param_9: 2602,
     req_1_field_0: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_push_notifications_slo_3":
   Guarantees 96.69% over 30d window as measured by "push_notifications_slo" with: {
@@ -110,6 +112,7 @@
     push_notifications_slo_param_9: 2333,
     req_1_field_0: true
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_push_notifications_slo_7":
   Guarantees 97.07% over 7d window as measured by "push_notifications_slo" with: {
@@ -140,6 +143,7 @@
     push_notifications_slo_param_9: 9410,
     req_1_field_0: false
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_push_notifications_slo_9":
   Guarantees 95.53% over 7d window as measured by "push_notifications_slo" with: {
@@ -223,6 +227,7 @@
     push_notifications_slo_param_9: 2989,
     req_1_field_0: false
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_push_notifications_slo_14":
   Guarantees 97.81% over 90d window as measured by "push_notifications_slo" with: {
@@ -238,6 +243,7 @@
     push_notifications_slo_param_9: 5765,
     req_1_field_0: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_push_notifications_slo_15":
   Guarantees 98.9% over 30d window as measured by "push_notifications_slo" with: {
@@ -268,6 +274,7 @@
     push_notifications_slo_param_9: 2406,
     req_1_field_0: false
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_push_notifications_slo_17":
   Guarantees 97.07% over 90d window as measured by "push_notifications_slo" with: {
@@ -302,6 +309,7 @@
     push_notifications_slo_param_9: 3328,
     req_1_field_0: false
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_push_notifications_slo_19":
   Guarantees 99.4% over 7d window as measured by "push_notifications_slo" with: {
@@ -317,6 +325,7 @@
     push_notifications_slo_param_9: 6406,
     req_1_field_0: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_push_notifications_slo_20":
   Guarantees 97.96% over 30d window as measured by "push_notifications_slo" with: {
@@ -362,6 +371,7 @@
     push_notifications_slo_param_9: 3875,
     req_1_field_0: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_push_notifications_slo_23":
   Guarantees 99.05% over 30d window as measured by "push_notifications_slo" with: {

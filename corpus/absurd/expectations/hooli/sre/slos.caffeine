@@ -46,6 +46,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_storage_slo_3":
   Guarantees 97.57% over 90d window as measured by "storage_slo" with: {
@@ -61,6 +62,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_storage_slo_4":
   Guarantees 98.73% over 30d window as measured by "storage_slo" with: {
@@ -204,6 +206,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_storage_slo_13":
   Guarantees 98.37% over 90d window as measured by "storage_slo" with: {
@@ -234,6 +237,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_storage_slo_15":
   Guarantees 97.53% over 7d window as measured by "storage_slo" with: {
@@ -249,6 +253,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_storage_slo_16":
   Guarantees 97.34% over 30d window as measured by "storage_slo" with: {
@@ -264,6 +269,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_storage_slo_17":
   Guarantees 97.91% over 7d window as measured by "storage_slo" with: {

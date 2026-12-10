@@ -6,6 +6,7 @@
     users_slo_param_3: ["vmzuqwddrnhu"],
     users_slo_param_4: 99.22
   }
+  Escalates to "@slack-identity_2_15-oncall", "@pagerduty-identity_2_15"
 
 "identity_2_15_users_slo_1":
   Guarantees 95.68% over 90d window as measured by "users_slo" with: {
@@ -24,6 +25,7 @@
     users_slo_param_3: ["wltwonmjba"],
     users_slo_param_4: 85.94
   }
+  Escalates to "@slack-identity_2_15-oncall", "@pagerduty-identity_2_15"
 
 "identity_2_15_users_slo_3":
   Guarantees 95.59% over 30d window as measured by "users_slo" with: {

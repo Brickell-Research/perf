@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 40.65
   }
+  Escalates to "@slack-analytics_7_17-oncall", "@pagerduty-analytics_7_17"
 
 "analytics_7_17_recommendations_slo_1":
   Guarantees 99.3% over 7d window as measured by "recommendations_slo" with: {
@@ -54,6 +55,7 @@
     checkout_slo_param_3: 58.51,
     req_2_field_0: "lumoqteliqun"
   }
+  Escalates to "@slack-analytics_7_17-oncall"
 
 "analytics_15_17_analytics_slo_0":
   Guarantees 98.3% over 7d window as measured by "analytics_slo" with: {
@@ -74,6 +76,7 @@
     analytics_slo_param_4: 13.24,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-analytics_15_17-oncall"
 
 "analytics_15_17_analytics_slo_2":
   Guarantees 98.72% over 7d window as measured by "analytics_slo" with: {
@@ -136,6 +139,7 @@
     notifications_slo_param_4: 80.51,
     notifications_slo_param_5: 93.99
   }
+  Escalates to "@slack-analytics_15_17-oncall", "@pagerduty-analytics_15_17"
 
 "analytics_15_17_notifications_slo_2":
   Guarantees 96.21% over 7d window as measured by "notifications_slo" with: {
@@ -166,6 +170,7 @@
     notifications_slo_param_4: 16.75,
     notifications_slo_param_5: 5.43
   }
+  Escalates to "@slack-analytics_15_17-oncall"
 
 "analytics_23_17_messaging_slo_0":
   Guarantees 95.81% over 90d window as measured by "messaging_slo" with: {
@@ -200,6 +205,7 @@
     analytics_slo_param_4: 48.77,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-analytics_23_17-oncall", "@pagerduty-analytics_23_17"
 
 "analytics_23_17_logging_slo_0":
   Guarantees 96.34% over 7d window as measured by "logging_slo" with: {
@@ -285,6 +291,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 9588
   }
+  Escalates to "@slack-analytics_23_17-oncall", "@pagerduty-analytics_23_17"
 
 "analytics_23_17_payments_slo_1":
   Guarantees 99.64% over 30d window as measured by "payments_slo" with: {
@@ -295,6 +302,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 9545
   }
+  Escalates to "@slack-analytics_23_17-oncall"
 
 "analytics_23_17_monitoring_slo_0":
   Guarantees 97.69% over 30d window as measured by "monitoring_slo" with: {

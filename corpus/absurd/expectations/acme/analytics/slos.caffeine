@@ -27,6 +27,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_scheduler_slo_2":
   Guarantees 97.82% over 30d window as measured by "scheduler_slo" with: {
@@ -42,6 +43,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_3":
   Guarantees 96.78% over 90d window as measured by "scheduler_slo" with: {
@@ -57,6 +59,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_scheduler_slo_4":
   Guarantees 95.06% over 7d window as measured by "scheduler_slo" with: {
@@ -117,6 +120,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_scheduler_slo_8":
   Guarantees 96.6% over 7d window as measured by "scheduler_slo" with: {
@@ -147,6 +151,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_scheduler_slo_10":
   Guarantees 97.92% over 7d window as measured by "scheduler_slo" with: {
@@ -177,6 +182,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_12":
   Guarantees 97.32% over 30d window as measured by "scheduler_slo" with: {
@@ -252,6 +258,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_17":
   Guarantees 95.06% over 90d window as measured by "scheduler_slo" with: {
@@ -372,3 +379,4 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"

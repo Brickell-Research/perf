@@ -9,6 +9,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "xlqewerwdyb"
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_2_5_shipping_slo_1":
   Guarantees 97.07% over 90d window as measured by "shipping_slo" with: {
@@ -21,6 +22,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "zmpjhoddshpehe"
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_2_5_shipping_slo_2":
   Guarantees 98.35% over 90d window as measured by "shipping_slo" with: {
@@ -54,6 +56,7 @@
     auth_slo_param_3: { key_0: 2866 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-backend_2_5-oncall", "@pagerduty-backend_2_5"
 
 "backend_2_5_auth_slo_1":
   Guarantees 97.3% over 90d window as measured by "auth_slo" with: {
@@ -81,6 +84,7 @@
     auth_slo_param_3: { key_0: 5854, key_1: 3718, key_2: 3245 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_2_5_cart_slo_0":
   Guarantees 95.5% over 30d window as measured by "cart_slo" with: {
@@ -111,6 +115,7 @@
     cart_slo_param_4: 58.49,
     cart_slo_param_5: 652
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_2_5_cart_slo_3":
   Guarantees 98.42% over 7d window as measured by "cart_slo" with: {
@@ -197,6 +202,7 @@
     req_0_field_1: true,
     req_0_field_2: 72.15
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_10_5_scheduler_slo_0":
   Guarantees 97.84% over 30d window as measured by "scheduler_slo" with: {
@@ -230,6 +236,7 @@
     req_0_field_1: false,
     req_0_field_2: 5.68
   }
+  Escalates to "@slack-backend_10_5-oncall"
 
 "backend_10_5_scheduler_slo_3":
   Guarantees 98.22% over 7d window as measured by "scheduler_slo" with: {
@@ -265,6 +272,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "wyjmoe"
   }
+  Escalates to "@slack-backend_10_5-oncall"
 
 "backend_10_5_shipping_slo_2":
   Guarantees 96.65% over 90d window as measured by "shipping_slo" with: {
@@ -289,6 +297,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "wdkodhpelys"
   }
+  Escalates to "@slack-backend_10_5-oncall", "@pagerduty-backend_10_5"
 
 "backend_10_5_catalog_slo_0":
   Guarantees 97.57% over 7d window as measured by "catalog_slo" with: {
@@ -368,6 +377,7 @@
     users_slo_param_3: ["iaqxtpt", "lnnktl", "llvnxlejzw"],
     users_slo_param_4: 47.26
   }
+  Escalates to "@slack-backend_10_5-oncall"
 
 "backend_10_5_users_slo_2":
   Guarantees 95.51% over 7d window as measured by "users_slo" with: {
@@ -386,3 +396,4 @@
     users_slo_param_3: ["fmtxihmqtu", "fpvpbvesqkxzeqw", "sgofq"],
     users_slo_param_4: 84.48
   }
+  Escalates to "@slack-backend_10_5-oncall"

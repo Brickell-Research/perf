@@ -7,6 +7,7 @@
     analytics_slo_param_4: 1.73,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-search_3_13-oncall", "@pagerduty-search_3_13"
 
 "search_3_13_analytics_slo_1":
   Guarantees 97.01% over 7d window as measured by "analytics_slo" with: {
@@ -17,6 +18,7 @@
     analytics_slo_param_4: 46.93,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-search_3_13-oncall", "@pagerduty-search_3_13"
 
 "search_3_13_analytics_slo_2":
   Guarantees 96.72% over 7d window as measured by "analytics_slo" with: {
@@ -37,6 +39,7 @@
     analytics_slo_param_4: 23.21,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-search_3_13-oncall", "@pagerduty-search_3_13"
 
 "search_3_13_analytics_slo_4":
   Guarantees 97.73% over 90d window as measured by "analytics_slo" with: {
@@ -131,6 +134,7 @@
     notifications_slo_param_4: 46.99,
     notifications_slo_param_5: 33.04
   }
+  Escalates to "@slack-search_11_13-oncall"
 
 "search_19_13_inventory_slo_0":
   Guarantees 95.69% over 7d window as measured by "inventory_slo" with: {
@@ -220,6 +224,7 @@
     notifications_slo_param_4: 90.61,
     notifications_slo_param_5: 38.02
   }
+  Escalates to "@slack-search_19_13-oncall", "@pagerduty-search_19_13"
 
 "search_19_13_notifications_slo_3":
   Guarantees 97.13% over 30d window as measured by "notifications_slo" with: {
@@ -240,6 +245,7 @@
     notifications_slo_param_4: 24.72,
     notifications_slo_param_5: 38.96
   }
+  Escalates to "@slack-search_19_13-oncall"
 
 "search_19_13_messaging_slo_0":
   Guarantees 98.17% over 90d window as measured by "messaging_slo" with: {

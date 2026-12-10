@@ -19,6 +19,7 @@
     req_0_field_1: true,
     req_0_field_2: 49.74
   }
+  Escalates to "@slack-identity_1_15-oncall"
 
 "identity_1_15_auth_slo_0":
   Guarantees 95.26% over 90d window as measured by "auth_slo" with: {
@@ -111,6 +112,7 @@
     analytics_slo_param_4: 42.45,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_9_15_analytics_slo_1":
   Guarantees 98.57% over 30d window as measured by "analytics_slo" with: {
@@ -121,6 +123,7 @@
     analytics_slo_param_4: 48.84,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_9_15_analytics_slo_2":
   Guarantees 96.92% over 7d window as measured by "analytics_slo" with: {
@@ -131,6 +134,7 @@
     analytics_slo_param_4: 41.43,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-identity_9_15-oncall", "@pagerduty-identity_9_15"
 
 "identity_9_15_analytics_slo_3":
   Guarantees 98.65% over 90d window as measured by "analytics_slo" with: {
@@ -141,6 +145,7 @@
     analytics_slo_param_4: 93.99,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_17_15_logging_slo_0":
   Guarantees 98.25% over 90d window as measured by "logging_slo" with: {
@@ -156,6 +161,7 @@
     req_0_field_1: true,
     req_0_field_2: 96.81
   }
+  Escalates to "@slack-identity_17_15-oncall", "@pagerduty-identity_17_15"
 
 "identity_17_15_logging_slo_1":
   Guarantees 97.81% over 90d window as measured by "logging_slo" with: {
@@ -171,6 +177,7 @@
     req_0_field_1: false,
     req_0_field_2: 9.9
   }
+  Escalates to "@slack-identity_17_15-oncall", "@pagerduty-identity_17_15"
 
 "identity_17_15_logging_slo_2":
   Guarantees 96.45% over 90d window as measured by "logging_slo" with: {
@@ -186,6 +193,7 @@
     req_0_field_1: true,
     req_0_field_2: 74.86
   }
+  Escalates to "@slack-identity_17_15-oncall"
 
 "identity_17_15_scheduler_slo_0":
   Guarantees 96.89% over 30d window as measured by "scheduler_slo" with: {
@@ -217,6 +225,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "ubnoedz"
   }
+  Escalates to "@slack-identity_17_15-oncall"
 
 "identity_25_15_messaging_slo_0":
   Guarantees 97.02% over 30d window as measured by "messaging_slo" with: {
@@ -253,6 +262,7 @@
     req_0_field_1: false,
     req_0_field_2: 91.62
   }
+  Escalates to "@slack-identity_25_15-oncall", "@pagerduty-identity_25_15"
 
 "identity_25_15_messaging_slo_3":
   Guarantees 99.37% over 90d window as measured by "messaging_slo" with: {

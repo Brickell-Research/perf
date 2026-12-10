@@ -9,6 +9,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "ikxwznifehldz"
   }
+  Escalates to "@slack-analytics_0_17-oncall"
 
 "analytics_0_17_shipping_slo_1":
   Guarantees 96.6% over 90d window as measured by "shipping_slo" with: {
@@ -21,3 +22,4 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "jtbujjeckbt"
   }
+  Escalates to "@slack-analytics_0_17-oncall", "@pagerduty-analytics_0_17"

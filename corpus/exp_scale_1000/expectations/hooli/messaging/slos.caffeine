@@ -7,6 +7,7 @@
     analytics_slo_param_4: 27.07,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-messaging_3_14-oncall"
 
 "messaging_3_14_analytics_slo_1":
   Guarantees 95.27% over 30d window as measured by "analytics_slo" with: {
@@ -37,6 +38,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 4766
   }
+  Escalates to "@slack-messaging_3_14-oncall", "@pagerduty-messaging_3_14"
 
 "messaging_3_14_payments_slo_2":
   Guarantees 98.22% over 7d window as measured by "payments_slo" with: {
@@ -57,6 +59,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 4451
   }
+  Escalates to "@slack-messaging_3_14-oncall", "@pagerduty-messaging_3_14"
 
 "messaging_3_14_payments_slo_4":
   Guarantees 95.74% over 90d window as measured by "payments_slo" with: {
@@ -87,6 +90,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 39.6
   }
+  Escalates to "@slack-messaging_3_14-oncall"
 
 "messaging_3_14_recommendations_slo_2":
   Guarantees 96.89% over 90d window as measured by "recommendations_slo" with: {
@@ -97,3 +101,4 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 32.92
   }
+  Escalates to "@slack-messaging_3_14-oncall"

@@ -84,6 +84,7 @@
     cart_slo_param_4: 52.12,
     cart_slo_param_5: 168
   }
+  Escalates to "@slack-sre_15_11-oncall", "@pagerduty-sre_15_11"
 
 "sre_15_11_checkout_slo_0":
   Guarantees 99.94% over 90d window as measured by "checkout_slo" with: {
@@ -93,6 +94,7 @@
     checkout_slo_param_3: 18.26,
     req_2_field_0: "ikhxgp"
   }
+  Escalates to "@slack-sre_15_11-oncall"
 
 "sre_15_11_checkout_slo_1":
   Guarantees 99.37% over 30d window as measured by "checkout_slo" with: {
@@ -111,6 +113,7 @@
     checkout_slo_param_3: 18.19,
     req_2_field_0: "powpc"
   }
+  Escalates to "@slack-sre_15_11-oncall"
 
 "sre_15_11_checkout_slo_3":
   Guarantees 95.63% over 30d window as measured by "checkout_slo" with: {

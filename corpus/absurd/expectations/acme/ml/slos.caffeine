@@ -123,6 +123,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_profiles_slo_7":
   Guarantees 95.19% over 30d window as measured by "profiles_slo" with: {
@@ -177,6 +178,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_profiles_slo_10":
   Guarantees 95.21% over 7d window as measured by "profiles_slo" with: {
@@ -267,6 +269,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_profiles_slo_15":
   Guarantees 96.07% over 7d window as measured by "profiles_slo" with: {
@@ -285,6 +288,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_profiles_slo_16":
   Guarantees 99.28% over 7d window as measured by "profiles_slo" with: {
@@ -357,6 +361,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_profiles_slo_20":
   Guarantees 97.14% over 90d window as measured by "profiles_slo" with: {
@@ -375,6 +380,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_profiles_slo_21":
   Guarantees 95.49% over 7d window as measured by "profiles_slo" with: {
@@ -429,6 +435,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_profiles_slo_24":
   Guarantees 98.0% over 7d window as measured by "profiles_slo" with: {
@@ -447,3 +454,4 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"

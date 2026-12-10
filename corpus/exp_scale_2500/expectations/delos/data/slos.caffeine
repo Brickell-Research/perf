@@ -94,6 +94,7 @@
     req_0_field_1: true,
     req_0_field_2: 47.79
   }
+  Escalates to "@slack-data_6_7-oncall", "@pagerduty-data_6_7"
 
 "data_6_7_scheduler_slo_4":
   Guarantees 96.76% over 30d window as measured by "scheduler_slo" with: {
@@ -105,6 +106,7 @@
     req_0_field_1: false,
     req_0_field_2: 56.39
   }
+  Escalates to "@slack-data_6_7-oncall", "@pagerduty-data_6_7"
 
 "data_6_7_payments_slo_0":
   Guarantees 96.5% over 7d window as measured by "payments_slo" with: {
@@ -135,6 +137,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 7307
   }
+  Escalates to "@slack-data_6_7-oncall", "@pagerduty-data_6_7"
 
 "data_6_7_payments_slo_3":
   Guarantees 98.5% over 90d window as measured by "payments_slo" with: {

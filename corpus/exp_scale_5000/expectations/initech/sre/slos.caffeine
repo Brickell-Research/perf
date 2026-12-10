@@ -8,6 +8,7 @@
     monitoring_slo_param_5: 63.6,
     monitoring_slo_param_6: 40.46
   }
+  Escalates to "@slack-sre_2_11-oncall", "@pagerduty-sre_2_11"
 
 "sre_2_11_monitoring_slo_1":
   Guarantees 98.65% over 7d window as measured by "monitoring_slo" with: {
@@ -30,6 +31,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "jqjvzdkeiihbhhl"
   }
+  Escalates to "@slack-sre_10_11-oncall"
 
 "sre_10_11_profiles_slo_1":
   Guarantees 98.06% over 7d window as measured by "profiles_slo" with: {
@@ -87,6 +89,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "bcaypdw"
   }
+  Escalates to "@slack-sre_10_11-oncall"
 
 "sre_10_11_inventory_slo_0":
   Guarantees 98.57% over 90d window as measured by "inventory_slo" with: {
@@ -100,6 +103,7 @@
     inventory_slo_param_7: 80.34,
     req_1_field_0: "hzpfttjkkrfcipu"
   }
+  Escalates to "@slack-sre_10_11-oncall"
 
 "sre_10_11_scheduler_slo_0":
   Guarantees 95.01% over 30d window as measured by "scheduler_slo" with: {
@@ -140,6 +144,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "hvgezugkvlven"
   }
+  Escalates to "@slack-sre_18_11-oncall"
 
 "sre_18_11_profiles_slo_1":
   Guarantees 95.09% over 30d window as measured by "profiles_slo" with: {
@@ -255,6 +260,7 @@
     req_0_field_1: true,
     req_0_field_2: 53.3
   }
+  Escalates to "@slack-sre_26_11-oncall", "@pagerduty-sre_26_11"
 
 "sre_26_11_messaging_slo_2":
   Guarantees 98.23% over 30d window as measured by "messaging_slo" with: {
@@ -267,3 +273,4 @@
     req_0_field_1: false,
     req_0_field_2: 14.43
   }
+  Escalates to "@slack-sre_26_11-oncall"

@@ -17,6 +17,7 @@
     cart_slo_param_4: 59.28,
     cart_slo_param_5: 794
   }
+  Escalates to "@slack-platform_7_0-oncall"
 
 "platform_7_0_cart_slo_2":
   Guarantees 95.65% over 90d window as measured by "cart_slo" with: {
@@ -77,6 +78,7 @@
     req_0_field_1: false,
     req_0_field_2: 41.59
   }
+  Escalates to "@slack-platform_15_0-oncall"
 
 "platform_15_0_cart_slo_0":
   Guarantees 97.05% over 30d window as measured by "cart_slo" with: {
@@ -87,6 +89,7 @@
     cart_slo_param_4: 20.52,
     cart_slo_param_5: 96
   }
+  Escalates to "@slack-platform_15_0-oncall"
 
 "platform_15_0_search_slo_0":
   Guarantees 95.38% over 7d window as measured by "search_slo" with: {
@@ -127,6 +130,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "lzqeepgnjdqljn"
   }
+  Escalates to "@slack-platform_15_0-oncall", "@pagerduty-platform_15_0"
 
 "platform_15_0_inventory_slo_0":
   Guarantees 99.71% over 7d window as measured by "inventory_slo" with: {
@@ -153,6 +157,7 @@
     inventory_slo_param_7: 20.8,
     req_1_field_0: "shssluvy"
   }
+  Escalates to "@slack-platform_15_0-oncall", "@pagerduty-platform_15_0"
 
 "platform_15_0_users_slo_0":
   Guarantees 99.85% over 30d window as measured by "users_slo" with: {
@@ -171,6 +176,7 @@
     users_slo_param_3: ["rksstm"],
     users_slo_param_4: 98.66
   }
+  Escalates to "@slack-platform_15_0-oncall"
 
 "platform_15_0_users_slo_2":
   Guarantees 98.24% over 30d window as measured by "users_slo" with: {
@@ -198,6 +204,7 @@
     users_slo_param_3: ["nyqpio", "ulybdhvgdqomkbq", "ltwsuqqcflgpamc", "dkofygcejt"],
     users_slo_param_4: 37.85
   }
+  Escalates to "@slack-platform_15_0-oncall", "@pagerduty-platform_15_0"
 
 "platform_23_0_analytics_slo_0":
   Guarantees 96.07% over 7d window as measured by "analytics_slo" with: {
@@ -218,6 +225,7 @@
     analytics_slo_param_4: 27.58,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-platform_23_0-oncall", "@pagerduty-platform_23_0"
 
 "platform_23_0_analytics_slo_2":
   Guarantees 95.06% over 90d window as measured by "analytics_slo" with: {

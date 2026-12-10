@@ -27,6 +27,7 @@
     catalog_slo_param_9: 56.89,
     catalog_slo_param_10: "raupuixotnook"
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_catalog_slo_2":
   Guarantees 99.19% over 30d window as measured by "catalog_slo" with: {
@@ -57,6 +58,7 @@
     catalog_slo_param_9: 54.55,
     catalog_slo_param_10: "wcdrdrbmjzybrzp"
   }
+  Escalates to "@slack-search-oncall"
 
 "search_catalog_slo_4":
   Guarantees 99.73% over 30d window as measured by "catalog_slo" with: {
@@ -72,6 +74,7 @@
     catalog_slo_param_9: 54.49,
     catalog_slo_param_10: "jvfjuykvkyv"
   }
+  Escalates to "@slack-search-oncall"
 
 "search_catalog_slo_5":
   Guarantees 99.99% over 90d window as measured by "catalog_slo" with: {
@@ -117,6 +120,7 @@
     catalog_slo_param_9: 53.51,
     catalog_slo_param_10: "zjwscahnyltrhs"
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_catalog_slo_8":
   Guarantees 95.84% over 7d window as measured by "catalog_slo" with: {
@@ -177,6 +181,7 @@
     catalog_slo_param_9: 53.41,
     catalog_slo_param_10: "mgyetrdrczkasle"
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_catalog_slo_12":
   Guarantees 95.23% over 7d window as measured by "catalog_slo" with: {
@@ -327,6 +332,7 @@
     catalog_slo_param_9: 49.27,
     catalog_slo_param_10: "pzmuov"
   }
+  Escalates to "@slack-search-oncall"
 
 "search_catalog_slo_22":
   Guarantees 99.8% over 30d window as measured by "catalog_slo" with: {
@@ -357,6 +363,7 @@
     catalog_slo_param_9: 53.02,
     catalog_slo_param_10: "oloazmmyh"
   }
+  Escalates to "@slack-search-oncall"
 
 "search_catalog_slo_24":
   Guarantees 99.56% over 90d window as measured by "catalog_slo" with: {
@@ -372,3 +379,4 @@
     catalog_slo_param_9: 52.71,
     catalog_slo_param_10: "lhfgnhpjimnfawd"
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"

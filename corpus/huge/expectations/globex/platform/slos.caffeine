@@ -8,6 +8,7 @@
     gateway_slo_param_5: false,
     gateway_slo_param_6: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_gateway_slo_1":
   Guarantees 97.46% over 90d window as measured by "gateway_slo" with: {
@@ -19,6 +20,7 @@
     gateway_slo_param_5: false,
     gateway_slo_param_6: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_gateway_slo_2":
   Guarantees 99.74% over 7d window as measured by "gateway_slo" with: {
@@ -63,6 +65,7 @@
     gateway_slo_param_5: true,
     gateway_slo_param_6: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_gateway_slo_6":
   Guarantees 95.07% over 7d window as measured by "gateway_slo" with: {
@@ -98,6 +101,7 @@
     messaging_slo_param_7: false,
     messaging_slo_param_8: "mjhvtmojlp"
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_messaging_slo_1":
   Guarantees 96.13% over 90d window as measured by "messaging_slo" with: {
@@ -111,6 +115,7 @@
     messaging_slo_param_7: true,
     messaging_slo_param_8: "tuokrkptrz"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_messaging_slo_2":
   Guarantees 99.3% over 30d window as measured by "messaging_slo" with: {
@@ -124,6 +129,7 @@
     messaging_slo_param_7: false,
     messaging_slo_param_8: "kshkflpmpbmaias"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_messaging_slo_3":
   Guarantees 99.5% over 30d window as measured by "messaging_slo" with: {
@@ -163,6 +169,7 @@
     messaging_slo_param_7: true,
     messaging_slo_param_8: "bfhtkjnangnhv"
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_messaging_slo_6":
   Guarantees 98.94% over 30d window as measured by "messaging_slo" with: {
@@ -269,6 +276,7 @@
     scheduler_slo_param_10: "biinactobnqj",
     scheduler_slo_param_11: "canary"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_scheduler_slo_5":
   Guarantees 98.88% over 7d window as measured by "scheduler_slo" with: {

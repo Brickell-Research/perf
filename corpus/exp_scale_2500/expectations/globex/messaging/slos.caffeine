@@ -21,6 +21,7 @@
     orders_slo_param_2: 445,
     orders_slo_param_3: "lxocmuh"
   }
+  Escalates to "@slack-messaging_1_14-oncall", "@pagerduty-messaging_1_14"
 
 "messaging_1_14_orders_slo_3":
   Guarantees 95.36% over 7d window as measured by "orders_slo" with: {
@@ -48,6 +49,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 54.8
   }
+  Escalates to "@slack-messaging_1_14-oncall"
 
 "messaging_1_14_profiles_slo_0":
   Guarantees 98.17% over 7d window as measured by "profiles_slo" with: {
@@ -81,6 +83,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "ucastmashkg"
   }
+  Escalates to "@slack-messaging_1_14-oncall", "@pagerduty-messaging_1_14"
 
 "messaging_1_14_profiles_slo_3":
   Guarantees 97.95% over 30d window as measured by "profiles_slo" with: {
@@ -92,6 +95,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "wxdfxmkbq"
   }
+  Escalates to "@slack-messaging_1_14-oncall"
 
 "messaging_1_14_catalog_slo_0":
   Guarantees 96.0% over 90d window as measured by "catalog_slo" with: {
@@ -102,6 +106,7 @@
     catalog_slo_param_4: 53.63,
     catalog_slo_param_5: 62.88
   }
+  Escalates to "@slack-messaging_1_14-oncall", "@pagerduty-messaging_1_14"
 
 "messaging_1_14_catalog_slo_1":
   Guarantees 96.69% over 90d window as measured by "catalog_slo" with: {
@@ -112,6 +117,7 @@
     catalog_slo_param_4: 21.8,
     catalog_slo_param_5: 61.75
   }
+  Escalates to "@slack-messaging_1_14-oncall"
 
 "messaging_1_14_catalog_slo_2":
   Guarantees 98.91% over 7d window as measured by "catalog_slo" with: {
@@ -154,6 +160,7 @@
     orders_slo_param_2: 296,
     orders_slo_param_3: "ygqfd"
   }
+  Escalates to "@slack-messaging_9_14-oncall", "@pagerduty-messaging_9_14"
 
 "messaging_9_14_orders_slo_4":
   Guarantees 99.78% over 30d window as measured by "orders_slo" with: {
@@ -162,6 +169,7 @@
     orders_slo_param_2: 268,
     orders_slo_param_3: "kvouxecpguprzrp"
   }
+  Escalates to "@slack-messaging_9_14-oncall", "@pagerduty-messaging_9_14"
 
 "messaging_9_14_shipping_slo_0":
   Guarantees 99.72% over 7d window as measured by "shipping_slo" with: {

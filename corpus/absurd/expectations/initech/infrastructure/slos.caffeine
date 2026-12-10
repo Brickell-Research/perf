@@ -23,6 +23,7 @@
     req_4_field_0: "leewwkwmoht",
     req_4_field_1: 57.48
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_secrets_manager_slo_2":
   Guarantees 97.4% over 7d window as measured by "secrets_manager_slo" with: {
@@ -36,6 +37,7 @@
     req_4_field_0: "qdtsgnioggo",
     req_4_field_1: 44.93
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_secrets_manager_slo_3":
   Guarantees 97.55% over 30d window as measured by "secrets_manager_slo" with: {
@@ -62,6 +64,7 @@
     req_4_field_0: "zgojfpiznfn",
     req_4_field_1: 98.3
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_secrets_manager_slo_5":
   Guarantees 96.65% over 7d window as measured by "secrets_manager_slo" with: {
@@ -114,6 +117,7 @@
     req_4_field_0: "enxggorjeol",
     req_4_field_1: 60.6
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_secrets_manager_slo_9":
   Guarantees 95.18% over 90d window as measured by "secrets_manager_slo" with: {
@@ -244,6 +248,7 @@
     req_4_field_0: "cmrcfnqhgbra",
     req_4_field_1: 71.73
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_secrets_manager_slo_19":
   Guarantees 95.63% over 7d window as measured by "secrets_manager_slo" with: {
@@ -283,6 +288,7 @@
     req_4_field_0: "cjriuzjo",
     req_4_field_1: 74.47
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_secrets_manager_slo_22":
   Guarantees 95.95% over 7d window as measured by "secrets_manager_slo" with: {

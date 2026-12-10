@@ -17,6 +17,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 84.21
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_2":
   Guarantees 95.62% over 7d window as measured by "analytics_slo" with: {
@@ -37,6 +38,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 86.27
   }
+  Escalates to "@slack-data-oncall"
 
 "data_analytics_slo_4":
   Guarantees 96.51% over 30d window as measured by "analytics_slo" with: {
@@ -67,6 +69,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 39.16
   }
+  Escalates to "@slack-data-oncall"
 
 "data_analytics_slo_7":
   Guarantees 99.52% over 90d window as measured by "analytics_slo" with: {
@@ -167,6 +170,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 33.48
   }
+  Escalates to "@slack-data-oncall"
 
 "data_analytics_slo_17":
   Guarantees 98.72% over 30d window as measured by "analytics_slo" with: {
@@ -187,6 +191,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 38.54
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_19":
   Guarantees 99.79% over 30d window as measured by "analytics_slo" with: {
@@ -217,6 +222,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 84.15
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_22":
   Guarantees 95.6% over 90d window as measured by "analytics_slo" with: {

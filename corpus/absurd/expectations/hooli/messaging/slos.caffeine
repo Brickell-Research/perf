@@ -29,6 +29,7 @@
     req_4_field_0: "ausfmfznyoywe",
     req_4_field_1: 77.28
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_etl_pipeline_slo_2":
   Guarantees 95.5% over 30d window as measured by "etl_pipeline_slo" with: {
@@ -61,6 +62,7 @@
     req_4_field_0: "hkxhfmfs",
     req_4_field_1: 20.54
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_etl_pipeline_slo_4":
   Guarantees 95.58% over 7d window as measured by "etl_pipeline_slo" with: {
@@ -93,6 +95,7 @@
     req_4_field_0: "iyewpiimyjj",
     req_4_field_1: 9.62
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_etl_pipeline_slo_6":
   Guarantees 96.89% over 90d window as measured by "etl_pipeline_slo" with: {
@@ -269,6 +272,7 @@
     req_4_field_0: "vixnbbbfpnnjc",
     req_4_field_1: 19.81
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_etl_pipeline_slo_16":
   Guarantees 97.66% over 30d window as measured by "etl_pipeline_slo" with: {
@@ -285,6 +289,7 @@
     req_4_field_0: "jfojd",
     req_4_field_1: 93.62
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_etl_pipeline_slo_17":
   Guarantees 96.1% over 7d window as measured by "etl_pipeline_slo" with: {
@@ -401,6 +406,7 @@
     req_4_field_0: "gjqqsfkzxwuz",
     req_4_field_1: 13.85
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_etl_pipeline_slo_24":
   Guarantees 97.31% over 7d window as measured by "etl_pipeline_slo" with: {

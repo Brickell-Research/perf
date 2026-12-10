@@ -31,6 +31,7 @@
     event_bus_slo_param_11: 8242,
     req_4_field_0: 57.24
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_2":
   Guarantees 95.38% over 7d window as measured by "event_bus_slo" with: {
@@ -65,6 +66,7 @@
     event_bus_slo_param_11: 210,
     req_4_field_0: 97.62
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_4":
   Guarantees 98.11% over 90d window as measured by "event_bus_slo" with: {
@@ -116,6 +118,7 @@
     event_bus_slo_param_11: 478,
     req_4_field_0: 50.78
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_7":
   Guarantees 99.96% over 7d window as measured by "event_bus_slo" with: {
@@ -133,6 +136,7 @@
     event_bus_slo_param_11: 7446,
     req_4_field_0: 66.42
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_8":
   Guarantees 98.85% over 90d window as measured by "event_bus_slo" with: {
@@ -167,6 +171,7 @@
     event_bus_slo_param_11: 7338,
     req_4_field_0: 98.8
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_10":
   Guarantees 98.9% over 30d window as measured by "event_bus_slo" with: {
@@ -184,6 +189,7 @@
     event_bus_slo_param_11: 3477,
     req_4_field_0: 29.9
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_11":
   Guarantees 95.87% over 30d window as measured by "event_bus_slo" with: {
@@ -235,6 +241,7 @@
     event_bus_slo_param_11: 8383,
     req_4_field_0: 16.68
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_14":
   Guarantees 98.64% over 90d window as measured by "event_bus_slo" with: {
@@ -252,3 +259,4 @@
     event_bus_slo_param_11: 6792,
     req_4_field_0: 59.77
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"

@@ -17,6 +17,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 27.91
   }
+  Escalates to "@slack-devops_7_10-oncall", "@pagerduty-devops_7_10"
 
 "devops_7_10_recommendations_slo_2":
   Guarantees 96.46% over 30d window as measured by "recommendations_slo" with: {
@@ -61,6 +62,7 @@
     gateway_slo_param_6: 43.07,
     req_1_field_0: "kydoe"
   }
+  Escalates to "@slack-devops_7_10-oncall", "@pagerduty-devops_7_10"
 
 "devops_7_10_gateway_slo_2":
   Guarantees 98.89% over 30d window as measured by "gateway_slo" with: {
@@ -85,6 +87,7 @@
     gateway_slo_param_6: 88.21,
     req_1_field_0: "fqtyfmeuxvdgj"
   }
+  Escalates to "@slack-devops_7_10-oncall"
 
 "devops_7_10_gateway_slo_4":
   Guarantees 98.21% over 7d window as measured by "gateway_slo" with: {
@@ -108,6 +111,7 @@
     monitoring_slo_param_5: 56.54,
     monitoring_slo_param_6: 21.05
   }
+  Escalates to "@slack-devops_7_10-oncall"
 
 "devops_7_10_monitoring_slo_1":
   Guarantees 98.92% over 90d window as measured by "monitoring_slo" with: {
@@ -130,6 +134,7 @@
     monitoring_slo_param_5: 47.64,
     monitoring_slo_param_6: 57.24
   }
+  Escalates to "@slack-devops_7_10-oncall"
 
 "devops_7_10_monitoring_slo_3":
   Guarantees 98.37% over 30d window as measured by "monitoring_slo" with: {
@@ -141,6 +146,7 @@
     monitoring_slo_param_5: 61.31,
     monitoring_slo_param_6: 36.3
   }
+  Escalates to "@slack-devops_7_10-oncall", "@pagerduty-devops_7_10"
 
 "devops_7_10_shipping_slo_0":
   Guarantees 95.87% over 90d window as measured by "shipping_slo" with: {
@@ -207,3 +213,4 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 8387
   }
+  Escalates to "@slack-devops_7_10-oncall", "@pagerduty-devops_7_10"

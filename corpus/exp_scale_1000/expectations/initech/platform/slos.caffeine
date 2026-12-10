@@ -5,6 +5,7 @@
     orders_slo_param_2: 195,
     orders_slo_param_3: "watxqsd"
   }
+  Escalates to "@slack-platform_2_0-oncall", "@pagerduty-platform_2_0"
 
 "platform_2_0_orders_slo_1":
   Guarantees 95.24% over 30d window as measured by "orders_slo" with: {
@@ -49,6 +50,7 @@
     catalog_slo_param_4: 21.6,
     catalog_slo_param_5: 48.93
   }
+  Escalates to "@slack-platform_2_0-oncall"
 
 "platform_2_0_catalog_slo_2":
   Guarantees 95.83% over 90d window as measured by "catalog_slo" with: {
@@ -69,6 +71,7 @@
     billing_slo_param_4: 37.15,
     billing_slo_param_5: 84.8
   }
+  Escalates to "@slack-platform_2_0-oncall"
 
 "platform_2_0_billing_slo_1":
   Guarantees 96.26% over 7d window as measured by "billing_slo" with: {
@@ -79,6 +82,7 @@
     billing_slo_param_4: 33.72,
     billing_slo_param_5: 3.82
   }
+  Escalates to "@slack-platform_2_0-oncall"
 
 "platform_2_0_gateway_slo_0":
   Guarantees 95.97% over 30d window as measured by "gateway_slo" with: {
@@ -115,6 +119,7 @@
     gateway_slo_param_6: 22.87,
     req_1_field_0: "hsynplgwxzop"
   }
+  Escalates to "@slack-platform_2_0-oncall", "@pagerduty-platform_2_0"
 
 "platform_2_0_profiles_slo_0":
   Guarantees 99.96% over 90d window as measured by "profiles_slo" with: {

@@ -27,6 +27,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 4780
   }
+  Escalates to "@slack-networking_14_19-oncall", "@pagerduty-networking_14_19"
 
 "networking_22_19_catalog_slo_0":
   Guarantees 96.88% over 90d window as measured by "catalog_slo" with: {
@@ -37,3 +38,4 @@
     catalog_slo_param_4: 90.29,
     catalog_slo_param_5: 12.63
   }
+  Escalates to "@slack-networking_22_19-oncall"

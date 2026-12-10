@@ -7,6 +7,7 @@
     notifications_slo_param_4: 30.91,
     notifications_slo_param_5: 3.18
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
 
 "frontend_0_6_notifications_slo_1":
   Guarantees 95.23% over 7d window as measured by "notifications_slo" with: {
@@ -48,6 +49,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "ttsavdtkhuem"
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
 
 "frontend_0_6_profiles_slo_1":
   Guarantees 99.93% over 30d window as measured by "profiles_slo" with: {
@@ -85,6 +87,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "npxvvba"
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
 
 "frontend_0_6_profiles_slo_4":
   Guarantees 95.68% over 30d window as measured by "profiles_slo" with: {
@@ -106,6 +109,7 @@
     billing_slo_param_4: 51.98,
     billing_slo_param_5: 72.3
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
 
 "frontend_0_6_billing_slo_1":
   Guarantees 99.31% over 7d window as measured by "billing_slo" with: {
@@ -116,6 +120,7 @@
     billing_slo_param_4: 31.0,
     billing_slo_param_5: 77.55
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
 
 "frontend_0_6_billing_slo_2":
   Guarantees 95.63% over 30d window as measured by "billing_slo" with: {
@@ -136,6 +141,7 @@
     billing_slo_param_4: 62.3,
     billing_slo_param_5: 35.89
   }
+  Escalates to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_billing_slo_4":
   Guarantees 99.25% over 30d window as measured by "billing_slo" with: {
@@ -146,6 +152,7 @@
     billing_slo_param_4: 55.24,
     billing_slo_param_5: 1.73
   }
+  Escalates to "@slack-frontend_0_6-oncall"
 
 "frontend_8_6_checkout_slo_0":
   Guarantees 97.94% over 90d window as measured by "checkout_slo" with: {
@@ -183,6 +190,7 @@
     users_slo_param_3: ["lbygwks", "favmuu", "svxaxrsjqg", "cbjimogypd"],
     users_slo_param_4: 15.48
   }
+  Escalates to "@slack-frontend_8_6-oncall", "@pagerduty-frontend_8_6"
 
 "frontend_8_6_users_slo_2":
   Guarantees 97.27% over 90d window as measured by "users_slo" with: {
@@ -192,6 +200,7 @@
     users_slo_param_3: ["ogtonuipphkj", "kaibatctria", "mcwskbjqxw", "mftotuxkmcinm"],
     users_slo_param_4: 52.39
   }
+  Escalates to "@slack-frontend_8_6-oncall", "@pagerduty-frontend_8_6"
 
 "frontend_16_6_search_slo_0":
   Guarantees 96.11% over 90d window as measured by "search_slo" with: {
@@ -202,6 +211,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "giafdix"
   }
+  Escalates to "@slack-frontend_16_6-oncall", "@pagerduty-frontend_16_6"
 
 "frontend_16_6_search_slo_1":
   Guarantees 98.01% over 7d window as measured by "search_slo" with: {
@@ -222,6 +232,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "ewuvohkwk"
   }
+  Escalates to "@slack-frontend_16_6-oncall"
 
 "frontend_16_6_search_slo_3":
   Guarantees 98.39% over 30d window as measured by "search_slo" with: {
@@ -294,6 +305,7 @@
     req_0_field_1: true,
     req_0_field_2: 14.65
   }
+  Escalates to "@slack-frontend_24_6-oncall", "@pagerduty-frontend_24_6"
 
 "frontend_24_6_logging_slo_1":
   Guarantees 96.42% over 7d window as measured by "logging_slo" with: {
@@ -333,6 +345,7 @@
     checkout_slo_param_3: 50.19,
     req_2_field_0: "nydynu"
   }
+  Escalates to "@slack-frontend_24_6-oncall", "@pagerduty-frontend_24_6"
 
 "frontend_24_6_checkout_slo_1":
   Guarantees 98.19% over 7d window as measured by "checkout_slo" with: {
@@ -342,6 +355,7 @@
     checkout_slo_param_3: 61.36,
     req_2_field_0: "duinwwhbkjbqjh"
   }
+  Escalates to "@slack-frontend_24_6-oncall"
 
 "frontend_24_6_checkout_slo_2":
   Guarantees 95.84% over 30d window as measured by "checkout_slo" with: {

@@ -23,6 +23,7 @@
     inventory_slo_param_7: 84.35,
     req_1_field_0: "jurgvwoh"
   }
+  Escalates to "@slack-networking_4_19-oncall", "@pagerduty-networking_4_19"
 
 "networking_4_19_inventory_slo_2":
   Guarantees 98.92% over 7d window as measured by "inventory_slo" with: {
@@ -36,6 +37,7 @@
     inventory_slo_param_7: 53.3,
     req_1_field_0: "hwglvypfliithba"
   }
+  Escalates to "@slack-networking_4_19-oncall", "@pagerduty-networking_4_19"
 
 "networking_4_19_inventory_slo_3":
   Guarantees 96.56% over 30d window as measured by "inventory_slo" with: {

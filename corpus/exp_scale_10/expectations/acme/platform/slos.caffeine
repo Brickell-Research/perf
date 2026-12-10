@@ -25,6 +25,7 @@
     checkout_slo_param_3: 38.05,
     req_2_field_0: "odsjeh"
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_checkout_slo_2":
   Guarantees 99.89% over 90d window as measured by "checkout_slo" with: {
@@ -34,6 +35,7 @@
     checkout_slo_param_3: 31.71,
     req_2_field_0: "kkplb"
   }
+  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
 
 "platform_0_0_cart_slo_0":
   Guarantees 97.25% over 90d window as measured by "cart_slo" with: {
@@ -44,6 +46,7 @@
     cart_slo_param_4: 49.38,
     cart_slo_param_5: 507
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_cart_slo_1":
   Guarantees 99.99% over 30d window as measured by "cart_slo" with: {
@@ -64,6 +67,7 @@
     cart_slo_param_4: 55.45,
     cart_slo_param_5: 439
   }
+  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
 
 "platform_0_0_messaging_slo_0":
   Guarantees 95.02% over 7d window as measured by "messaging_slo" with: {

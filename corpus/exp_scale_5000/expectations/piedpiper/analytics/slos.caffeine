@@ -15,6 +15,7 @@
     checkout_slo_param_3: 48.23,
     req_2_field_0: "pvqrdcxeki"
   }
+  Escalates to "@slack-analytics_4_17-oncall"
 
 "analytics_4_17_checkout_slo_2":
   Guarantees 96.07% over 30d window as measured by "checkout_slo" with: {
@@ -24,6 +25,7 @@
     checkout_slo_param_3: 16.29,
     req_2_field_0: "omosthwzidvt"
   }
+  Escalates to "@slack-analytics_4_17-oncall"
 
 "analytics_4_17_checkout_slo_3":
   Guarantees 96.26% over 90d window as measured by "checkout_slo" with: {
@@ -97,6 +99,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "yvozlz"
   }
+  Escalates to "@slack-analytics_12_17-oncall"
 
 "analytics_12_17_auth_slo_0":
   Guarantees 96.62% over 90d window as measured by "auth_slo" with: {
@@ -106,6 +109,7 @@
     auth_slo_param_3: { key_0: 7355, key_1: 3114 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-analytics_12_17-oncall", "@pagerduty-analytics_12_17"
 
 "analytics_12_17_auth_slo_1":
   Guarantees 97.93% over 30d window as measured by "auth_slo" with: {
@@ -115,6 +119,7 @@
     auth_slo_param_3: { key_0: 1200, key_1: 1367 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-analytics_12_17-oncall", "@pagerduty-analytics_12_17"
 
 "analytics_12_17_auth_slo_2":
   Guarantees 97.26% over 90d window as measured by "auth_slo" with: {
@@ -124,6 +129,7 @@
     auth_slo_param_3: { key_0: 5869 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-analytics_12_17-oncall", "@pagerduty-analytics_12_17"
 
 "analytics_20_17_cart_slo_0":
   Guarantees 97.08% over 30d window as measured by "cart_slo" with: {
@@ -176,6 +182,7 @@
     auth_slo_param_3: { key_0: 6224, key_1: 4534 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-analytics_20_17-oncall"
 
 "analytics_20_17_catalog_slo_0":
   Guarantees 97.4% over 7d window as measured by "catalog_slo" with: {
@@ -206,6 +213,7 @@
     catalog_slo_param_4: 25.95,
     catalog_slo_param_5: 85.22
   }
+  Escalates to "@slack-analytics_20_17-oncall", "@pagerduty-analytics_20_17"
 
 "analytics_20_17_catalog_slo_3":
   Guarantees 98.51% over 7d window as measured by "catalog_slo" with: {

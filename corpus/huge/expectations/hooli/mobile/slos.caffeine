@@ -17,6 +17,7 @@
     analytics_slo_param_4: 39.98,
     analytics_slo_param_5: 66.88
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_analytics_slo_2":
   Guarantees 99.45% over 7d window as measured by "analytics_slo" with: {
@@ -47,6 +48,7 @@
     analytics_slo_param_4: 60.82,
     analytics_slo_param_5: 67.31
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_analytics_slo_5":
   Guarantees 95.65% over 90d window as measured by "analytics_slo" with: {
@@ -129,6 +131,7 @@
     search_slo_param_7: [31.64, 87.03, 21.17],
     search_slo_param_8: 8
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_search_slo_4":
   Guarantees 96.26% over 7d window as measured by "search_slo" with: {
@@ -168,6 +171,7 @@
     search_slo_param_7: [25.52, 61.31, 38.73],
     search_slo_param_8: 85
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_search_slo_7":
   Guarantees 97.32% over 7d window as measured by "search_slo" with: {
@@ -231,6 +235,7 @@
     recommendations_slo_param_4: 61.24,
     recommendations_slo_param_5: 81.08
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_recommendations_slo_5":
   Guarantees 97.2% over 30d window as measured by "recommendations_slo" with: {
@@ -251,6 +256,7 @@
     recommendations_slo_param_4: 52.06,
     recommendations_slo_param_5: 74.32
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_recommendations_slo_7":
   Guarantees 97.78% over 30d window as measured by "recommendations_slo" with: {
@@ -261,3 +267,4 @@
     recommendations_slo_param_4: 51.98,
     recommendations_slo_param_5: 34.27
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"

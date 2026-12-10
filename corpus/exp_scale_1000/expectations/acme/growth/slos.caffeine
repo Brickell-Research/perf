@@ -42,6 +42,7 @@
     auth_slo_param_3: { key_0: 7591 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-growth_0_2-oncall", "@pagerduty-growth_0_2"
 
 "growth_0_2_users_slo_0":
   Guarantees 95.48% over 7d window as measured by "users_slo" with: {

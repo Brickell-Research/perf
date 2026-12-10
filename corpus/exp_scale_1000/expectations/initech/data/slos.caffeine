@@ -6,6 +6,7 @@
     checkout_slo_param_3: 37.93,
     req_2_field_0: "gihysqgodddiz"
   }
+  Escalates to "@slack-data_2_7-oncall"
 
 "data_2_7_checkout_slo_1":
   Guarantees 96.89% over 30d window as measured by "checkout_slo" with: {
@@ -42,6 +43,7 @@
     checkout_slo_param_3: 47.16,
     req_2_field_0: "dyxtguquc"
   }
+  Escalates to "@slack-data_2_7-oncall"
 
 "data_2_7_notifications_slo_0":
   Guarantees 96.56% over 7d window as measured by "notifications_slo" with: {
@@ -52,3 +54,4 @@
     notifications_slo_param_4: 64.82,
     notifications_slo_param_5: 81.62
   }
+  Escalates to "@slack-data_2_7-oncall"

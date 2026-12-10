@@ -21,6 +21,7 @@
     inventory_slo_param_2: 10.34,
     inventory_slo_param_3: true
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_inventory_slo_3":
   Guarantees 96.66% over 90d window as measured by "inventory_slo" with: {

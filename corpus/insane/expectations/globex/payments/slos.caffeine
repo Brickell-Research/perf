@@ -42,6 +42,7 @@
     users_slo_param_9: true,
     users_slo_param_10: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_users_slo_3":
   Guarantees 96.93% over 7d window as measured by "users_slo" with: {
@@ -72,6 +73,7 @@
     users_slo_param_9: true,
     users_slo_param_10: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_users_slo_5":
   Guarantees 97.03% over 7d window as measured by "users_slo" with: {
@@ -87,6 +89,7 @@
     users_slo_param_9: true,
     users_slo_param_10: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_users_slo_6":
   Guarantees 98.53% over 7d window as measured by "users_slo" with: {
@@ -117,6 +120,7 @@
     users_slo_param_9: true,
     users_slo_param_10: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_users_slo_8":
   Guarantees 98.22% over 30d window as measured by "users_slo" with: {
@@ -177,6 +181,7 @@
     users_slo_param_9: false,
     users_slo_param_10: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_users_slo_12":
   Guarantees 95.58% over 7d window as measured by "users_slo" with: {
@@ -207,6 +212,7 @@
     users_slo_param_9: true,
     users_slo_param_10: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_users_slo_14":
   Guarantees 97.78% over 30d window as measured by "users_slo" with: {
@@ -222,3 +228,4 @@
     users_slo_param_9: true,
     users_slo_param_10: false
   }
+  Escalates to "@slack-payments-oncall"

@@ -192,6 +192,7 @@
     firewall_slo_param_7: 73,
     firewall_slo_param_8: 2317
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_firewall_slo_15":
   Guarantees 95.93% over 7d window as measured by "firewall_slo" with: {
@@ -218,6 +219,7 @@
     firewall_slo_param_7: 59,
     firewall_slo_param_8: 6685
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_firewall_slo_17":
   Guarantees 97.34% over 30d window as measured by "firewall_slo" with: {
@@ -231,6 +233,7 @@
     firewall_slo_param_7: 96,
     firewall_slo_param_8: 6875
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_firewall_slo_18":
   Guarantees 95.24% over 30d window as measured by "firewall_slo" with: {
@@ -322,3 +325,4 @@
     firewall_slo_param_7: 71,
     firewall_slo_param_8: 9008
   }
+  Escalates to "@slack-commerce-oncall"

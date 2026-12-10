@@ -23,6 +23,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "ngqhh"
   }
+  Escalates to "@slack-analytics_8_17-oncall", "@pagerduty-analytics_8_17"
 
 "analytics_8_17_profiles_slo_1":
   Guarantees 95.97% over 7d window as measured by "profiles_slo" with: {
@@ -73,6 +74,7 @@
     inventory_slo_param_7: 32.1,
     req_1_field_0: "eqmxxo"
   }
+  Escalates to "@slack-analytics_8_17-oncall"
 
 "analytics_8_17_inventory_slo_3":
   Guarantees 98.42% over 30d window as measured by "inventory_slo" with: {
@@ -86,3 +88,4 @@
     inventory_slo_param_7: 42.86,
     req_1_field_0: "rlmkactlrs"
   }
+  Escalates to "@slack-analytics_8_17-oncall"

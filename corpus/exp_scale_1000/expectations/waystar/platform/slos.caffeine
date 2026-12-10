@@ -72,6 +72,7 @@
     notifications_slo_param_4: 21.09,
     notifications_slo_param_5: 97.11
   }
+  Escalates to "@slack-platform_5_0-oncall", "@pagerduty-platform_5_0"
 
 "platform_5_0_notifications_slo_1":
   Guarantees 97.36% over 7d window as measured by "notifications_slo" with: {
@@ -82,6 +83,7 @@
     notifications_slo_param_4: 31.6,
     notifications_slo_param_5: 85.74
   }
+  Escalates to "@slack-platform_5_0-oncall", "@pagerduty-platform_5_0"
 
 "platform_5_0_monitoring_slo_0":
   Guarantees 96.68% over 7d window as measured by "monitoring_slo" with: {

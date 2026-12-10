@@ -23,6 +23,7 @@
     push_notifications_slo_param_7: 4,
     push_notifications_slo_param_8: 22.73
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_push_notifications_slo_2":
   Guarantees 98.78% over 30d window as measured by "push_notifications_slo" with: {
@@ -62,6 +63,7 @@
     push_notifications_slo_param_7: 26,
     push_notifications_slo_param_8: 44.3
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_push_notifications_slo_5":
   Guarantees 97.53% over 30d window as measured by "push_notifications_slo" with: {
@@ -114,6 +116,7 @@
     push_notifications_slo_param_7: 2,
     push_notifications_slo_param_8: 11.03
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_push_notifications_slo_9":
   Guarantees 99.39% over 7d window as measured by "push_notifications_slo" with: {
@@ -166,6 +169,7 @@
     push_notifications_slo_param_7: 26,
     push_notifications_slo_param_8: 12.85
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_push_notifications_slo_13":
   Guarantees 99.97% over 90d window as measured by "push_notifications_slo" with: {

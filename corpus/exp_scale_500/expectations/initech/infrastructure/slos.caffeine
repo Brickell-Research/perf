@@ -56,6 +56,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "anljqrayjpasj"
   }
+  Escalates to "@slack-infrastructure_2_3-oncall", "@pagerduty-infrastructure_2_3"
 
 "infrastructure_2_3_checkout_slo_0":
   Guarantees 99.06% over 7d window as measured by "checkout_slo" with: {
@@ -101,3 +102,4 @@
     checkout_slo_param_3: 33.18,
     req_2_field_0: "fixhxa"
   }
+  Escalates to "@slack-infrastructure_2_3-oncall", "@pagerduty-infrastructure_2_3"

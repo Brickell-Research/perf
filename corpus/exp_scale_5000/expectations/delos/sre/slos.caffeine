@@ -31,6 +31,7 @@
     req_0_field_1: false,
     req_0_field_2: 9.44
   }
+  Escalates to "@slack-sre_6_11-oncall", "@pagerduty-sre_6_11"
 
 "sre_6_11_messaging_slo_2":
   Guarantees 99.97% over 90d window as measured by "messaging_slo" with: {
@@ -43,6 +44,7 @@
     req_0_field_1: false,
     req_0_field_2: 80.88
   }
+  Escalates to "@slack-sre_6_11-oncall", "@pagerduty-sre_6_11"
 
 "sre_6_11_monitoring_slo_0":
   Guarantees 95.36% over 7d window as measured by "monitoring_slo" with: {
@@ -70,6 +72,7 @@
     orders_slo_param_2: 427,
     orders_slo_param_3: "zsfopio"
   }
+  Escalates to "@slack-sre_14_11-oncall", "@pagerduty-sre_14_11"
 
 "sre_14_11_orders_slo_2":
   Guarantees 97.95% over 90d window as measured by "orders_slo" with: {
@@ -94,6 +97,7 @@
     orders_slo_param_2: 192,
     orders_slo_param_3: "ndxrbfanxv"
   }
+  Escalates to "@slack-sre_14_11-oncall"
 
 "sre_14_11_auth_slo_0":
   Guarantees 95.95% over 90d window as measured by "auth_slo" with: {
@@ -176,6 +180,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "mturetwzxks"
   }
+  Escalates to "@slack-sre_14_11-oncall"
 
 "sre_14_11_shipping_slo_2":
   Guarantees 96.35% over 7d window as measured by "shipping_slo" with: {
@@ -188,6 +193,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "pqiqxfogu"
   }
+  Escalates to "@slack-sre_14_11-oncall", "@pagerduty-sre_14_11"
 
 "sre_14_11_shipping_slo_3":
   Guarantees 98.21% over 30d window as measured by "shipping_slo" with: {
@@ -200,6 +206,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "pbqlkga"
   }
+  Escalates to "@slack-sre_14_11-oncall"
 
 "sre_14_11_search_slo_0":
   Guarantees 95.33% over 90d window as measured by "search_slo" with: {
@@ -259,6 +266,7 @@
     inventory_slo_param_7: 32.74,
     req_1_field_0: "amvdxcfovpnjyrz"
   }
+  Escalates to "@slack-sre_22_11-oncall"
 
 "sre_22_11_inventory_slo_3":
   Guarantees 99.61% over 30d window as measured by "inventory_slo" with: {
@@ -285,3 +293,4 @@
     inventory_slo_param_7: 53.18,
     req_1_field_0: "peusvoyumq"
   }
+  Escalates to "@slack-sre_22_11-oncall"

@@ -17,6 +17,7 @@
     checkout_slo_param_4: true,
     checkout_slo_param_5: "gdgqqbvmn"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_checkout_slo_2":
   Guarantees 98.42% over 90d window as measured by "checkout_slo" with: {
@@ -37,6 +38,7 @@
     checkout_slo_param_4: false,
     checkout_slo_param_5: "jugcllzehcih"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_checkout_slo_4":
   Guarantees 98.51% over 7d window as measured by "checkout_slo" with: {
@@ -69,6 +71,7 @@
     auth_slo_param_5: 357,
     req_0_field_0: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_auth_slo_2":
   Guarantees 98.83% over 30d window as measured by "auth_slo" with: {

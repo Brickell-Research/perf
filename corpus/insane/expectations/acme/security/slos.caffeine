@@ -8,6 +8,7 @@
     search_slo_param_5: "active",
     search_slo_param_6: "ccmexqwsw"
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_search_slo_1":
   Guarantees 98.63% over 90d window as measured by "search_slo" with: {
@@ -30,6 +31,7 @@
     search_slo_param_5: "active",
     search_slo_param_6: "qyzxrq"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_search_slo_3":
   Guarantees 99.92% over 90d window as measured by "search_slo" with: {
@@ -41,6 +43,7 @@
     search_slo_param_5: "pending",
     search_slo_param_6: "xchfifwqvisvd"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_search_slo_4":
   Guarantees 98.11% over 90d window as measured by "search_slo" with: {
@@ -107,6 +110,7 @@
     search_slo_param_5: "pending",
     search_slo_param_6: "wgkddzjtzmabk"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_search_slo_10":
   Guarantees 96.99% over 30d window as measured by "search_slo" with: {
@@ -118,6 +122,7 @@
     search_slo_param_5: "active",
     search_slo_param_6: "hqrtojtlaft"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_search_slo_11":
   Guarantees 97.23% over 7d window as measured by "search_slo" with: {
@@ -129,6 +134,7 @@
     search_slo_param_5: "inactive",
     search_slo_param_6: "aeymi"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_search_slo_12":
   Guarantees 97.32% over 30d window as measured by "search_slo" with: {

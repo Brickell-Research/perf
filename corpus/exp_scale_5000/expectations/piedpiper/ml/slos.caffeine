@@ -6,6 +6,7 @@
     checkout_slo_param_3: 48.21,
     req_2_field_0: "bgcdatraaz"
   }
+  Escalates to "@slack-ml_4_12-oncall"
 
 "ml_4_12_checkout_slo_1":
   Guarantees 97.95% over 7d window as measured by "checkout_slo" with: {
@@ -123,6 +124,7 @@
     orders_slo_param_2: 65,
     orders_slo_param_3: "sacgawkhdqikju"
   }
+  Escalates to "@slack-ml_4_12-oncall", "@pagerduty-ml_4_12"
 
 "ml_12_12_gateway_slo_0":
   Guarantees 96.23% over 90d window as measured by "gateway_slo" with: {
@@ -181,6 +183,7 @@
     cart_slo_param_4: 30.67,
     cart_slo_param_5: 629
   }
+  Escalates to "@slack-ml_12_12-oncall"
 
 "ml_12_12_cart_slo_1":
   Guarantees 98.59% over 90d window as measured by "cart_slo" with: {
@@ -241,6 +244,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 55.7
   }
+  Escalates to "@slack-ml_20_12-oncall", "@pagerduty-ml_20_12"
 
 "ml_20_12_recommendations_slo_2":
   Guarantees 95.6% over 7d window as measured by "recommendations_slo" with: {

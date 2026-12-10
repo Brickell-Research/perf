@@ -28,6 +28,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "rrzjxwlzkfs"
   }
+  Escalates to "@slack-backend_4_5-oncall"
 
 "backend_4_5_profiles_slo_1":
   Guarantees 98.81% over 30d window as measured by "profiles_slo" with: {
@@ -49,6 +50,7 @@
     cart_slo_param_4: 30.08,
     cart_slo_param_5: 82
   }
+  Escalates to "@slack-backend_4_5-oncall"
 
 "backend_4_5_cart_slo_1":
   Guarantees 96.88% over 7d window as measured by "cart_slo" with: {
@@ -79,6 +81,7 @@
     cart_slo_param_4: 32.49,
     cart_slo_param_5: 832
   }
+  Escalates to "@slack-backend_4_5-oncall"
 
 "backend_4_5_orders_slo_0":
   Guarantees 95.91% over 30d window as measured by "orders_slo" with: {
@@ -103,3 +106,4 @@
     orders_slo_param_2: 91,
     orders_slo_param_3: "wtytzwxzjqq"
   }
+  Escalates to "@slack-backend_4_5-oncall"

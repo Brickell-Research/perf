@@ -93,6 +93,7 @@
     load_balancer_slo_param_10: { key_0: false, key_1: false, key_2: false },
     load_balancer_slo_param_11: 54
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_load_balancer_slo_6":
   Guarantees 97.32% over 7d window as measured by "load_balancer_slo" with: {
@@ -109,6 +110,7 @@
     load_balancer_slo_param_10: { key_0: false, key_1: true },
     load_balancer_slo_param_11: 93
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_load_balancer_slo_7":
   Guarantees 99.68% over 7d window as measured by "load_balancer_slo" with: {
@@ -173,6 +175,7 @@
     load_balancer_slo_param_10: { key_0: false, key_1: true },
     load_balancer_slo_param_11: 24
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_load_balancer_slo_11":
   Guarantees 99.06% over 90d window as measured by "load_balancer_slo" with: {

@@ -21,6 +21,7 @@
     req_0_field_1: false,
     req_0_field_2: 0.5
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_messaging_slo_2":
   Guarantees 99.06% over 90d window as measured by "messaging_slo" with: {
@@ -45,6 +46,7 @@
     req_0_field_1: true,
     req_0_field_2: 44.97
   }
+  Escalates to "@slack-security_0_8-oncall"
 
 "security_0_8_catalog_slo_0":
   Guarantees 96.33% over 7d window as measured by "catalog_slo" with: {
@@ -65,6 +67,7 @@
     catalog_slo_param_4: 50.07,
     catalog_slo_param_5: 73.59
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_catalog_slo_2":
   Guarantees 99.2% over 7d window as measured by "catalog_slo" with: {
@@ -84,6 +87,7 @@
     checkout_slo_param_3: 60.73,
     req_2_field_0: "tuonqbl"
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_payments_slo_0":
   Guarantees 98.34% over 30d window as measured by "payments_slo" with: {
@@ -126,6 +130,7 @@
     gateway_slo_param_6: 44.72,
     req_1_field_0: "mxlzhi"
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_gateway_slo_1":
   Guarantees 96.89% over 30d window as measured by "gateway_slo" with: {

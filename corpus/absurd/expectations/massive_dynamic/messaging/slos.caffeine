@@ -11,6 +11,7 @@
     inventory_slo_param_8: 632,
     inventory_slo_param_9: "saoxdiqyda"
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_inventory_slo_1":
   Guarantees 97.21% over 30d window as measured by "inventory_slo" with: {
@@ -25,6 +26,7 @@
     inventory_slo_param_8: 240,
     inventory_slo_param_9: "sgchafov"
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_inventory_slo_2":
   Guarantees 96.57% over 30d window as measured by "inventory_slo" with: {
@@ -67,6 +69,7 @@
     inventory_slo_param_8: 446,
     inventory_slo_param_9: "dgzjzpkxgfifd"
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_inventory_slo_5":
   Guarantees 95.07% over 90d window as measured by "inventory_slo" with: {
@@ -95,6 +98,7 @@
     inventory_slo_param_8: 7635,
     inventory_slo_param_9: "xjmlidzenftx"
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_inventory_slo_7":
   Guarantees 97.46% over 7d window as measured by "inventory_slo" with: {
@@ -137,6 +141,7 @@
     inventory_slo_param_8: 3140,
     inventory_slo_param_9: "udpnstbg"
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_inventory_slo_10":
   Guarantees 95.94% over 7d window as measured by "inventory_slo" with: {
@@ -221,6 +226,7 @@
     inventory_slo_param_8: 903,
     inventory_slo_param_9: "rdbytnhbjwtqpd"
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_inventory_slo_16":
   Guarantees 97.15% over 7d window as measured by "inventory_slo" with: {
@@ -291,6 +297,7 @@
     inventory_slo_param_8: 5068,
     inventory_slo_param_9: "ogawontz"
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_inventory_slo_21":
   Guarantees 97.05% over 90d window as measured by "inventory_slo" with: {
@@ -347,3 +354,4 @@
     inventory_slo_param_8: 6884,
     inventory_slo_param_9: "kqgsnmllfbwlpbt"
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"

@@ -21,6 +21,7 @@
     token_service_slo_param_6: { key_0: 60.88, key_1: 94.32 },
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_token_service_slo_2":
   Guarantees 95.25% over 30d window as measured by "token_service_slo" with: {
@@ -57,6 +58,7 @@
     token_service_slo_param_6: { key_0: 13.31, key_1: 83.63, key_2: 4.48 },
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_token_service_slo_5":
   Guarantees 99.54% over 7d window as measured by "token_service_slo" with: {
@@ -69,6 +71,7 @@
     token_service_slo_param_6: { key_0: 8.19, key_1: 78.03, key_2: 27.11 },
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_token_service_slo_6":
   Guarantees 97.92% over 90d window as measured by "token_service_slo" with: {
@@ -81,6 +84,7 @@
     token_service_slo_param_6: { key_0: 95.89, key_1: 76.18, key_2: 81.75 },
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_token_service_slo_7":
   Guarantees 95.34% over 90d window as measured by "token_service_slo" with: {
@@ -213,6 +217,7 @@
     token_service_slo_param_6: { key_0: 1.68, key_1: 45.56, key_2: 80.82 },
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_token_service_slo_18":
   Guarantees 99.15% over 30d window as measured by "token_service_slo" with: {
@@ -225,6 +230,7 @@
     token_service_slo_param_6: { key_0: 84.88, key_1: 61.16 },
     req_1_field_0: true
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_token_service_slo_19":
   Guarantees 97.93% over 90d window as measured by "token_service_slo" with: {
@@ -237,6 +243,7 @@
     token_service_slo_param_6: { key_0: 57.74, key_1: 45.84, key_2: 62.05 },
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_token_service_slo_20":
   Guarantees 97.08% over 90d window as measured by "token_service_slo" with: {
@@ -249,6 +256,7 @@
     token_service_slo_param_6: { key_0: 46.31 },
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_token_service_slo_21":
   Guarantees 96.57% over 7d window as measured by "token_service_slo" with: {
@@ -273,6 +281,7 @@
     token_service_slo_param_6: { key_0: 94.74, key_1: 13.93, key_2: 24.29 },
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_token_service_slo_23":
   Guarantees 96.93% over 7d window as measured by "token_service_slo" with: {

@@ -6,6 +6,7 @@
     auth_slo_param_3: { key_0: 6480 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-identity_6_15-oncall"
 
 "identity_6_15_payments_slo_0":
   Guarantees 97.5% over 90d window as measured by "payments_slo" with: {
@@ -26,6 +27,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 7400
   }
+  Escalates to "@slack-identity_6_15-oncall"
 
 "identity_6_15_gateway_slo_0":
   Guarantees 97.38% over 30d window as measured by "gateway_slo" with: {
@@ -74,6 +76,7 @@
     gateway_slo_param_6: 63.91,
     req_1_field_0: "fsiggehtjsl"
   }
+  Escalates to "@slack-identity_6_15-oncall"
 
 "identity_6_15_gateway_slo_4":
   Guarantees 98.09% over 30d window as measured by "gateway_slo" with: {

@@ -17,6 +17,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "dcpfjqepazm"
   }
+  Escalates to "@slack-infrastructure_5_3-oncall"
 
 "infrastructure_5_3_search_slo_2":
   Guarantees 95.8% over 7d window as measured by "search_slo" with: {
@@ -57,6 +58,7 @@
     cart_slo_param_4: 38.53,
     cart_slo_param_5: 679
   }
+  Escalates to "@slack-infrastructure_5_3-oncall"
 
 "infrastructure_5_3_cart_slo_1":
   Guarantees 95.95% over 90d window as measured by "cart_slo" with: {
@@ -77,6 +79,7 @@
     cart_slo_param_4: 34.34,
     cart_slo_param_5: 692
   }
+  Escalates to "@slack-infrastructure_5_3-oncall", "@pagerduty-infrastructure_5_3"
 
 "infrastructure_5_3_cart_slo_3":
   Guarantees 98.57% over 7d window as measured by "cart_slo" with: {
@@ -134,6 +137,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "sjyyexsnp"
   }
+  Escalates to "@slack-infrastructure_5_3-oncall"
 
 "infrastructure_5_3_profiles_slo_3":
   Guarantees 95.04% over 30d window as measured by "profiles_slo" with: {
@@ -180,6 +184,7 @@
     gateway_slo_param_6: 79.43,
     req_1_field_0: "lvfafsmjd"
   }
+  Escalates to "@slack-infrastructure_13_3-oncall"
 
 "infrastructure_13_3_gateway_slo_2":
   Guarantees 97.47% over 7d window as measured by "gateway_slo" with: {
@@ -222,6 +227,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 19.46
   }
+  Escalates to "@slack-infrastructure_13_3-oncall", "@pagerduty-infrastructure_13_3"
 
 "infrastructure_13_3_recommendations_slo_1":
   Guarantees 97.13% over 30d window as measured by "recommendations_slo" with: {
@@ -242,6 +248,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 32.93
   }
+  Escalates to "@slack-infrastructure_13_3-oncall", "@pagerduty-infrastructure_13_3"
 
 "infrastructure_13_3_recommendations_slo_3":
   Guarantees 95.77% over 90d window as measured by "recommendations_slo" with: {

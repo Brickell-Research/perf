@@ -39,6 +39,7 @@
     notifications_slo_param_4: 79.92,
     notifications_slo_param_5: 76.55
   }
+  Escalates to "@slack-frontend_12_6-oncall"
 
 "frontend_12_6_notifications_slo_1":
   Guarantees 98.25% over 30d window as measured by "notifications_slo" with: {
@@ -88,6 +89,7 @@
     req_0_field_1: false,
     req_0_field_2: 19.85
   }
+  Escalates to "@slack-frontend_12_6-oncall"
 
 "frontend_12_6_messaging_slo_1":
   Guarantees 99.83% over 30d window as measured by "messaging_slo" with: {
@@ -124,3 +126,4 @@
     req_0_field_1: true,
     req_0_field_2: 80.29
   }
+  Escalates to "@slack-frontend_12_6-oncall", "@pagerduty-frontend_12_6"

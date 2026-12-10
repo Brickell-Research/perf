@@ -47,6 +47,7 @@
     billing_slo_param_4: 22.64,
     billing_slo_param_5: 43.58
   }
+  Escalates to "@slack-platform_12_0-oncall"
 
 "platform_12_0_billing_slo_1":
   Guarantees 95.75% over 30d window as measured by "billing_slo" with: {
@@ -67,6 +68,7 @@
     billing_slo_param_4: 64.96,
     billing_slo_param_5: 89.89
   }
+  Escalates to "@slack-platform_12_0-oncall", "@pagerduty-platform_12_0"
 
 "platform_12_0_analytics_slo_0":
   Guarantees 99.6% over 7d window as measured by "analytics_slo" with: {
@@ -77,6 +79,7 @@
     analytics_slo_param_4: 41.13,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-platform_12_0-oncall"
 
 "platform_12_0_analytics_slo_1":
   Guarantees 99.4% over 90d window as measured by "analytics_slo" with: {
@@ -97,6 +100,7 @@
     analytics_slo_param_4: 8.05,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-platform_12_0-oncall", "@pagerduty-platform_12_0"
 
 "platform_12_0_analytics_slo_3":
   Guarantees 98.0% over 7d window as measured by "analytics_slo" with: {
@@ -107,6 +111,7 @@
     analytics_slo_param_4: 11.07,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-platform_12_0-oncall", "@pagerduty-platform_12_0"
 
 "platform_12_0_shipping_slo_0":
   Guarantees 96.38% over 90d window as measured by "shipping_slo" with: {
@@ -137,6 +142,7 @@
     users_slo_param_3: ["mlfpxdluv", "ehhvgo", "yeyqajgwvqzlu"],
     users_slo_param_4: 67.94
   }
+  Escalates to "@slack-platform_20_0-oncall"
 
 "platform_20_0_users_slo_2":
   Guarantees 95.81% over 90d window as measured by "users_slo" with: {
@@ -164,6 +170,7 @@
     users_slo_param_3: ["bbvlgf", "debuekbw", "joetyqssadbccc"],
     users_slo_param_4: 51.59
   }
+  Escalates to "@slack-platform_20_0-oncall"
 
 "platform_20_0_search_slo_0":
   Guarantees 97.5% over 30d window as measured by "search_slo" with: {
@@ -174,6 +181,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "zhenlugmnjg"
   }
+  Escalates to "@slack-platform_20_0-oncall"
 
 "platform_20_0_billing_slo_0":
   Guarantees 95.25% over 30d window as measured by "billing_slo" with: {
@@ -196,6 +204,7 @@
     gateway_slo_param_6: 38.82,
     req_1_field_0: "eolvpsvvl"
   }
+  Escalates to "@slack-platform_20_0-oncall"
 
 "platform_20_0_gateway_slo_1":
   Guarantees 97.86% over 30d window as measured by "gateway_slo" with: {
@@ -230,3 +239,4 @@
     cart_slo_param_4: 57.39,
     cart_slo_param_5: 576
   }
+  Escalates to "@slack-platform_20_0-oncall"

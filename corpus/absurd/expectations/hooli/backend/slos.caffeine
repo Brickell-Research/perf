@@ -12,6 +12,7 @@
     gateway_slo_param_9: 61.37,
     gateway_slo_param_10: { key_0: 69.19, key_1: 9.69, key_2: 97.96 }
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_gateway_slo_1":
   Guarantees 95.86% over 30d window as measured by "gateway_slo" with: {
@@ -42,6 +43,7 @@
     gateway_slo_param_9: 63.63,
     gateway_slo_param_10: { key_0: 16.4, key_1: 28.41, key_2: 62.18 }
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_gateway_slo_3":
   Guarantees 96.49% over 7d window as measured by "gateway_slo" with: {
@@ -117,6 +119,7 @@
     gateway_slo_param_9: 15.94,
     gateway_slo_param_10: { key_0: 33.61, key_1: 61.43, key_2: 73.04 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_8":
   Guarantees 99.86% over 7d window as measured by "gateway_slo" with: {
@@ -132,6 +135,7 @@
     gateway_slo_param_9: 34.75,
     gateway_slo_param_10: { key_0: 42.34 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_9":
   Guarantees 95.34% over 7d window as measured by "gateway_slo" with: {
@@ -177,6 +181,7 @@
     gateway_slo_param_9: 99.71,
     gateway_slo_param_10: { key_0: 19.04 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_12":
   Guarantees 96.6% over 90d window as measured by "gateway_slo" with: {
@@ -192,6 +197,7 @@
     gateway_slo_param_9: 71.64,
     gateway_slo_param_10: { key_0: 22.27, key_1: 88.2, key_2: 76.87 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_13":
   Guarantees 98.83% over 30d window as measured by "gateway_slo" with: {
@@ -237,6 +243,7 @@
     gateway_slo_param_9: 33.86,
     gateway_slo_param_10: { key_0: 88.24, key_1: 17.54 }
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_gateway_slo_16":
   Guarantees 97.26% over 90d window as measured by "gateway_slo" with: {
@@ -252,6 +259,7 @@
     gateway_slo_param_9: 18.63,
     gateway_slo_param_10: { key_0: 28.23, key_1: 54.76 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_17":
   Guarantees 98.42% over 30d window as measured by "gateway_slo" with: {
@@ -267,6 +275,7 @@
     gateway_slo_param_9: 29.45,
     gateway_slo_param_10: { key_0: 32.2 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_18":
   Guarantees 98.27% over 30d window as measured by "gateway_slo" with: {
@@ -312,6 +321,7 @@
     gateway_slo_param_9: 42.43,
     gateway_slo_param_10: { key_0: 2.37, key_1: 95.71, key_2: 6.64 }
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_gateway_slo_21":
   Guarantees 96.1% over 90d window as measured by "gateway_slo" with: {
@@ -327,6 +337,7 @@
     gateway_slo_param_9: 98.33,
     gateway_slo_param_10: { key_0: 27.95, key_1: 82.03, key_2: 53.28 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_22":
   Guarantees 97.41% over 7d window as measured by "gateway_slo" with: {
@@ -342,6 +353,7 @@
     gateway_slo_param_9: 39.92,
     gateway_slo_param_10: { key_0: 90.83, key_1: 29.27 }
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_23":
   Guarantees 98.68% over 90d window as measured by "gateway_slo" with: {
@@ -372,3 +384,4 @@
     gateway_slo_param_9: 71.51,
     gateway_slo_param_10: { key_0: 1.97, key_1: 52.17, key_2: 80.47 }
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"

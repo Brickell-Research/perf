@@ -10,6 +10,7 @@
     firewall_slo_param_7: 84,
     firewall_slo_param_8: 9927
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_1":
   Guarantees 96.18% over 90d window as measured by "firewall_slo" with: {
@@ -23,6 +24,7 @@
     firewall_slo_param_7: 102,
     firewall_slo_param_8: 453
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_2":
   Guarantees 95.77% over 7d window as measured by "firewall_slo" with: {
@@ -49,6 +51,7 @@
     firewall_slo_param_7: 63,
     firewall_slo_param_8: 8814
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_4":
   Guarantees 97.58% over 30d window as measured by "firewall_slo" with: {
@@ -75,6 +78,7 @@
     firewall_slo_param_7: 60,
     firewall_slo_param_8: 3890
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_6":
   Guarantees 95.35% over 7d window as measured by "firewall_slo" with: {
@@ -127,6 +131,7 @@
     firewall_slo_param_7: 67,
     firewall_slo_param_8: 8279
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_10":
   Guarantees 95.65% over 30d window as measured by "firewall_slo" with: {
@@ -166,6 +171,7 @@
     firewall_slo_param_7: 58,
     firewall_slo_param_8: 5529
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_13":
   Guarantees 99.67% over 7d window as measured by "firewall_slo" with: {
@@ -179,6 +185,7 @@
     firewall_slo_param_7: 50,
     firewall_slo_param_8: 9619
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_14":
   Guarantees 95.91% over 90d window as measured by "firewall_slo" with: {
@@ -257,6 +264,7 @@
     firewall_slo_param_7: 74,
     firewall_slo_param_8: 4196
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_20":
   Guarantees 98.31% over 7d window as measured by "firewall_slo" with: {
@@ -270,6 +278,7 @@
     firewall_slo_param_7: 95,
     firewall_slo_param_8: 3933
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_21":
   Guarantees 99.89% over 30d window as measured by "firewall_slo" with: {
@@ -296,6 +305,7 @@
     firewall_slo_param_7: 115,
     firewall_slo_param_8: 7352
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_23":
   Guarantees 96.35% over 30d window as measured by "firewall_slo" with: {
@@ -309,6 +319,7 @@
     firewall_slo_param_7: 81,
     firewall_slo_param_8: 4671
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_24":
   Guarantees 97.1% over 30d window as measured by "firewall_slo" with: {
@@ -322,3 +333,4 @@
     firewall_slo_param_7: 53,
     firewall_slo_param_8: 6655
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"

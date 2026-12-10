@@ -7,6 +7,7 @@
     billing_slo_param_4: 31.13,
     billing_slo_param_5: 99.56
   }
+  Escalates to "@slack-messaging_2_14-oncall"
 
 "messaging_2_14_profiles_slo_0":
   Guarantees 96.37% over 30d window as measured by "profiles_slo" with: {
@@ -51,6 +52,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "vnvyphyo"
   }
+  Escalates to "@slack-messaging_2_14-oncall", "@pagerduty-messaging_2_14"
 
 "messaging_2_14_profiles_slo_4":
   Guarantees 99.24% over 90d window as measured by "profiles_slo" with: {
@@ -62,6 +64,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "qcoypxurjzc"
   }
+  Escalates to "@slack-messaging_2_14-oncall"
 
 "messaging_2_14_messaging_slo_0":
   Guarantees 97.11% over 7d window as measured by "messaging_slo" with: {
@@ -114,6 +117,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "fwjhtbzzsj"
   }
+  Escalates to "@slack-messaging_10_14-oncall", "@pagerduty-messaging_10_14"
 
 "messaging_10_14_profiles_slo_0":
   Guarantees 99.09% over 7d window as measured by "profiles_slo" with: {
@@ -125,6 +129,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "wvftqugzxypi"
   }
+  Escalates to "@slack-messaging_10_14-oncall"
 
 "messaging_10_14_profiles_slo_1":
   Guarantees 95.36% over 7d window as measured by "profiles_slo" with: {
@@ -199,6 +204,7 @@
     analytics_slo_param_4: 94.0,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-messaging_10_14-oncall"
 
 "messaging_10_14_analytics_slo_3":
   Guarantees 96.2% over 30d window as measured by "analytics_slo" with: {
@@ -338,6 +344,7 @@
     cart_slo_param_4: 42.42,
     cart_slo_param_5: 238
   }
+  Escalates to "@slack-messaging_18_14-oncall", "@pagerduty-messaging_18_14"
 
 "messaging_18_14_cart_slo_1":
   Guarantees 96.54% over 30d window as measured by "cart_slo" with: {
@@ -348,6 +355,7 @@
     cart_slo_param_4: 62.22,
     cart_slo_param_5: 151
   }
+  Escalates to "@slack-messaging_18_14-oncall", "@pagerduty-messaging_18_14"
 
 "messaging_18_14_cart_slo_2":
   Guarantees 95.41% over 7d window as measured by "cart_slo" with: {
@@ -368,6 +376,7 @@
     cart_slo_param_4: 32.21,
     cart_slo_param_5: 875
   }
+  Escalates to "@slack-messaging_26_14-oncall", "@pagerduty-messaging_26_14"
 
 "messaging_26_14_cart_slo_1":
   Guarantees 95.92% over 7d window as measured by "cart_slo" with: {
@@ -398,6 +407,7 @@
     cart_slo_param_4: 46.27,
     cart_slo_param_5: 77
   }
+  Escalates to "@slack-messaging_26_14-oncall"
 
 "messaging_26_14_cart_slo_4":
   Guarantees 95.21% over 90d window as measured by "cart_slo" with: {

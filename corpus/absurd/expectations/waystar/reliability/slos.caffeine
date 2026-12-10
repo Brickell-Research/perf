@@ -132,6 +132,7 @@
     recommendations_slo_param_9: 5174,
     recommendations_slo_param_10: false
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_recommendations_slo_9":
   Guarantees 97.51% over 30d window as measured by "recommendations_slo" with: {
@@ -147,6 +148,7 @@
     recommendations_slo_param_9: 2698,
     recommendations_slo_param_10: false
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_recommendations_slo_10":
   Guarantees 97.47% over 30d window as measured by "recommendations_slo" with: {
@@ -252,6 +254,7 @@
     recommendations_slo_param_9: 4303,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_recommendations_slo_17":
   Guarantees 99.18% over 7d window as measured by "recommendations_slo" with: {
@@ -267,6 +270,7 @@
     recommendations_slo_param_9: 2825,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_recommendations_slo_18":
   Guarantees 96.65% over 90d window as measured by "recommendations_slo" with: {
@@ -312,6 +316,7 @@
     recommendations_slo_param_9: 4744,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_recommendations_slo_21":
   Guarantees 95.94% over 7d window as measured by "recommendations_slo" with: {

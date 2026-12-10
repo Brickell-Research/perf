@@ -6,6 +6,7 @@
     users_slo_param_3: ["imfjkcumdrozb"],
     users_slo_param_4: 36.83
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_1_13_users_slo_1":
   Guarantees 95.8% over 90d window as measured by "users_slo" with: {
@@ -46,6 +47,7 @@
     req_0_field_1: true,
     req_0_field_2: 90.4
   }
+  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
 
 "search_1_13_scheduler_slo_1":
   Guarantees 97.18% over 7d window as measured by "scheduler_slo" with: {
@@ -79,6 +81,7 @@
     req_0_field_1: false,
     req_0_field_2: 39.31
   }
+  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
 
 "search_1_13_scheduler_slo_4":
   Guarantees 96.86% over 30d window as measured by "scheduler_slo" with: {
@@ -110,6 +113,7 @@
     billing_slo_param_4: 36.63,
     billing_slo_param_5: 26.18
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_1_13_billing_slo_2":
   Guarantees 99.0% over 30d window as measured by "billing_slo" with: {
@@ -120,6 +124,7 @@
     billing_slo_param_4: 45.75,
     billing_slo_param_5: 15.25
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_1_13_billing_slo_3":
   Guarantees 97.25% over 30d window as measured by "billing_slo" with: {
@@ -145,3 +150,4 @@
     req_0_field_1: false,
     req_0_field_2: 7.07
   }
+  Escalates to "@slack-search_1_13-oncall"

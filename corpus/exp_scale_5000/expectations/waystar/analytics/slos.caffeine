@@ -33,6 +33,7 @@
     req_0_field_1: true,
     req_0_field_2: 26.18
   }
+  Escalates to "@slack-analytics_5_17-oncall"
 
 "analytics_5_17_messaging_slo_3":
   Guarantees 96.82% over 30d window as measured by "messaging_slo" with: {
@@ -45,6 +46,7 @@
     req_0_field_1: false,
     req_0_field_2: 72.47
   }
+  Escalates to "@slack-analytics_5_17-oncall", "@pagerduty-analytics_5_17"
 
 "analytics_5_17_monitoring_slo_0":
   Guarantees 99.14% over 30d window as measured by "monitoring_slo" with: {
@@ -56,6 +58,7 @@
     monitoring_slo_param_5: 38.09,
     monitoring_slo_param_6: 20.04
   }
+  Escalates to "@slack-analytics_5_17-oncall", "@pagerduty-analytics_5_17"
 
 "analytics_13_17_billing_slo_0":
   Guarantees 96.8% over 30d window as measured by "billing_slo" with: {
@@ -66,6 +69,7 @@
     billing_slo_param_4: 38.88,
     billing_slo_param_5: 55.45
   }
+  Escalates to "@slack-analytics_13_17-oncall", "@pagerduty-analytics_13_17"
 
 "analytics_13_17_billing_slo_1":
   Guarantees 98.73% over 90d window as measured by "billing_slo" with: {
@@ -76,6 +80,7 @@
     billing_slo_param_4: 47.68,
     billing_slo_param_5: 34.26
   }
+  Escalates to "@slack-analytics_13_17-oncall"
 
 "analytics_13_17_monitoring_slo_0":
   Guarantees 98.47% over 7d window as measured by "monitoring_slo" with: {
@@ -87,6 +92,7 @@
     monitoring_slo_param_5: 20.25,
     monitoring_slo_param_6: 37.49
   }
+  Escalates to "@slack-analytics_13_17-oncall", "@pagerduty-analytics_13_17"
 
 "analytics_13_17_monitoring_slo_1":
   Guarantees 96.39% over 30d window as measured by "monitoring_slo" with: {
@@ -128,6 +134,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 46.95
   }
+  Escalates to "@slack-analytics_21_17-oncall", "@pagerduty-analytics_21_17"
 
 "analytics_21_17_recommendations_slo_3":
   Guarantees 95.66% over 7d window as measured by "recommendations_slo" with: {

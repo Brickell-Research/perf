@@ -8,6 +8,7 @@
     monitoring_slo_param_5: 28.43,
     monitoring_slo_param_6: 38.36
   }
+  Escalates to "@slack-ml_0_12-oncall", "@pagerduty-ml_0_12"
 
 "ml_0_12_monitoring_slo_1":
   Guarantees 99.52% over 30d window as measured by "monitoring_slo" with: {
@@ -19,6 +20,7 @@
     monitoring_slo_param_5: 22.99,
     monitoring_slo_param_6: 22.53
   }
+  Escalates to "@slack-ml_0_12-oncall", "@pagerduty-ml_0_12"
 
 "ml_0_12_monitoring_slo_2":
   Guarantees 99.94% over 30d window as measured by "monitoring_slo" with: {
@@ -122,6 +124,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "qaeltlheqcbqy"
   }
+  Escalates to "@slack-ml_8_12-oncall", "@pagerduty-ml_8_12"
 
 "ml_8_12_profiles_slo_3":
   Guarantees 96.52% over 30d window as measured by "profiles_slo" with: {
@@ -174,6 +177,7 @@
     catalog_slo_param_4: 42.69,
     catalog_slo_param_5: 23.89
   }
+  Escalates to "@slack-ml_8_12-oncall", "@pagerduty-ml_8_12"
 
 "ml_8_12_catalog_slo_1":
   Guarantees 97.65% over 7d window as measured by "catalog_slo" with: {
@@ -204,6 +208,7 @@
     catalog_slo_param_4: 60.41,
     catalog_slo_param_5: 15.1
   }
+  Escalates to "@slack-ml_8_12-oncall", "@pagerduty-ml_8_12"
 
 "ml_8_12_gateway_slo_0":
   Guarantees 98.57% over 7d window as measured by "gateway_slo" with: {
@@ -216,3 +221,4 @@
     gateway_slo_param_6: 85.56,
     req_1_field_0: "pcubfnxgsgub"
   }
+  Escalates to "@slack-ml_8_12-oncall"

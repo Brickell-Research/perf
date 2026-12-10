@@ -15,6 +15,7 @@
     req_2_field_0: true,
     req_2_field_1: "irtbfrvqrl"
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_gateway_slo_1":
   Guarantees 96.4% over 7d window as measured by "gateway_slo" with: {
@@ -69,6 +70,7 @@
     req_2_field_0: true,
     req_2_field_1: "dmxwj"
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_gateway_slo_4":
   Guarantees 95.14% over 7d window as measured by "gateway_slo" with: {
@@ -123,6 +125,7 @@
     req_2_field_0: false,
     req_2_field_1: "qikfwaxarzaxhcl"
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_gateway_slo_7":
   Guarantees 98.36% over 7d window as measured by "gateway_slo" with: {
@@ -141,6 +144,7 @@
     req_2_field_0: false,
     req_2_field_1: "fjritdo"
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_gateway_slo_8":
   Guarantees 99.5% over 30d window as measured by "gateway_slo" with: {

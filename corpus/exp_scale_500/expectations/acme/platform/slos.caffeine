@@ -34,6 +34,7 @@
     monitoring_slo_param_5: 30.85,
     monitoring_slo_param_6: 32.63
   }
+  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
 
 "platform_0_0_monitoring_slo_2":
   Guarantees 96.57% over 7d window as measured by "monitoring_slo" with: {
@@ -67,6 +68,7 @@
     monitoring_slo_param_5: 20.25,
     monitoring_slo_param_6: 58.2
   }
+  Escalates to "@slack-platform_0_0-oncall"
 
 "platform_0_0_billing_slo_0":
   Guarantees 97.74% over 7d window as measured by "billing_slo" with: {
@@ -124,6 +126,7 @@
     auth_slo_param_3: { key_0: 1491, key_1: 7431 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
 
 "platform_0_0_auth_slo_3":
   Guarantees 97.42% over 7d window as measured by "auth_slo" with: {

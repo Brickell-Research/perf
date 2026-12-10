@@ -42,6 +42,7 @@
     req_0_field_0: true,
     req_0_field_1: false
   }
+  Escalates to "@slack-data-oncall"
 
 "data_rate_limiter_slo_3":
   Guarantees 99.42% over 90d window as measured by "rate_limiter_slo" with: {
@@ -72,6 +73,7 @@
     req_0_field_0: true,
     req_0_field_1: true
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_rate_limiter_slo_5":
   Guarantees 99.78% over 90d window as measured by "rate_limiter_slo" with: {
@@ -147,6 +149,7 @@
     req_0_field_0: false,
     req_0_field_1: true
   }
+  Escalates to "@slack-data-oncall"
 
 "data_rate_limiter_slo_10":
   Guarantees 99.98% over 30d window as measured by "rate_limiter_slo" with: {

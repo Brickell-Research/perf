@@ -10,6 +10,7 @@
     messaging_slo_param_7: true,
     messaging_slo_param_8: "kxszzmgyuikux"
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_messaging_slo_1":
   Guarantees 95.51% over 7d window as measured by "messaging_slo" with: {
@@ -36,6 +37,7 @@
     messaging_slo_param_7: true,
     messaging_slo_param_8: "glvuxptjpidae"
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_messaging_slo_3":
   Guarantees 96.41% over 7d window as measured by "messaging_slo" with: {
@@ -62,6 +64,7 @@
     messaging_slo_param_7: true,
     messaging_slo_param_8: "ayxvx"
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_messaging_slo_5":
   Guarantees 97.06% over 90d window as measured by "messaging_slo" with: {
@@ -101,6 +104,7 @@
     messaging_slo_param_7: false,
     messaging_slo_param_8: "xpupogqmfx"
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_scheduler_slo_0":
   Guarantees 99.11% over 30d window as measured by "scheduler_slo" with: {
@@ -117,6 +121,7 @@
     scheduler_slo_param_10: "aoqbwzmkeayurn",
     scheduler_slo_param_11: "canary"
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_scheduler_slo_1":
   Guarantees 95.65% over 7d window as measured by "scheduler_slo" with: {
@@ -149,6 +154,7 @@
     scheduler_slo_param_10: "jgverbphommd",
     scheduler_slo_param_11: "qa"
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_scheduler_slo_3":
   Guarantees 96.99% over 30d window as measured by "scheduler_slo" with: {
@@ -181,6 +187,7 @@
     scheduler_slo_param_10: "vigkse",
     scheduler_slo_param_11: "perf"
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_scheduler_slo_5":
   Guarantees 97.58% over 90d window as measured by "scheduler_slo" with: {
@@ -229,6 +236,7 @@
     scheduler_slo_param_10: "vqzeziyzwenl",
     scheduler_slo_param_11: "qa"
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_monitoring_slo_0":
   Guarantees 99.82% over 7d window as measured by "monitoring_slo" with: {
@@ -245,6 +253,7 @@
     monitoring_slo_param_10: "staging",
     monitoring_slo_param_11: 96
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_monitoring_slo_1":
   Guarantees 97.39% over 90d window as measured by "monitoring_slo" with: {
@@ -261,6 +270,7 @@
     monitoring_slo_param_10: "development",
     monitoring_slo_param_11: 77
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_monitoring_slo_2":
   Guarantees 95.99% over 30d window as measured by "monitoring_slo" with: {
@@ -357,3 +367,4 @@
     monitoring_slo_param_10: "perf",
     monitoring_slo_param_11: 86
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"

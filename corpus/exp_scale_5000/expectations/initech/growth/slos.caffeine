@@ -13,6 +13,7 @@
     orders_slo_param_2: 68,
     orders_slo_param_3: "whtixbgihveredm"
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"
 
 "growth_2_2_orders_slo_2":
   Guarantees 97.88% over 30d window as measured by "orders_slo" with: {
@@ -29,6 +30,7 @@
     orders_slo_param_2: 462,
     orders_slo_param_3: "nqpvvcljrjinudw"
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"
 
 "growth_2_2_catalog_slo_0":
   Guarantees 98.83% over 7d window as measured by "catalog_slo" with: {
@@ -69,6 +71,7 @@
     catalog_slo_param_4: 69.86,
     catalog_slo_param_5: 28.14
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"
 
 "growth_10_2_auth_slo_0":
   Guarantees 95.17% over 90d window as measured by "auth_slo" with: {
@@ -132,6 +135,7 @@
     checkout_slo_param_3: 62.7,
     req_2_field_0: "aztbhq"
   }
+  Escalates to "@slack-growth_10_2-oncall"
 
 "growth_10_2_users_slo_0":
   Guarantees 99.54% over 30d window as measured by "users_slo" with: {
@@ -141,6 +145,7 @@
     users_slo_param_3: ["pzqlgm"],
     users_slo_param_4: 81.08
   }
+  Escalates to "@slack-growth_10_2-oncall", "@pagerduty-growth_10_2"
 
 "growth_10_2_users_slo_1":
   Guarantees 99.78% over 30d window as measured by "users_slo" with: {
@@ -150,6 +155,7 @@
     users_slo_param_3: ["gibeiwtmpnwyz", "glhdyvgjjvoco", "zsqxf", "cypmknj"],
     users_slo_param_4: 22.55
   }
+  Escalates to "@slack-growth_10_2-oncall", "@pagerduty-growth_10_2"
 
 "growth_10_2_users_slo_2":
   Guarantees 98.63% over 90d window as measured by "users_slo" with: {
@@ -177,6 +183,7 @@
     users_slo_param_3: ["wwyenb", "sfxwcvrubpzq", "gygkd", "peubahdayklmfqv"],
     users_slo_param_4: 74.8
   }
+  Escalates to "@slack-growth_10_2-oncall"
 
 "growth_10_2_payments_slo_0":
   Guarantees 96.21% over 7d window as measured by "payments_slo" with: {
@@ -187,6 +194,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 3394
   }
+  Escalates to "@slack-growth_10_2-oncall"
 
 "growth_10_2_payments_slo_1":
   Guarantees 98.85% over 7d window as measured by "payments_slo" with: {
@@ -197,6 +205,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 941
   }
+  Escalates to "@slack-growth_10_2-oncall"
 
 "growth_10_2_payments_slo_2":
   Guarantees 96.07% over 7d window as measured by "payments_slo" with: {
@@ -207,6 +216,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 6582
   }
+  Escalates to "@slack-growth_10_2-oncall"
 
 "growth_18_2_analytics_slo_0":
   Guarantees 96.26% over 7d window as measured by "analytics_slo" with: {
@@ -217,6 +227,7 @@
     analytics_slo_param_4: 46.66,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-growth_18_2-oncall"
 
 "growth_18_2_payments_slo_0":
   Guarantees 99.55% over 7d window as measured by "payments_slo" with: {
@@ -237,6 +248,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 8861
   }
+  Escalates to "@slack-growth_18_2-oncall"
 
 "growth_18_2_payments_slo_2":
   Guarantees 99.67% over 90d window as measured by "payments_slo" with: {
@@ -259,6 +271,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "fgxlqspafewpo"
   }
+  Escalates to "@slack-growth_26_2-oncall", "@pagerduty-growth_26_2"
 
 "growth_26_2_billing_slo_0":
   Guarantees 95.28% over 90d window as measured by "billing_slo" with: {
@@ -279,6 +292,7 @@
     billing_slo_param_4: 36.29,
     billing_slo_param_5: 87.04
   }
+  Escalates to "@slack-growth_26_2-oncall", "@pagerduty-growth_26_2"
 
 "growth_26_2_billing_slo_2":
   Guarantees 99.44% over 7d window as measured by "billing_slo" with: {
@@ -289,6 +303,7 @@
     billing_slo_param_4: 23.32,
     billing_slo_param_5: 38.28
   }
+  Escalates to "@slack-growth_26_2-oncall", "@pagerduty-growth_26_2"
 
 "growth_26_2_billing_slo_3":
   Guarantees 97.11% over 7d window as measured by "billing_slo" with: {
@@ -333,6 +348,7 @@
     req_0_field_1: true,
     req_0_field_2: 4.54
   }
+  Escalates to "@slack-growth_26_2-oncall"
 
 "growth_26_2_recommendations_slo_0":
   Guarantees 96.77% over 30d window as measured by "recommendations_slo" with: {
@@ -362,6 +378,7 @@
     users_slo_param_3: ["vnpyyrnwdyobanl", "ydugytqvrt"],
     users_slo_param_4: 27.08
   }
+  Escalates to "@slack-growth_26_2-oncall", "@pagerduty-growth_26_2"
 
 "growth_26_2_users_slo_1":
   Guarantees 99.62% over 7d window as measured by "users_slo" with: {
@@ -371,6 +388,7 @@
     users_slo_param_3: ["zogatp", "lsnwkuvpybu", "eqqjm"],
     users_slo_param_4: 25.69
   }
+  Escalates to "@slack-growth_26_2-oncall"
 
 "growth_26_2_users_slo_2":
   Guarantees 99.15% over 90d window as measured by "users_slo" with: {
@@ -389,3 +407,4 @@
     users_slo_param_3: ["zrhtyofuss", "axyafwxrm", "itbwtlhnrpl"],
     users_slo_param_4: 64.4
   }
+  Escalates to "@slack-growth_26_2-oncall", "@pagerduty-growth_26_2"

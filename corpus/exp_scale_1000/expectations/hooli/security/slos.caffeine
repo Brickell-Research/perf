@@ -30,6 +30,7 @@
     monitoring_slo_param_5: 62.93,
     monitoring_slo_param_6: 49.29
   }
+  Escalates to "@slack-security_3_8-oncall"
 
 "security_3_8_monitoring_slo_3":
   Guarantees 95.9% over 90d window as measured by "monitoring_slo" with: {
@@ -63,6 +64,7 @@
     req_0_field_1: true,
     req_0_field_2: 45.46
   }
+  Escalates to "@slack-security_3_8-oncall"
 
 "security_3_8_scheduler_slo_2":
   Guarantees 96.16% over 90d window as measured by "scheduler_slo" with: {
@@ -85,6 +87,7 @@
     req_0_field_1: false,
     req_0_field_2: 60.35
   }
+  Escalates to "@slack-security_3_8-oncall"
 
 "security_3_8_scheduler_slo_4":
   Guarantees 95.42% over 90d window as measured by "scheduler_slo" with: {
@@ -128,6 +131,7 @@
     orders_slo_param_2: 360,
     orders_slo_param_3: "bighueatrfqnpga"
   }
+  Escalates to "@slack-security_3_8-oncall"
 
 "security_3_8_analytics_slo_0":
   Guarantees 95.15% over 90d window as measured by "analytics_slo" with: {

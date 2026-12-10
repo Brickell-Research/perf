@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 60.3
   }
+  Escalates to "@slack-messaging_0_14-oncall"
 
 "messaging_0_14_recommendations_slo_1":
   Guarantees 96.29% over 7d window as measured by "recommendations_slo" with: {
@@ -28,6 +29,7 @@
     req_0_field_1: false,
     req_0_field_2: 41.26
   }
+  Escalates to "@slack-messaging_0_14-oncall", "@pagerduty-messaging_0_14"
 
 "messaging_0_14_search_slo_0":
   Guarantees 97.26% over 7d window as measured by "search_slo" with: {
@@ -38,6 +40,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "pvifhbzzzwuf"
   }
+  Escalates to "@slack-messaging_0_14-oncall"
 
 "messaging_0_14_search_slo_1":
   Guarantees 95.75% over 30d window as measured by "search_slo" with: {
@@ -94,6 +97,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "acdflyuxkuttzw"
   }
+  Escalates to "@slack-messaging_0_14-oncall", "@pagerduty-messaging_0_14"
 
 "messaging_0_14_shipping_slo_3":
   Guarantees 99.83% over 7d window as measured by "shipping_slo" with: {
@@ -154,6 +158,7 @@
     gateway_slo_param_6: 88.03,
     req_1_field_0: "leljmi"
   }
+  Escalates to "@slack-messaging_0_14-oncall", "@pagerduty-messaging_0_14"
 
 "messaging_0_14_gateway_slo_3":
   Guarantees 97.18% over 7d window as measured by "gateway_slo" with: {
@@ -166,6 +171,7 @@
     gateway_slo_param_6: 41.02,
     req_1_field_0: "bofphkbo"
   }
+  Escalates to "@slack-messaging_0_14-oncall"
 
 "messaging_0_14_gateway_slo_4":
   Guarantees 96.52% over 30d window as measured by "gateway_slo" with: {
@@ -178,6 +184,7 @@
     gateway_slo_param_6: 41.62,
     req_1_field_0: "gjzir"
   }
+  Escalates to "@slack-messaging_0_14-oncall"
 
 "messaging_8_14_monitoring_slo_0":
   Guarantees 97.28% over 30d window as measured by "monitoring_slo" with: {
@@ -200,6 +207,7 @@
     monitoring_slo_param_5: 53.02,
     monitoring_slo_param_6: 65.97
   }
+  Escalates to "@slack-messaging_8_14-oncall", "@pagerduty-messaging_8_14"
 
 "messaging_8_14_messaging_slo_0":
   Guarantees 99.89% over 7d window as measured by "messaging_slo" with: {
@@ -224,6 +232,7 @@
     req_0_field_1: false,
     req_0_field_2: 35.36
   }
+  Escalates to "@slack-messaging_8_14-oncall", "@pagerduty-messaging_8_14"
 
 "messaging_8_14_shipping_slo_0":
   Guarantees 97.87% over 7d window as measured by "shipping_slo" with: {
@@ -236,6 +245,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "iqzijqwwchzuww"
   }
+  Escalates to "@slack-messaging_8_14-oncall"
 
 "messaging_8_14_shipping_slo_1":
   Guarantees 98.74% over 7d window as measured by "shipping_slo" with: {
@@ -260,6 +270,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "wgacymm"
   }
+  Escalates to "@slack-messaging_8_14-oncall"
 
 "messaging_16_14_profiles_slo_0":
   Guarantees 96.76% over 30d window as measured by "profiles_slo" with: {
@@ -282,6 +293,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "buaqxgbwhczmqdr"
   }
+  Escalates to "@slack-messaging_16_14-oncall", "@pagerduty-messaging_16_14"
 
 "messaging_16_14_profiles_slo_2":
   Guarantees 99.31% over 90d window as measured by "profiles_slo" with: {
@@ -308,6 +320,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "oeaywfhda"
   }
+  Escalates to "@slack-messaging_16_14-oncall"
 
 "messaging_16_14_profiles_slo_4":
   Guarantees 98.8% over 7d window as measured by "profiles_slo" with: {
@@ -319,6 +332,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "zosvoue"
   }
+  Escalates to "@slack-messaging_16_14-oncall"
 
 "messaging_16_14_notifications_slo_0":
   Guarantees 97.66% over 90d window as measured by "notifications_slo" with: {
@@ -389,6 +403,7 @@
     billing_slo_param_4: 34.75,
     billing_slo_param_5: 41.1
   }
+  Escalates to "@slack-messaging_16_14-oncall", "@pagerduty-messaging_16_14"
 
 "messaging_24_14_search_slo_0":
   Guarantees 95.4% over 7d window as measured by "search_slo" with: {
@@ -409,6 +424,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "arqtdnrl"
   }
+  Escalates to "@slack-messaging_24_14-oncall", "@pagerduty-messaging_24_14"
 
 "messaging_24_14_search_slo_2":
   Guarantees 98.91% over 7d window as measured by "search_slo" with: {

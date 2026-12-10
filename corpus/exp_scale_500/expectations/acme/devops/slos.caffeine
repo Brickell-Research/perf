@@ -24,6 +24,7 @@
     auth_slo_param_3: { key_0: 6305 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-devops_0_10-oncall", "@pagerduty-devops_0_10"
 
 "devops_0_10_scheduler_slo_0":
   Guarantees 97.26% over 90d window as measured by "scheduler_slo" with: {
@@ -133,6 +134,7 @@
     cart_slo_param_4: 34.16,
     cart_slo_param_5: 649
   }
+  Escalates to "@slack-devops_0_10-oncall", "@pagerduty-devops_0_10"
 
 "devops_0_10_cart_slo_2":
   Guarantees 98.19% over 30d window as measured by "cart_slo" with: {

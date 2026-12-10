@@ -16,6 +16,7 @@
     auth_slo_param_3: { key_0: 7512, key_1: 3175, key_2: 1950 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-security_1_8-oncall"
 
 "security_1_8_auth_slo_1":
   Guarantees 97.6% over 30d window as measured by "auth_slo" with: {
@@ -25,6 +26,7 @@
     auth_slo_param_3: { key_0: 2083, key_1: 8113 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-security_1_8-oncall"
 
 "security_1_8_scheduler_slo_0":
   Guarantees 96.69% over 7d window as measured by "scheduler_slo" with: {
@@ -47,6 +49,7 @@
     req_0_field_1: false,
     req_0_field_2: 63.57
   }
+  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
 
 "security_1_8_profiles_slo_0":
   Guarantees 98.98% over 7d window as measured by "profiles_slo" with: {
@@ -58,6 +61,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "qcetyps"
   }
+  Escalates to "@slack-security_1_8-oncall"
 
 "security_1_8_billing_slo_0":
   Guarantees 99.55% over 30d window as measured by "billing_slo" with: {
@@ -68,6 +72,7 @@
     billing_slo_param_4: 42.67,
     billing_slo_param_5: 39.6
   }
+  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
 
 "security_1_8_billing_slo_1":
   Guarantees 96.67% over 30d window as measured by "billing_slo" with: {
@@ -78,6 +83,7 @@
     billing_slo_param_4: 64.86,
     billing_slo_param_5: 17.72
   }
+  Escalates to "@slack-security_1_8-oncall"
 
 "security_1_8_billing_slo_2":
   Guarantees 95.75% over 7d window as measured by "billing_slo" with: {

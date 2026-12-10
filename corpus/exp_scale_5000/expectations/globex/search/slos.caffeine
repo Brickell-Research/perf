@@ -19,6 +19,7 @@
     monitoring_slo_param_5: 47.92,
     monitoring_slo_param_6: 35.08
   }
+  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
 
 "search_1_13_monitoring_slo_2":
   Guarantees 99.63% over 90d window as measured by "monitoring_slo" with: {
@@ -30,6 +31,7 @@
     monitoring_slo_param_5: 42.51,
     monitoring_slo_param_6: 47.39
   }
+  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
 
 "search_1_13_monitoring_slo_3":
   Guarantees 95.64% over 7d window as measured by "monitoring_slo" with: {
@@ -61,6 +63,7 @@
     checkout_slo_param_3: 59.48,
     req_2_field_0: "hbngbpnqf"
   }
+  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
 
 "search_1_13_logging_slo_0":
   Guarantees 98.59% over 90d window as measured by "logging_slo" with: {
@@ -76,6 +79,7 @@
     req_0_field_1: true,
     req_0_field_2: 35.47
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_9_13_inventory_slo_0":
   Guarantees 99.08% over 7d window as measured by "inventory_slo" with: {
@@ -102,6 +106,7 @@
     inventory_slo_param_7: 40.54,
     req_1_field_0: "shrrgdmixhg"
   }
+  Escalates to "@slack-search_9_13-oncall", "@pagerduty-search_9_13"
 
 "search_9_13_monitoring_slo_0":
   Guarantees 99.87% over 30d window as measured by "monitoring_slo" with: {
@@ -113,6 +118,7 @@
     monitoring_slo_param_5: 15.99,
     monitoring_slo_param_6: 14.72
   }
+  Escalates to "@slack-search_9_13-oncall"
 
 "search_9_13_monitoring_slo_1":
   Guarantees 96.51% over 90d window as measured by "monitoring_slo" with: {
@@ -124,6 +130,7 @@
     monitoring_slo_param_5: 32.9,
     monitoring_slo_param_6: 44.92
   }
+  Escalates to "@slack-search_9_13-oncall"
 
 "search_9_13_monitoring_slo_2":
   Guarantees 97.61% over 7d window as measured by "monitoring_slo" with: {
@@ -135,6 +142,7 @@
     monitoring_slo_param_5: 14.45,
     monitoring_slo_param_6: 45.77
   }
+  Escalates to "@slack-search_9_13-oncall", "@pagerduty-search_9_13"
 
 "search_9_13_monitoring_slo_3":
   Guarantees 99.11% over 30d window as measured by "monitoring_slo" with: {
@@ -157,6 +165,7 @@
     monitoring_slo_param_5: 43.21,
     monitoring_slo_param_6: 15.11
   }
+  Escalates to "@slack-search_9_13-oncall"
 
 "search_17_13_billing_slo_0":
   Guarantees 98.39% over 30d window as measured by "billing_slo" with: {
@@ -177,6 +186,7 @@
     billing_slo_param_4: 38.04,
     billing_slo_param_5: 26.68
   }
+  Escalates to "@slack-search_17_13-oncall"
 
 "search_17_13_gateway_slo_0":
   Guarantees 98.04% over 30d window as measured by "gateway_slo" with: {
@@ -189,6 +199,7 @@
     gateway_slo_param_6: 51.21,
     req_1_field_0: "molsatflh"
   }
+  Escalates to "@slack-search_17_13-oncall", "@pagerduty-search_17_13"
 
 "search_17_13_shipping_slo_0":
   Guarantees 95.82% over 30d window as measured by "shipping_slo" with: {
@@ -295,6 +306,7 @@
     catalog_slo_param_4: 60.51,
     catalog_slo_param_5: 44.73
   }
+  Escalates to "@slack-search_25_13-oncall", "@pagerduty-search_25_13"
 
 "search_25_13_catalog_slo_1":
   Guarantees 99.05% over 30d window as measured by "catalog_slo" with: {
@@ -333,6 +345,7 @@
     orders_slo_param_2: 347,
     orders_slo_param_3: "euecdeyp"
   }
+  Escalates to "@slack-search_25_13-oncall"
 
 "search_25_13_orders_slo_1":
   Guarantees 97.9% over 30d window as measured by "orders_slo" with: {
@@ -341,6 +354,7 @@
     orders_slo_param_2: 334,
     orders_slo_param_3: "ofvtvviqyyqquu"
   }
+  Escalates to "@slack-search_25_13-oncall", "@pagerduty-search_25_13"
 
 "search_25_13_orders_slo_2":
   Guarantees 99.7% over 90d window as measured by "orders_slo" with: {
@@ -349,6 +363,7 @@
     orders_slo_param_2: 370,
     orders_slo_param_3: "kcjmlvdbc"
   }
+  Escalates to "@slack-search_25_13-oncall"
 
 "search_25_13_shipping_slo_0":
   Guarantees 95.1% over 7d window as measured by "shipping_slo" with: {
@@ -401,6 +416,7 @@
     notifications_slo_param_4: 97.71,
     notifications_slo_param_5: 53.18
   }
+  Escalates to "@slack-search_25_13-oncall"
 
 "search_25_13_notifications_slo_4":
   Guarantees 99.81% over 7d window as measured by "notifications_slo" with: {
@@ -411,3 +427,4 @@
     notifications_slo_param_4: 93.02,
     notifications_slo_param_5: 48.36
   }
+  Escalates to "@slack-search_25_13-oncall"

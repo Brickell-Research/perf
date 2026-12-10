@@ -6,6 +6,7 @@
     checkout_slo_param_3: 25.58,
     req_2_field_0: "otvtaclulfuxk"
   }
+  Escalates to "@slack-growth_0_2-oncall"
 
 "growth_0_2_checkout_slo_1":
   Guarantees 98.15% over 7d window as measured by "checkout_slo" with: {
@@ -15,6 +16,7 @@
     checkout_slo_param_3: 38.94,
     req_2_field_0: "kyuun"
   }
+  Escalates to "@slack-growth_0_2-oncall", "@pagerduty-growth_0_2"
 
 "growth_0_2_checkout_slo_2":
   Guarantees 96.32% over 30d window as measured by "checkout_slo" with: {
@@ -24,6 +26,7 @@
     checkout_slo_param_3: 45.1,
     req_2_field_0: "hsrmxqneno"
   }
+  Escalates to "@slack-growth_0_2-oncall"
 
 "growth_0_2_checkout_slo_3":
   Guarantees 95.42% over 90d window as measured by "checkout_slo" with: {
@@ -72,6 +75,7 @@
     req_0_field_1: false,
     req_0_field_2: 2.91
   }
+  Escalates to "@slack-growth_8_2-oncall", "@pagerduty-growth_8_2"
 
 "growth_8_2_logging_slo_2":
   Guarantees 98.16% over 90d window as measured by "logging_slo" with: {
@@ -138,6 +142,7 @@
     gateway_slo_param_6: 62.0,
     req_1_field_0: "cpcmddyvgi"
   }
+  Escalates to "@slack-growth_8_2-oncall"
 
 "growth_8_2_gateway_slo_1":
   Guarantees 97.14% over 90d window as measured by "gateway_slo" with: {
@@ -186,6 +191,7 @@
     gateway_slo_param_6: 43.47,
     req_1_field_0: "bomojrdijcc"
   }
+  Escalates to "@slack-growth_8_2-oncall"
 
 "growth_8_2_catalog_slo_0":
   Guarantees 97.85% over 7d window as measured by "catalog_slo" with: {
@@ -246,6 +252,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 2945
   }
+  Escalates to "@slack-growth_16_2-oncall", "@pagerduty-growth_16_2"
 
 "growth_16_2_payments_slo_3":
   Guarantees 98.0% over 90d window as measured by "payments_slo" with: {
@@ -256,6 +263,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 8467
   }
+  Escalates to "@slack-growth_16_2-oncall", "@pagerduty-growth_16_2"
 
 "growth_16_2_search_slo_0":
   Guarantees 96.73% over 30d window as measured by "search_slo" with: {
@@ -380,6 +388,7 @@
     auth_slo_param_3: { key_0: 1040, key_1: 8544, key_2: 9658 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-growth_24_2-oncall"
 
 "growth_24_2_auth_slo_1":
   Guarantees 96.37% over 90d window as measured by "auth_slo" with: {
@@ -389,6 +398,7 @@
     auth_slo_param_3: { key_0: 7369, key_1: 9772, key_2: 8185 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-growth_24_2-oncall"
 
 "growth_24_2_auth_slo_2":
   Guarantees 99.6% over 7d window as measured by "auth_slo" with: {
@@ -500,3 +510,4 @@
     users_slo_param_3: ["yfgxutkyr", "xcpqryfwhupv", "gszpdsfpoc"],
     users_slo_param_4: 23.97
   }
+  Escalates to "@slack-growth_24_2-oncall"

@@ -8,6 +8,7 @@
     monitoring_slo_param_5: 58.84,
     monitoring_slo_param_6: 55.12
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_monitoring_slo_1":
   Guarantees 96.03% over 90d window as measured by "monitoring_slo" with: {
@@ -19,6 +20,7 @@
     monitoring_slo_param_5: 32.54,
     monitoring_slo_param_6: 25.52
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_monitoring_slo_2":
   Guarantees 99.78% over 30d window as measured by "monitoring_slo" with: {
@@ -132,6 +134,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "anvrdzsmm"
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_profiles_slo_2":
   Guarantees 96.27% over 7d window as measured by "profiles_slo" with: {

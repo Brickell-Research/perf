@@ -98,6 +98,7 @@
     orders_slo_param_2: 113,
     orders_slo_param_3: "kfhaqaliajwp"
   }
+  Escalates to "@slack-mobile_4_4-oncall", "@pagerduty-mobile_4_4"
 
 "mobile_4_4_orders_slo_1":
   Guarantees 95.72% over 7d window as measured by "orders_slo" with: {
@@ -130,3 +131,4 @@
     orders_slo_param_2: 340,
     orders_slo_param_3: "jwooj"
   }
+  Escalates to "@slack-mobile_4_4-oncall", "@pagerduty-mobile_4_4"

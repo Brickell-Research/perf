@@ -111,6 +111,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_users_slo_6":
   Guarantees 99.6% over 90d window as measured by "users_slo" with: {
@@ -168,6 +169,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_users_slo_9":
   Guarantees 98.65% over 30d window as measured by "users_slo" with: {
@@ -206,6 +208,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_users_slo_11":
   Guarantees 97.07% over 90d window as measured by "users_slo" with: {
@@ -225,6 +228,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_users_slo_12":
   Guarantees 99.97% over 30d window as measured by "users_slo" with: {
@@ -282,6 +286,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_users_slo_15":
   Guarantees 96.38% over 90d window as measured by "users_slo" with: {
@@ -301,6 +306,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_users_slo_16":
   Guarantees 96.01% over 90d window as measured by "users_slo" with: {
@@ -320,6 +326,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_users_slo_17":
   Guarantees 99.9% over 7d window as measured by "users_slo" with: {
@@ -339,6 +346,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_users_slo_18":
   Guarantees 98.09% over 30d window as measured by "users_slo" with: {
@@ -358,6 +366,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_users_slo_19":
   Guarantees 95.73% over 90d window as measured by "users_slo" with: {
@@ -396,6 +405,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_users_slo_21":
   Guarantees 99.65% over 90d window as measured by "users_slo" with: {
@@ -415,6 +425,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_users_slo_22":
   Guarantees 99.92% over 90d window as measured by "users_slo" with: {
@@ -472,3 +483,4 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-sre-oncall"

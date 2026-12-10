@@ -23,6 +23,7 @@
     req_0_field_1: false,
     req_0_field_2: 46.49
   }
+  Escalates to "@slack-analytics_14_17-oncall"
 
 "analytics_14_17_auth_slo_0":
   Guarantees 99.98% over 30d window as measured by "auth_slo" with: {
@@ -32,6 +33,7 @@
     auth_slo_param_3: { key_0: 5712 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-analytics_14_17-oncall", "@pagerduty-analytics_14_17"
 
 "analytics_14_17_auth_slo_1":
   Guarantees 97.57% over 7d window as measured by "auth_slo" with: {
@@ -41,6 +43,7 @@
     auth_slo_param_3: { key_0: 8239, key_1: 725, key_2: 9518 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-analytics_14_17-oncall"
 
 "analytics_14_17_checkout_slo_0":
   Guarantees 98.33% over 30d window as measured by "checkout_slo" with: {
@@ -50,6 +53,7 @@
     checkout_slo_param_3: 52.56,
     req_2_field_0: "maykmsh"
   }
+  Escalates to "@slack-analytics_14_17-oncall"
 
 "analytics_22_17_shipping_slo_0":
   Guarantees 99.47% over 7d window as measured by "shipping_slo" with: {

@@ -40,6 +40,7 @@
     inventory_slo_param_7: 33.54,
     req_1_field_0: "quxms"
   }
+  Escalates to "@slack-growth_1_2-oncall", "@pagerduty-growth_1_2"
 
 "growth_1_2_inventory_slo_1":
   Guarantees 98.54% over 30d window as measured by "inventory_slo" with: {
@@ -77,6 +78,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "vorzhimuufndw"
   }
+  Escalates to "@slack-growth_9_2-oncall", "@pagerduty-growth_9_2"
 
 "growth_9_2_profiles_slo_1":
   Guarantees 96.38% over 30d window as measured by "profiles_slo" with: {

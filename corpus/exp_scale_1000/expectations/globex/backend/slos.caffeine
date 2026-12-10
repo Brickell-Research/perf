@@ -42,6 +42,7 @@
     catalog_slo_param_4: 72.01,
     catalog_slo_param_5: 31.84
   }
+  Escalates to "@slack-backend_1_5-oncall", "@pagerduty-backend_1_5"
 
 "backend_1_5_notifications_slo_0":
   Guarantees 97.53% over 7d window as measured by "notifications_slo" with: {
@@ -62,6 +63,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "qmndovaeepqy"
   }
+  Escalates to "@slack-backend_1_5-oncall"
 
 "backend_1_5_search_slo_1":
   Guarantees 96.16% over 30d window as measured by "search_slo" with: {
@@ -90,6 +92,7 @@
     auth_slo_param_3: { key_0: 7294 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-backend_1_5-oncall"
 
 "backend_1_5_auth_slo_2":
   Guarantees 98.15% over 7d window as measured by "auth_slo" with: {
@@ -99,6 +102,7 @@
     auth_slo_param_3: { key_0: 2331 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-backend_1_5-oncall", "@pagerduty-backend_1_5"
 
 "backend_1_5_auth_slo_3":
   Guarantees 97.77% over 90d window as measured by "auth_slo" with: {
@@ -108,6 +112,7 @@
     auth_slo_param_3: { key_0: 326, key_1: 6814, key_2: 341 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-backend_1_5-oncall"
 
 "backend_1_5_auth_slo_4":
   Guarantees 95.16% over 7d window as measured by "auth_slo" with: {

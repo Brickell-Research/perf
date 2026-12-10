@@ -17,6 +17,7 @@
     billing_slo_param_4: 29.33,
     billing_slo_param_5: 74.7
   }
+  Escalates to "@slack-messaging_2_14-oncall", "@pagerduty-messaging_2_14"
 
 "messaging_2_14_scheduler_slo_0":
   Guarantees 96.02% over 90d window as measured by "scheduler_slo" with: {
@@ -61,6 +62,7 @@
     req_0_field_1: false,
     req_0_field_2: 14.36
   }
+  Escalates to "@slack-messaging_2_14-oncall"
 
 "messaging_2_14_scheduler_slo_4":
   Guarantees 95.96% over 7d window as measured by "scheduler_slo" with: {

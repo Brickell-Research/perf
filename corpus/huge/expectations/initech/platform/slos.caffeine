@@ -16,6 +16,7 @@
     req_3_field_1: 6097,
     req_3_field_2: 4851
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_dns_resolver_slo_1":
   Guarantees 97.11% over 7d window as measured by "dns_resolver_slo" with: {
@@ -77,6 +78,7 @@
     req_3_field_1: 4881,
     req_3_field_2: 2237
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_dns_resolver_slo_4":
   Guarantees 99.5% over 7d window as measured by "dns_resolver_slo" with: {
@@ -119,6 +121,7 @@
     req_3_field_1: 6132,
     req_3_field_2: 2701
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_dns_resolver_slo_6":
   Guarantees 98.55% over 30d window as measured by "dns_resolver_slo" with: {
@@ -196,6 +199,7 @@
     session_manager_slo_param_7: 1.2,
     session_manager_slo_param_8: "idktdoucgwdomdw"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_session_manager_slo_3":
   Guarantees 97.72% over 30d window as measured by "session_manager_slo" with: {
@@ -301,6 +305,7 @@
     token_service_slo_param_4: 91.33,
     token_service_slo_param_5: { key_0: 8196 }
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_token_service_slo_4":
   Guarantees 97.7% over 90d window as measured by "token_service_slo" with: {
@@ -311,6 +316,7 @@
     token_service_slo_param_4: 78.55,
     token_service_slo_param_5: { key_0: 3776, key_1: 4565 }
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_token_service_slo_5":
   Guarantees 95.01% over 7d window as measured by "token_service_slo" with: {
@@ -331,6 +337,7 @@
     token_service_slo_param_4: 58.03,
     token_service_slo_param_5: { key_0: 2495, key_1: 3852, key_2: 2276 }
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_token_service_slo_7":
   Guarantees 96.24% over 7d window as measured by "token_service_slo" with: {

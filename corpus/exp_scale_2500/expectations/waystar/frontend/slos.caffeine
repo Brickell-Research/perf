@@ -7,6 +7,7 @@
     analytics_slo_param_4: 92.91,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-frontend_5_6-oncall", "@pagerduty-frontend_5_6"
 
 "frontend_13_6_orders_slo_0":
   Guarantees 95.62% over 7d window as measured by "orders_slo" with: {
@@ -41,6 +42,7 @@
     inventory_slo_param_7: 55.09,
     req_1_field_0: "lxwwiixmxobcuqu"
   }
+  Escalates to "@slack-frontend_13_6-oncall", "@pagerduty-frontend_13_6"
 
 "frontend_13_6_inventory_slo_2":
   Guarantees 96.6% over 7d window as measured by "inventory_slo" with: {

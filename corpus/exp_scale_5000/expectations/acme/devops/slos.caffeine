@@ -35,6 +35,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "euldpprkiao"
   }
+  Escalates to "@slack-devops_0_10-oncall", "@pagerduty-devops_0_10"
 
 "devops_0_10_shipping_slo_1":
   Guarantees 98.45% over 30d window as measured by "shipping_slo" with: {
@@ -47,6 +48,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "uoyerojzqo"
   }
+  Escalates to "@slack-devops_0_10-oncall"
 
 "devops_0_10_shipping_slo_2":
   Guarantees 99.7% over 90d window as measured by "shipping_slo" with: {
@@ -101,6 +103,7 @@
     req_0_field_1: true,
     req_0_field_2: 24.36
   }
+  Escalates to "@slack-devops_0_10-oncall"
 
 "devops_0_10_logging_slo_2":
   Guarantees 98.85% over 30d window as measured by "logging_slo" with: {
@@ -116,6 +119,7 @@
     req_0_field_1: true,
     req_0_field_2: 71.21
   }
+  Escalates to "@slack-devops_0_10-oncall", "@pagerduty-devops_0_10"
 
 "devops_0_10_billing_slo_0":
   Guarantees 98.03% over 90d window as measured by "billing_slo" with: {
@@ -126,6 +130,7 @@
     billing_slo_param_4: 49.3,
     billing_slo_param_5: 22.6
   }
+  Escalates to "@slack-devops_0_10-oncall"
 
 "devops_0_10_billing_slo_1":
   Guarantees 99.2% over 90d window as measured by "billing_slo" with: {
@@ -146,6 +151,7 @@
     billing_slo_param_4: 62.22,
     billing_slo_param_5: 84.23
   }
+  Escalates to "@slack-devops_0_10-oncall", "@pagerduty-devops_0_10"
 
 "devops_0_10_billing_slo_3":
   Guarantees 97.72% over 30d window as measured by "billing_slo" with: {
@@ -292,6 +298,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "amllqystmg"
   }
+  Escalates to "@slack-devops_16_10-oncall", "@pagerduty-devops_16_10"
 
 "devops_16_10_shipping_slo_0":
   Guarantees 97.57% over 30d window as measured by "shipping_slo" with: {
@@ -304,6 +311,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "isdvymcjitp"
   }
+  Escalates to "@slack-devops_16_10-oncall"
 
 "devops_16_10_shipping_slo_1":
   Guarantees 96.05% over 90d window as measured by "shipping_slo" with: {
@@ -328,6 +336,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "cfcyhlvwekeyxu"
   }
+  Escalates to "@slack-devops_16_10-oncall"
 
 "devops_16_10_shipping_slo_3":
   Guarantees 97.07% over 7d window as measured by "shipping_slo" with: {
@@ -361,6 +370,7 @@
     checkout_slo_param_3: 30.87,
     req_2_field_0: "miwdkusj"
   }
+  Escalates to "@slack-devops_16_10-oncall"
 
 "devops_16_10_checkout_slo_1":
   Guarantees 95.82% over 30d window as measured by "checkout_slo" with: {
@@ -379,6 +389,7 @@
     checkout_slo_param_3: 52.09,
     req_2_field_0: "avsql"
   }
+  Escalates to "@slack-devops_16_10-oncall"
 
 "devops_16_10_checkout_slo_3":
   Guarantees 95.16% over 90d window as measured by "checkout_slo" with: {
@@ -397,6 +408,7 @@
     checkout_slo_param_3: 55.61,
     req_2_field_0: "ddxjqwfsqfw"
   }
+  Escalates to "@slack-devops_16_10-oncall", "@pagerduty-devops_16_10"
 
 "devops_16_10_orders_slo_0":
   Guarantees 96.79% over 30d window as measured by "orders_slo" with: {
@@ -405,6 +417,7 @@
     orders_slo_param_2: 391,
     orders_slo_param_3: "ggmidinb"
   }
+  Escalates to "@slack-devops_16_10-oncall"
 
 "devops_16_10_orders_slo_1":
   Guarantees 99.42% over 7d window as measured by "orders_slo" with: {
@@ -423,6 +436,7 @@
     catalog_slo_param_4: 89.59,
     catalog_slo_param_5: 98.32
   }
+  Escalates to "@slack-devops_24_10-oncall"
 
 "devops_24_10_catalog_slo_1":
   Guarantees 96.43% over 90d window as measured by "catalog_slo" with: {
@@ -443,6 +457,7 @@
     notifications_slo_param_4: 75.42,
     notifications_slo_param_5: 1.54
   }
+  Escalates to "@slack-devops_24_10-oncall"
 
 "devops_24_10_payments_slo_0":
   Guarantees 97.3% over 90d window as measured by "payments_slo" with: {
@@ -453,6 +468,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 5068
   }
+  Escalates to "@slack-devops_24_10-oncall"
 
 "devops_24_10_payments_slo_1":
   Guarantees 97.65% over 7d window as measured by "payments_slo" with: {

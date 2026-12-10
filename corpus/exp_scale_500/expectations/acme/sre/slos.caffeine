@@ -81,6 +81,7 @@
     req_0_field_1: true,
     req_0_field_2: 98.65
   }
+  Escalates to "@slack-sre_0_11-oncall", "@pagerduty-sre_0_11"
 
 "sre_0_11_search_slo_0":
   Guarantees 99.12% over 30d window as measured by "search_slo" with: {
@@ -114,6 +115,7 @@
     billing_slo_param_4: 39.76,
     billing_slo_param_5: 32.17
   }
+  Escalates to "@slack-sre_0_11-oncall"
 
 "sre_0_11_billing_slo_1":
   Guarantees 98.92% over 90d window as measured by "billing_slo" with: {
@@ -134,3 +136,4 @@
     billing_slo_param_4: 35.99,
     billing_slo_param_5: 64.76
   }
+  Escalates to "@slack-sre_0_11-oncall"

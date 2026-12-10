@@ -61,6 +61,7 @@
     req_4_field_0: "kcpmbr",
     req_4_field_1: 56.8
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_session_manager_slo_5":
   Guarantees 99.22% over 30d window as measured by "session_manager_slo" with: {
@@ -85,6 +86,7 @@
     req_4_field_0: "spbrfhs",
     req_4_field_1: 80.86
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_session_manager_slo_7":
   Guarantees 96.56% over 7d window as measured by "session_manager_slo" with: {
@@ -101,6 +103,7 @@
     req_4_field_0: "neffqzuwcb",
     req_4_field_1: 7.91
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_session_manager_slo_8":
   Guarantees 96.14% over 90d window as measured by "session_manager_slo" with: {
@@ -137,6 +140,7 @@
     req_4_field_0: "azjfkypvlcslnsv",
     req_4_field_1: 95.33
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_session_manager_slo_11":
   Guarantees 95.83% over 7d window as measured by "session_manager_slo" with: {
@@ -229,6 +233,7 @@
     req_4_field_0: "rquxomxkki",
     req_4_field_1: 83.0
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_session_manager_slo_18":
   Guarantees 99.29% over 90d window as measured by "session_manager_slo" with: {
@@ -253,6 +258,7 @@
     req_4_field_0: "svccgprreqc",
     req_4_field_1: 10.19
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_session_manager_slo_20":
   Guarantees 95.04% over 7d window as measured by "session_manager_slo" with: {
@@ -281,6 +287,7 @@
     req_4_field_0: "outfwq",
     req_4_field_1: 86.12
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_session_manager_slo_22":
   Guarantees 96.49% over 30d window as measured by "session_manager_slo" with: {
@@ -309,6 +316,7 @@
     req_4_field_0: "nqjrsvvvec",
     req_4_field_1: 94.76
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_session_manager_slo_24":
   Guarantees 99.47% over 7d window as measured by "session_manager_slo" with: {

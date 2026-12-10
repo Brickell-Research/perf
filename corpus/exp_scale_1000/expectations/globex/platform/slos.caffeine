@@ -15,6 +15,7 @@
     users_slo_param_3: ["twwcs"],
     users_slo_param_4: 83.96
   }
+  Escalates to "@slack-platform_1_0-oncall", "@pagerduty-platform_1_0"
 
 "platform_1_0_inventory_slo_0":
   Guarantees 95.59% over 30d window as measured by "inventory_slo" with: {
@@ -67,6 +68,7 @@
     inventory_slo_param_7: 89.72,
     req_1_field_0: "nnezkdvjyqz"
   }
+  Escalates to "@slack-platform_1_0-oncall", "@pagerduty-platform_1_0"
 
 "platform_1_0_orders_slo_0":
   Guarantees 95.53% over 7d window as measured by "orders_slo" with: {
@@ -99,6 +101,7 @@
     orders_slo_param_2: 452,
     orders_slo_param_3: "srrjxkvq"
   }
+  Escalates to "@slack-platform_1_0-oncall", "@pagerduty-platform_1_0"
 
 "platform_1_0_orders_slo_4":
   Guarantees 98.75% over 30d window as measured by "orders_slo" with: {

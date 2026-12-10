@@ -41,6 +41,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 4259
   }
+  Escalates to "@slack-identity_0_15-oncall", "@pagerduty-identity_0_15"
 
 "identity_0_15_payments_slo_2":
   Guarantees 98.95% over 30d window as measured by "payments_slo" with: {
@@ -51,6 +52,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 4803
   }
+  Escalates to "@slack-identity_0_15-oncall", "@pagerduty-identity_0_15"
 
 "identity_0_15_payments_slo_3":
   Guarantees 98.63% over 90d window as measured by "payments_slo" with: {
@@ -61,6 +63,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 3660
   }
+  Escalates to "@slack-identity_0_15-oncall"
 
 "identity_0_15_analytics_slo_0":
   Guarantees 96.1% over 90d window as measured by "analytics_slo" with: {
@@ -81,6 +84,7 @@
     analytics_slo_param_4: 64.0,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-identity_0_15-oncall", "@pagerduty-identity_0_15"
 
 "identity_0_15_analytics_slo_2":
   Guarantees 97.91% over 90d window as measured by "analytics_slo" with: {
@@ -91,6 +95,7 @@
     analytics_slo_param_4: 7.47,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-identity_0_15-oncall"
 
 "identity_0_15_analytics_slo_3":
   Guarantees 99.18% over 30d window as measured by "analytics_slo" with: {
@@ -119,6 +124,7 @@
     auth_slo_param_3: { key_0: 4086, key_1: 902, key_2: 9733 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-identity_8_15-oncall"
 
 "identity_8_15_auth_slo_2":
   Guarantees 99.34% over 90d window as measured by "auth_slo" with: {
@@ -137,6 +143,7 @@
     auth_slo_param_3: { key_0: 9449, key_1: 8682, key_2: 7794 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-identity_8_15-oncall", "@pagerduty-identity_8_15"
 
 "identity_8_15_auth_slo_4":
   Guarantees 95.22% over 7d window as measured by "auth_slo" with: {

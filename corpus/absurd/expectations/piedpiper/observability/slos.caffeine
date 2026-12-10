@@ -114,6 +114,7 @@
     compliance_checker_slo_param_7: "test",
     compliance_checker_slo_param_8: "hehzfpj"
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_compliance_checker_slo_9":
   Guarantees 96.21% over 90d window as measured by "compliance_checker_slo" with: {
@@ -179,6 +180,7 @@
     compliance_checker_slo_param_7: "staging",
     compliance_checker_slo_param_8: "mqjup"
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_compliance_checker_slo_14":
   Guarantees 96.4% over 7d window as measured by "compliance_checker_slo" with: {
@@ -244,6 +246,7 @@
     compliance_checker_slo_param_7: "staging",
     compliance_checker_slo_param_8: "uadtovkjcdaffj"
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_compliance_checker_slo_19":
   Guarantees 95.56% over 90d window as measured by "compliance_checker_slo" with: {
@@ -296,6 +299,7 @@
     compliance_checker_slo_param_7: "demo",
     compliance_checker_slo_param_8: "qddfghj"
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_compliance_checker_slo_23":
   Guarantees 97.56% over 7d window as measured by "compliance_checker_slo" with: {

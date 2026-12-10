@@ -69,6 +69,7 @@
     monitoring_slo_param_5: 60.13,
     monitoring_slo_param_6: 23.7
   }
+  Escalates to "@slack-mobile_1_4-oncall", "@pagerduty-mobile_1_4"
 
 "mobile_9_4_inventory_slo_0":
   Guarantees 96.73% over 30d window as measured by "inventory_slo" with: {
@@ -82,6 +83,7 @@
     inventory_slo_param_7: 38.59,
     req_1_field_0: "ytcdkw"
   }
+  Escalates to "@slack-mobile_9_4-oncall"
 
 "mobile_9_4_inventory_slo_1":
   Guarantees 95.72% over 30d window as measured by "inventory_slo" with: {
@@ -118,6 +120,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 1646
   }
+  Escalates to "@slack-mobile_9_4-oncall", "@pagerduty-mobile_9_4"
 
 "mobile_9_4_payments_slo_1":
   Guarantees 99.05% over 90d window as measured by "payments_slo" with: {
@@ -128,6 +131,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 8448
   }
+  Escalates to "@slack-mobile_9_4-oncall"
 
 "mobile_9_4_payments_slo_2":
   Guarantees 99.86% over 90d window as measured by "payments_slo" with: {
@@ -138,6 +142,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 9342
   }
+  Escalates to "@slack-mobile_9_4-oncall"
 
 "mobile_9_4_payments_slo_3":
   Guarantees 98.92% over 30d window as measured by "payments_slo" with: {
@@ -178,6 +183,7 @@
     catalog_slo_param_4: 89.57,
     catalog_slo_param_5: 13.92
   }
+  Escalates to "@slack-mobile_17_4-oncall", "@pagerduty-mobile_17_4"
 
 "mobile_17_4_catalog_slo_3":
   Guarantees 96.23% over 90d window as measured by "catalog_slo" with: {
@@ -188,6 +194,7 @@
     catalog_slo_param_4: 67.61,
     catalog_slo_param_5: 35.93
   }
+  Escalates to "@slack-mobile_17_4-oncall"
 
 "mobile_17_4_cart_slo_0":
   Guarantees 97.36% over 90d window as measured by "cart_slo" with: {
@@ -198,6 +205,7 @@
     cart_slo_param_4: 14.36,
     cart_slo_param_5: 298
   }
+  Escalates to "@slack-mobile_17_4-oncall"
 
 "mobile_17_4_cart_slo_1":
   Guarantees 98.3% over 90d window as measured by "cart_slo" with: {
@@ -238,6 +246,7 @@
     notifications_slo_param_4: 19.49,
     notifications_slo_param_5: 91.56
   }
+  Escalates to "@slack-mobile_17_4-oncall"
 
 "mobile_17_4_notifications_slo_1":
   Guarantees 96.84% over 90d window as measured by "notifications_slo" with: {
@@ -248,6 +257,7 @@
     notifications_slo_param_4: 21.69,
     notifications_slo_param_5: 66.57
   }
+  Escalates to "@slack-mobile_17_4-oncall", "@pagerduty-mobile_17_4"
 
 "mobile_17_4_recommendations_slo_0":
   Guarantees 96.64% over 90d window as measured by "recommendations_slo" with: {
@@ -268,6 +278,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 54.94
   }
+  Escalates to "@slack-mobile_17_4-oncall"
 
 "mobile_17_4_recommendations_slo_2":
   Guarantees 98.96% over 30d window as measured by "recommendations_slo" with: {
@@ -278,6 +289,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 43.43
   }
+  Escalates to "@slack-mobile_17_4-oncall", "@pagerduty-mobile_17_4"
 
 "mobile_25_4_users_slo_0":
   Guarantees 99.05% over 7d window as measured by "users_slo" with: {
@@ -287,6 +299,7 @@
     users_slo_param_3: ["vjzbvfezaw"],
     users_slo_param_4: 25.95
   }
+  Escalates to "@slack-mobile_25_4-oncall", "@pagerduty-mobile_25_4"
 
 "mobile_25_4_users_slo_1":
   Guarantees 95.43% over 90d window as measured by "users_slo" with: {

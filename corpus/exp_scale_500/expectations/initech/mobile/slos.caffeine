@@ -44,6 +44,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 37.87
   }
+  Escalates to "@slack-mobile_2_4-oncall", "@pagerduty-mobile_2_4"
 
 "mobile_2_4_recommendations_slo_2":
   Guarantees 97.34% over 7d window as measured by "recommendations_slo" with: {
@@ -64,6 +65,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 54.3
   }
+  Escalates to "@slack-mobile_2_4-oncall", "@pagerduty-mobile_2_4"
 
 "mobile_2_4_payments_slo_0":
   Guarantees 98.45% over 7d window as measured by "payments_slo" with: {

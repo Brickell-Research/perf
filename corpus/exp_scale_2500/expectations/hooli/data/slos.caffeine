@@ -21,6 +21,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "grpttkw"
   }
+  Escalates to "@slack-data_3_7-oncall", "@pagerduty-data_3_7"
 
 "data_3_7_shipping_slo_2":
   Guarantees 95.83% over 30d window as measured by "shipping_slo" with: {
@@ -77,6 +78,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "gkhforst"
   }
+  Escalates to "@slack-data_3_7-oncall"
 
 "data_3_7_search_slo_2":
   Guarantees 99.73% over 90d window as measured by "search_slo" with: {
@@ -121,6 +123,7 @@
     req_0_field_1: false,
     req_0_field_2: 44.53
   }
+  Escalates to "@slack-data_11_7-oncall", "@pagerduty-data_11_7"
 
 "data_11_7_messaging_slo_1":
   Guarantees 97.93% over 30d window as measured by "messaging_slo" with: {

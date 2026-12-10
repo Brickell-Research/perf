@@ -6,6 +6,7 @@
     auth_slo_param_3: { key_0: 5289, key_1: 662 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-sre_3_11-oncall", "@pagerduty-sre_3_11"
 
 "sre_3_11_auth_slo_1":
   Guarantees 96.22% over 30d window as measured by "auth_slo" with: {
@@ -15,6 +16,7 @@
     auth_slo_param_3: { key_0: 5747, key_1: 5937, key_2: 3475 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-sre_3_11-oncall", "@pagerduty-sre_3_11"
 
 "sre_3_11_auth_slo_2":
   Guarantees 95.69% over 90d window as measured by "auth_slo" with: {

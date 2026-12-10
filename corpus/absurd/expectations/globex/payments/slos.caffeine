@@ -65,6 +65,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_4":
   Guarantees 97.18% over 30d window as measured by "storage_slo" with: {
@@ -133,6 +134,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_storage_slo_8":
   Guarantees 98.7% over 90d window as measured by "storage_slo" with: {
@@ -152,6 +154,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_9":
   Guarantees 95.65% over 7d window as measured by "storage_slo" with: {
@@ -205,6 +208,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_12":
   Guarantees 95.46% over 7d window as measured by "storage_slo" with: {
@@ -239,6 +243,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_storage_slo_14":
   Guarantees 96.72% over 90d window as measured by "storage_slo" with: {
@@ -288,6 +293,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_storage_slo_17":
   Guarantees 98.84% over 90d window as measured by "storage_slo" with: {
@@ -322,6 +328,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_19":
   Guarantees 96.74% over 30d window as measured by "storage_slo" with: {
@@ -337,6 +344,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_20":
   Guarantees 99.04% over 7d window as measured by "storage_slo" with: {
@@ -367,6 +375,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_storage_slo_22":
   Guarantees 98.66% over 90d window as measured by "storage_slo" with: {

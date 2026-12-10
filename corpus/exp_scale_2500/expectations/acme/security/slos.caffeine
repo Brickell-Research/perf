@@ -21,6 +21,7 @@
     req_0_field_1: false,
     req_0_field_2: 90.26
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_messaging_slo_2":
   Guarantees 95.63% over 30d window as measured by "messaging_slo" with: {
@@ -57,6 +58,7 @@
     req_0_field_1: true,
     req_0_field_2: 66.3
   }
+  Escalates to "@slack-security_0_8-oncall"
 
 "security_0_8_recommendations_slo_0":
   Guarantees 96.85% over 7d window as measured by "recommendations_slo" with: {
@@ -67,6 +69,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 21.51
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_recommendations_slo_1":
   Guarantees 97.48% over 90d window as measured by "recommendations_slo" with: {
@@ -201,6 +204,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 34.48
   }
+  Escalates to "@slack-security_8_8-oncall", "@pagerduty-security_8_8"
 
 "security_8_8_recommendations_slo_3":
   Guarantees 96.38% over 7d window as measured by "recommendations_slo" with: {
@@ -251,6 +255,7 @@
     req_0_field_1: false,
     req_0_field_2: 82.35
   }
+  Escalates to "@slack-security_8_8-oncall", "@pagerduty-security_8_8"
 
 "security_8_8_catalog_slo_0":
   Guarantees 95.85% over 30d window as measured by "catalog_slo" with: {

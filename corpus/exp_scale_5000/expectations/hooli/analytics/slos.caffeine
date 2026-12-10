@@ -7,6 +7,7 @@
     notifications_slo_param_4: 99.52,
     notifications_slo_param_5: 80.78
   }
+  Escalates to "@slack-analytics_3_17-oncall"
 
 "analytics_3_17_profiles_slo_0":
   Guarantees 96.19% over 90d window as measured by "profiles_slo" with: {
@@ -33,6 +34,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "ysima"
   }
+  Escalates to "@slack-analytics_3_17-oncall", "@pagerduty-analytics_3_17"
 
 "analytics_3_17_profiles_slo_2":
   Guarantees 98.23% over 7d window as measured by "profiles_slo" with: {
@@ -75,6 +77,7 @@
     checkout_slo_param_3: 33.83,
     req_2_field_0: "spldlwjxozitf"
   }
+  Escalates to "@slack-analytics_3_17-oncall"
 
 "analytics_3_17_checkout_slo_1":
   Guarantees 98.98% over 30d window as measured by "checkout_slo" with: {
@@ -84,6 +87,7 @@
     checkout_slo_param_3: 25.15,
     req_2_field_0: "oclihzcptlgke"
   }
+  Escalates to "@slack-analytics_3_17-oncall", "@pagerduty-analytics_3_17"
 
 "analytics_3_17_orders_slo_0":
   Guarantees 96.71% over 90d window as measured by "orders_slo" with: {
@@ -92,6 +96,7 @@
     orders_slo_param_2: 256,
     orders_slo_param_3: "zvjdvlxjtid"
   }
+  Escalates to "@slack-analytics_3_17-oncall", "@pagerduty-analytics_3_17"
 
 "analytics_3_17_orders_slo_1":
   Guarantees 96.86% over 30d window as measured by "orders_slo" with: {
@@ -108,6 +113,7 @@
     orders_slo_param_2: 49,
     orders_slo_param_3: "unhohjeeuclq"
   }
+  Escalates to "@slack-analytics_3_17-oncall"
 
 "analytics_3_17_orders_slo_3":
   Guarantees 95.61% over 90d window as measured by "orders_slo" with: {
@@ -179,6 +185,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 56.26
   }
+  Escalates to "@slack-analytics_11_17-oncall"
 
 "analytics_11_17_recommendations_slo_1":
   Guarantees 97.63% over 30d window as measured by "recommendations_slo" with: {
@@ -189,6 +196,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 37.36
   }
+  Escalates to "@slack-analytics_11_17-oncall", "@pagerduty-analytics_11_17"
 
 "analytics_11_17_recommendations_slo_2":
   Guarantees 98.71% over 7d window as measured by "recommendations_slo" with: {
@@ -232,6 +240,7 @@
     auth_slo_param_3: { key_0: 3068 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-analytics_11_17-oncall", "@pagerduty-analytics_11_17"
 
 "analytics_11_17_auth_slo_1":
   Guarantees 97.59% over 90d window as measured by "auth_slo" with: {
@@ -279,6 +288,7 @@
     analytics_slo_param_4: 54.63,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-analytics_11_17-oncall", "@pagerduty-analytics_11_17"
 
 "analytics_19_17_shipping_slo_0":
   Guarantees 97.68% over 90d window as measured by "shipping_slo" with: {
@@ -339,6 +349,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "ypklcnjjv"
   }
+  Escalates to "@slack-analytics_19_17-oncall", "@pagerduty-analytics_19_17"
 
 "analytics_19_17_recommendations_slo_0":
   Guarantees 98.35% over 7d window as measured by "recommendations_slo" with: {
@@ -379,6 +390,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 37.4
   }
+  Escalates to "@slack-analytics_19_17-oncall", "@pagerduty-analytics_19_17"
 
 "analytics_19_17_users_slo_0":
   Guarantees 99.03% over 7d window as measured by "users_slo" with: {
@@ -404,6 +416,7 @@
     orders_slo_param_2: 335,
     orders_slo_param_3: "dljsqpqyxjzs"
   }
+  Escalates to "@slack-analytics_19_17-oncall"
 
 "analytics_19_17_orders_slo_2":
   Guarantees 97.15% over 30d window as measured by "orders_slo" with: {
@@ -412,3 +425,4 @@
     orders_slo_param_2: 150,
     orders_slo_param_3: "cbrnltiy"
   }
+  Escalates to "@slack-analytics_19_17-oncall", "@pagerduty-analytics_19_17"

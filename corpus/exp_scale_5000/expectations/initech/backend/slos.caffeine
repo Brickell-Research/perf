@@ -46,6 +46,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 9396
   }
+  Escalates to "@slack-backend_2_5-oncall"
 
 "backend_2_5_payments_slo_2":
   Guarantees 98.56% over 30d window as measured by "payments_slo" with: {
@@ -76,6 +77,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 22.45
   }
+  Escalates to "@slack-backend_10_5-oncall", "@pagerduty-backend_10_5"
 
 "backend_10_5_inventory_slo_0":
   Guarantees 97.31% over 7d window as measured by "inventory_slo" with: {
@@ -89,6 +91,7 @@
     inventory_slo_param_7: 53.01,
     req_1_field_0: "hgdqjt"
   }
+  Escalates to "@slack-backend_10_5-oncall"
 
 "backend_10_5_inventory_slo_1":
   Guarantees 96.18% over 7d window as measured by "inventory_slo" with: {
@@ -231,6 +234,7 @@
     gateway_slo_param_6: 56.47,
     req_1_field_0: "uoyvyoexbwr"
   }
+  Escalates to "@slack-backend_26_5-oncall"
 
 "backend_26_5_gateway_slo_2":
   Guarantees 95.31% over 7d window as measured by "gateway_slo" with: {

@@ -92,6 +92,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_cache_slo_5":
   Guarantees 98.55% over 30d window as measured by "cache_slo" with: {
@@ -111,6 +112,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_cache_slo_6":
   Guarantees 95.57% over 7d window as measured by "cache_slo" with: {
@@ -168,6 +170,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_cache_slo_9":
   Guarantees 95.4% over 30d window as measured by "cache_slo" with: {
@@ -206,6 +209,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_cache_slo_11":
   Guarantees 98.4% over 90d window as measured by "cache_slo" with: {
@@ -225,6 +229,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_cache_slo_12":
   Guarantees 98.78% over 7d window as measured by "cache_slo" with: {
@@ -244,6 +249,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_cache_slo_13":
   Guarantees 98.2% over 90d window as measured by "cache_slo" with: {
@@ -263,6 +269,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_cache_slo_14":
   Guarantees 97.01% over 30d window as measured by "cache_slo" with: {
@@ -282,6 +289,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_cache_slo_15":
   Guarantees 96.47% over 7d window as measured by "cache_slo" with: {
@@ -301,6 +309,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_cache_slo_16":
   Guarantees 97.72% over 90d window as measured by "cache_slo" with: {
@@ -358,6 +367,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_cache_slo_19":
   Guarantees 95.01% over 90d window as measured by "cache_slo" with: {
@@ -396,6 +406,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_cache_slo_21":
   Guarantees 95.41% over 7d window as measured by "cache_slo" with: {
@@ -434,6 +445,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_cache_slo_23":
   Guarantees 99.5% over 7d window as measured by "cache_slo" with: {

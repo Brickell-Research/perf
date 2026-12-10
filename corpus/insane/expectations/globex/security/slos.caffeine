@@ -25,6 +25,7 @@
     monitoring_slo_param_8: 6103,
     monitoring_slo_param_9: true
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_monitoring_slo_2":
   Guarantees 98.88% over 90d window as measured by "monitoring_slo" with: {

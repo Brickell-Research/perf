@@ -94,6 +94,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "kcfkcrdsmcctm"
   }
+  Escalates to "@slack-reliability_13_9-oncall"
 
 "reliability_13_9_profiles_slo_1":
   Guarantees 97.16% over 90d window as measured by "profiles_slo" with: {
@@ -105,6 +106,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "dodbvsjaeh"
   }
+  Escalates to "@slack-reliability_13_9-oncall"
 
 "reliability_21_9_cart_slo_0":
   Guarantees 97.61% over 90d window as measured by "cart_slo" with: {
@@ -143,6 +145,7 @@
     users_slo_param_3: ["jqxtzhh", "vicmim", "fhlbvqgsvqttkn"],
     users_slo_param_4: 50.23
   }
+  Escalates to "@slack-reliability_21_9-oncall", "@pagerduty-reliability_21_9"
 
 "reliability_21_9_users_slo_2":
   Guarantees 96.47% over 7d window as measured by "users_slo" with: {
@@ -163,6 +166,7 @@
     monitoring_slo_param_5: 37.06,
     monitoring_slo_param_6: 59.41
   }
+  Escalates to "@slack-reliability_21_9-oncall"
 
 "reliability_21_9_recommendations_slo_0":
   Guarantees 97.6% over 90d window as measured by "recommendations_slo" with: {
@@ -173,6 +177,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 22.22
   }
+  Escalates to "@slack-reliability_21_9-oncall"
 
 "reliability_21_9_recommendations_slo_1":
   Guarantees 98.02% over 7d window as measured by "recommendations_slo" with: {
@@ -193,6 +198,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 18.17
   }
+  Escalates to "@slack-reliability_21_9-oncall", "@pagerduty-reliability_21_9"
 
 "reliability_21_9_recommendations_slo_3":
   Guarantees 95.6% over 30d window as measured by "recommendations_slo" with: {

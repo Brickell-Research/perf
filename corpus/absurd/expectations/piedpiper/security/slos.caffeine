@@ -39,6 +39,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_3":
   Guarantees 96.91% over 90d window as measured by "sms_gateway_slo" with: {
@@ -81,6 +82,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-security-oncall"
 
 "security_sms_gateway_slo_6":
   Guarantees 98.51% over 7d window as measured by "sms_gateway_slo" with: {
@@ -95,6 +97,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_7":
   Guarantees 96.62% over 90d window as measured by "sms_gateway_slo" with: {
@@ -109,6 +112,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_8":
   Guarantees 97.21% over 90d window as measured by "sms_gateway_slo" with: {
@@ -137,6 +141,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_10":
   Guarantees 97.81% over 7d window as measured by "sms_gateway_slo" with: {
@@ -151,6 +156,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_11":
   Guarantees 97.92% over 90d window as measured by "sms_gateway_slo" with: {
@@ -165,6 +171,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_12":
   Guarantees 98.5% over 90d window as measured by "sms_gateway_slo" with: {
@@ -193,6 +200,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_14":
   Guarantees 99.95% over 90d window as measured by "sms_gateway_slo" with: {
@@ -305,6 +313,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-security-oncall"
 
 "security_sms_gateway_slo_22":
   Guarantees 95.15% over 30d window as measured by "sms_gateway_slo" with: {
@@ -333,6 +342,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_sms_gateway_slo_24":
   Guarantees 96.14% over 7d window as measured by "sms_gateway_slo" with: {
@@ -347,3 +357,4 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-security-oncall"

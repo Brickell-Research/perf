@@ -21,6 +21,7 @@
     req_0_field_1: true,
     req_0_field_2: 16.39
   }
+  Escalates to "@slack-commerce_2_16-oncall"
 
 "commerce_2_16_messaging_slo_2":
   Guarantees 98.38% over 30d window as measured by "messaging_slo" with: {
@@ -45,6 +46,7 @@
     req_0_field_1: true,
     req_0_field_2: 66.46
   }
+  Escalates to "@slack-commerce_2_16-oncall"
 
 "commerce_2_16_search_slo_0":
   Guarantees 97.74% over 7d window as measured by "search_slo" with: {
@@ -55,6 +57,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "uocchz"
   }
+  Escalates to "@slack-commerce_2_16-oncall"
 
 "commerce_2_16_search_slo_1":
   Guarantees 98.7% over 90d window as measured by "search_slo" with: {
@@ -75,6 +78,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "fcrfjvy"
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_catalog_slo_0":
   Guarantees 96.23% over 90d window as measured by "catalog_slo" with: {
@@ -85,6 +89,7 @@
     catalog_slo_param_4: 19.41,
     catalog_slo_param_5: 15.5
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_catalog_slo_1":
   Guarantees 95.94% over 30d window as measured by "catalog_slo" with: {
@@ -150,6 +155,7 @@
     req_0_field_1: false,
     req_0_field_2: 90.72
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_recommendations_slo_0":
   Guarantees 99.17% over 30d window as measured by "recommendations_slo" with: {
@@ -170,6 +176,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 14.14
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_recommendations_slo_2":
   Guarantees 98.26% over 7d window as measured by "recommendations_slo" with: {

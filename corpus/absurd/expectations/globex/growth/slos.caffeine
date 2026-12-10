@@ -49,6 +49,7 @@
     cdn_slo_param_7: 51.75,
     cdn_slo_param_8: 93.98
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_4":
   Guarantees 99.14% over 7d window as measured by "cdn_slo" with: {
@@ -62,6 +63,7 @@
     cdn_slo_param_7: 60.46,
     cdn_slo_param_8: 28.28
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_5":
   Guarantees 95.36% over 30d window as measured by "cdn_slo" with: {
@@ -127,6 +129,7 @@
     cdn_slo_param_7: 49.68,
     cdn_slo_param_8: 39.35
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_10":
   Guarantees 99.24% over 90d window as measured by "cdn_slo" with: {
@@ -166,6 +169,7 @@
     cdn_slo_param_7: 51.56,
     cdn_slo_param_8: 81.75
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_13":
   Guarantees 96.3% over 90d window as measured by "cdn_slo" with: {
@@ -192,6 +196,7 @@
     cdn_slo_param_7: 60.37,
     cdn_slo_param_8: 48.07
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_cdn_slo_15":
   Guarantees 96.72% over 7d window as measured by "cdn_slo" with: {
@@ -244,6 +249,7 @@
     cdn_slo_param_7: 54.0,
     cdn_slo_param_8: 96.27
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_19":
   Guarantees 97.59% over 7d window as measured by "cdn_slo" with: {
@@ -257,6 +263,7 @@
     cdn_slo_param_7: 58.85,
     cdn_slo_param_8: 61.14
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_20":
   Guarantees 95.17% over 90d window as measured by "cdn_slo" with: {
@@ -309,6 +316,7 @@
     cdn_slo_param_7: 47.99,
     cdn_slo_param_8: 28.89
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_cdn_slo_24":
   Guarantees 96.63% over 7d window as measured by "cdn_slo" with: {
@@ -322,3 +330,4 @@
     cdn_slo_param_7: 49.06,
     cdn_slo_param_8: 88.69
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"

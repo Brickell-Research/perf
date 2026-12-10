@@ -110,6 +110,7 @@
     req_0_field_1: false,
     req_0_field_2: 92.48
   }
+  Escalates to "@slack-networking_0_19-oncall"
 
 "networking_0_19_scheduler_slo_2":
   Guarantees 96.79% over 7d window as measured by "scheduler_slo" with: {
@@ -121,3 +122,4 @@
     req_0_field_1: true,
     req_0_field_2: 7.1
   }
+  Escalates to "@slack-networking_0_19-oncall", "@pagerduty-networking_0_19"

@@ -24,6 +24,7 @@
     auth_slo_param_3: { key_0: 7171 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
 
 "data_0_7_auth_slo_3":
   Guarantees 97.97% over 90d window as measured by "auth_slo" with: {
@@ -64,6 +65,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 8367
   }
+  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
 
 "data_0_7_payments_slo_2":
   Guarantees 96.98% over 30d window as measured by "payments_slo" with: {

@@ -46,6 +46,7 @@
     gateway_slo_param_6: 60.48,
     req_1_field_0: "apiffzwwoefb"
   }
+  Escalates to "@slack-sre_7_11-oncall", "@pagerduty-sre_7_11"
 
 "sre_7_11_gateway_slo_1":
   Guarantees 99.74% over 7d window as measured by "gateway_slo" with: {
@@ -58,3 +59,4 @@
     gateway_slo_param_6: 83.61,
     req_1_field_0: "kyyocb"
   }
+  Escalates to "@slack-sre_7_11-oncall"

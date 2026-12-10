@@ -33,6 +33,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_profiles_slo_2":
   Guarantees 95.87% over 7d window as measured by "profiles_slo" with: {
@@ -69,6 +70,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_profiles_slo_4":
   Guarantees 95.71% over 7d window as measured by "profiles_slo" with: {
@@ -105,6 +107,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_profiles_slo_6":
   Guarantees 95.08% over 30d window as measured by "profiles_slo" with: {
@@ -285,6 +288,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_profiles_slo_16":
   Guarantees 99.37% over 30d window as measured by "profiles_slo" with: {
@@ -321,6 +325,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_profiles_slo_18":
   Guarantees 98.34% over 30d window as measured by "profiles_slo" with: {
@@ -375,6 +380,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_profiles_slo_21":
   Guarantees 95.07% over 7d window as measured by "profiles_slo" with: {

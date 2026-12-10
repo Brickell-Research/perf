@@ -11,6 +11,7 @@
     inventory_slo_param_8: 7810,
     inventory_slo_param_9: "blghldpz"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_inventory_slo_1":
   Guarantees 97.27% over 30d window as measured by "inventory_slo" with: {
@@ -25,6 +26,7 @@
     inventory_slo_param_8: 440,
     inventory_slo_param_9: "uuugunz"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_inventory_slo_2":
   Guarantees 97.14% over 90d window as measured by "inventory_slo" with: {
@@ -39,6 +41,7 @@
     inventory_slo_param_8: 4709,
     inventory_slo_param_9: "mjjcck"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_inventory_slo_3":
   Guarantees 96.43% over 30d window as measured by "inventory_slo" with: {
@@ -123,6 +126,7 @@
     inventory_slo_param_8: 3273,
     inventory_slo_param_9: "openrmeejpb"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_inventory_slo_9":
   Guarantees 99.59% over 30d window as measured by "inventory_slo" with: {
@@ -137,6 +141,7 @@
     inventory_slo_param_8: 7993,
     inventory_slo_param_9: "hhcovmuxsg"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_inventory_slo_10":
   Guarantees 98.03% over 7d window as measured by "inventory_slo" with: {
@@ -165,6 +170,7 @@
     inventory_slo_param_8: 9108,
     inventory_slo_param_9: "fmgakndv"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_inventory_slo_12":
   Guarantees 96.77% over 90d window as measured by "inventory_slo" with: {
@@ -221,6 +227,7 @@
     inventory_slo_param_8: 6552,
     inventory_slo_param_9: "pzigtzlqjejkdb"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_inventory_slo_16":
   Guarantees 99.64% over 7d window as measured by "inventory_slo" with: {
@@ -235,6 +242,7 @@
     inventory_slo_param_8: 9845,
     inventory_slo_param_9: "dlhlelztb"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_inventory_slo_17":
   Guarantees 96.53% over 30d window as measured by "inventory_slo" with: {
@@ -249,6 +257,7 @@
     inventory_slo_param_8: 6365,
     inventory_slo_param_9: "ppkmhtteln"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_inventory_slo_18":
   Guarantees 96.91% over 30d window as measured by "inventory_slo" with: {
@@ -319,6 +328,7 @@
     inventory_slo_param_8: 3118,
     inventory_slo_param_9: "ibrgioirin"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_inventory_slo_23":
   Guarantees 97.19% over 90d window as measured by "inventory_slo" with: {
@@ -333,6 +343,7 @@
     inventory_slo_param_8: 2655,
     inventory_slo_param_9: "tbuuuqaflgek"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_inventory_slo_24":
   Guarantees 96.59% over 30d window as measured by "inventory_slo" with: {
@@ -347,3 +358,4 @@
     inventory_slo_param_8: 9951,
     inventory_slo_param_9: "qgzatt"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"

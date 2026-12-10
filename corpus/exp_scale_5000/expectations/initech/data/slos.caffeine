@@ -21,6 +21,7 @@
     req_0_field_1: true,
     req_0_field_2: 29.27
   }
+  Escalates to "@slack-data_2_7-oncall"
 
 "data_2_7_messaging_slo_2":
   Guarantees 95.78% over 90d window as measured by "messaging_slo" with: {
@@ -53,6 +54,7 @@
     billing_slo_param_4: 34.78,
     billing_slo_param_5: 62.21
   }
+  Escalates to "@slack-data_2_7-oncall"
 
 "data_2_7_billing_slo_2":
   Guarantees 96.78% over 7d window as measured by "billing_slo" with: {
@@ -135,6 +137,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 1576
   }
+  Escalates to "@slack-data_2_7-oncall"
 
 "data_2_7_payments_slo_3":
   Guarantees 97.68% over 90d window as measured by "payments_slo" with: {
@@ -184,6 +187,7 @@
     monitoring_slo_param_5: 48.72,
     monitoring_slo_param_6: 28.9
   }
+  Escalates to "@slack-data_18_7-oncall", "@pagerduty-data_18_7"
 
 "data_18_7_monitoring_slo_1":
   Guarantees 96.68% over 7d window as measured by "monitoring_slo" with: {
@@ -204,6 +208,7 @@
     checkout_slo_param_3: 51.75,
     req_2_field_0: "ckcbffgrxxkf"
   }
+  Escalates to "@slack-data_26_7-oncall", "@pagerduty-data_26_7"
 
 "data_26_7_checkout_slo_1":
   Guarantees 98.32% over 30d window as measured by "checkout_slo" with: {
@@ -231,6 +236,7 @@
     checkout_slo_param_3: 73.05,
     req_2_field_0: "vvuahvi"
   }
+  Escalates to "@slack-data_26_7-oncall"
 
 "data_26_7_analytics_slo_0":
   Guarantees 98.5% over 7d window as measured by "analytics_slo" with: {
@@ -241,6 +247,7 @@
     analytics_slo_param_4: 60.81,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-data_26_7-oncall", "@pagerduty-data_26_7"
 
 "data_26_7_messaging_slo_0":
   Guarantees 98.93% over 90d window as measured by "messaging_slo" with: {
@@ -265,6 +272,7 @@
     req_0_field_1: true,
     req_0_field_2: 48.52
   }
+  Escalates to "@slack-data_26_7-oncall", "@pagerduty-data_26_7"
 
 "data_26_7_messaging_slo_2":
   Guarantees 97.75% over 90d window as measured by "messaging_slo" with: {
@@ -325,6 +333,7 @@
     gateway_slo_param_6: 84.21,
     req_1_field_0: "awmpfdmky"
   }
+  Escalates to "@slack-data_26_7-oncall", "@pagerduty-data_26_7"
 
 "data_26_7_users_slo_0":
   Guarantees 95.2% over 90d window as measured by "users_slo" with: {
@@ -343,6 +352,7 @@
     users_slo_param_3: ["fsnfwqo", "jcmavjzetssc", "ampkupu"],
     users_slo_param_4: 75.58
   }
+  Escalates to "@slack-data_26_7-oncall"
 
 "data_26_7_users_slo_2":
   Guarantees 95.28% over 30d window as measured by "users_slo" with: {
@@ -361,6 +371,7 @@
     users_slo_param_3: ["ypewjd", "wjwglr", "czkohqouxdrs", "mxylk"],
     users_slo_param_4: 83.15
   }
+  Escalates to "@slack-data_26_7-oncall", "@pagerduty-data_26_7"
 
 "data_26_7_users_slo_4":
   Guarantees 97.08% over 90d window as measured by "users_slo" with: {

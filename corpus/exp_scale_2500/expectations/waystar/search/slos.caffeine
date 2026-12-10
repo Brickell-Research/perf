@@ -27,6 +27,7 @@
     req_0_field_1: false,
     req_0_field_2: 97.86
   }
+  Escalates to "@slack-search_5_13-oncall", "@pagerduty-search_5_13"
 
 "search_5_13_logging_slo_2":
   Guarantees 99.67% over 90d window as measured by "logging_slo" with: {
@@ -42,6 +43,7 @@
     req_0_field_1: true,
     req_0_field_2: 59.01
   }
+  Escalates to "@slack-search_5_13-oncall"
 
 "search_5_13_logging_slo_3":
   Guarantees 97.63% over 7d window as measured by "logging_slo" with: {
@@ -57,6 +59,7 @@
     req_0_field_1: false,
     req_0_field_2: 44.01
   }
+  Escalates to "@slack-search_5_13-oncall"
 
 "search_5_13_logging_slo_4":
   Guarantees 96.85% over 30d window as measured by "logging_slo" with: {

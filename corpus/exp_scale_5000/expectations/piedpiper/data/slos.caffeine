@@ -21,6 +21,7 @@
     req_0_field_1: true,
     req_0_field_2: 20.48
   }
+  Escalates to "@slack-data_4_7-oncall"
 
 "data_12_7_logging_slo_0":
   Guarantees 97.9% over 7d window as measured by "logging_slo" with: {
@@ -36,6 +37,7 @@
     req_0_field_1: true,
     req_0_field_2: 29.68
   }
+  Escalates to "@slack-data_12_7-oncall"
 
 "data_12_7_logging_slo_1":
   Guarantees 96.36% over 90d window as measured by "logging_slo" with: {
@@ -81,6 +83,7 @@
     req_0_field_1: false,
     req_0_field_2: 58.3
   }
+  Escalates to "@slack-data_12_7-oncall"
 
 "data_20_7_billing_slo_0":
   Guarantees 96.48% over 7d window as measured by "billing_slo" with: {
@@ -140,3 +143,4 @@
     inventory_slo_param_7: 48.68,
     req_1_field_0: "ezohftvbouoyeil"
   }
+  Escalates to "@slack-data_20_7-oncall"

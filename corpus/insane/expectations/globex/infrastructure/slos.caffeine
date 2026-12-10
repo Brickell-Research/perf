@@ -10,6 +10,7 @@
     catalog_slo_param_7: 52.97,
     catalog_slo_param_8: 74.08
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_catalog_slo_1":
   Guarantees 96.15% over 90d window as measured by "catalog_slo" with: {
@@ -23,6 +24,7 @@
     catalog_slo_param_7: 22.17,
     catalog_slo_param_8: 30.69
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_catalog_slo_2":
   Guarantees 99.51% over 7d window as measured by "catalog_slo" with: {
@@ -36,6 +38,7 @@
     catalog_slo_param_7: 48.95,
     catalog_slo_param_8: 82.95
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_catalog_slo_3":
   Guarantees 95.76% over 7d window as measured by "catalog_slo" with: {
@@ -101,6 +104,7 @@
     catalog_slo_param_7: 21.94,
     catalog_slo_param_8: 56.14
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_catalog_slo_8":
   Guarantees 96.43% over 90d window as measured by "catalog_slo" with: {
@@ -127,6 +131,7 @@
     catalog_slo_param_7: 15.67,
     catalog_slo_param_8: 12.09
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_catalog_slo_10":
   Guarantees 96.62% over 30d window as measured by "catalog_slo" with: {
@@ -140,6 +145,7 @@
     catalog_slo_param_7: 35.09,
     catalog_slo_param_8: 26.86
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_catalog_slo_11":
   Guarantees 95.7% over 7d window as measured by "catalog_slo" with: {
@@ -166,6 +172,7 @@
     catalog_slo_param_7: 45.8,
     catalog_slo_param_8: 21.64
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_catalog_slo_13":
   Guarantees 97.35% over 7d window as measured by "catalog_slo" with: {

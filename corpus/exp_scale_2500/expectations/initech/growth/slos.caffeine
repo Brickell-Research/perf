@@ -7,6 +7,7 @@
     notifications_slo_param_4: 57.25,
     notifications_slo_param_5: 57.68
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"
 
 "growth_2_2_notifications_slo_1":
   Guarantees 99.03% over 30d window as measured by "notifications_slo" with: {
@@ -27,6 +28,7 @@
     notifications_slo_param_4: 3.01,
     notifications_slo_param_5: 12.32
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"
 
 "growth_2_2_notifications_slo_3":
   Guarantees 95.41% over 90d window as measured by "notifications_slo" with: {
@@ -55,6 +57,7 @@
     checkout_slo_param_3: 15.7,
     req_2_field_0: "osphqxjqs"
   }
+  Escalates to "@slack-growth_2_2-oncall"
 
 "growth_2_2_checkout_slo_2":
   Guarantees 97.49% over 7d window as measured by "checkout_slo" with: {
@@ -64,6 +67,7 @@
     checkout_slo_param_3: 42.31,
     req_2_field_0: "eihyql"
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"
 
 "growth_10_2_search_slo_0":
   Guarantees 95.46% over 30d window as measured by "search_slo" with: {
@@ -94,6 +98,7 @@
     analytics_slo_param_4: 56.56,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-growth_10_2-oncall"
 
 "growth_10_2_analytics_slo_2":
   Guarantees 99.0% over 90d window as measured by "analytics_slo" with: {

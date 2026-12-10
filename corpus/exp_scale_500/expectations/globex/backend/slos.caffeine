@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 47.04
   }
+  Escalates to "@slack-backend_1_5-oncall", "@pagerduty-backend_1_5"
 
 "backend_1_5_recommendations_slo_1":
   Guarantees 97.4% over 90d window as measured by "recommendations_slo" with: {
@@ -27,6 +28,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 59.76
   }
+  Escalates to "@slack-backend_1_5-oncall", "@pagerduty-backend_1_5"
 
 "backend_1_5_recommendations_slo_3":
   Guarantees 95.06% over 90d window as measured by "recommendations_slo" with: {
@@ -47,6 +49,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 65.95
   }
+  Escalates to "@slack-backend_1_5-oncall", "@pagerduty-backend_1_5"
 
 "backend_1_5_inventory_slo_0":
   Guarantees 95.74% over 90d window as measured by "inventory_slo" with: {
@@ -86,6 +89,7 @@
     inventory_slo_param_7: 57.29,
     req_1_field_0: "mhaakhnrml"
   }
+  Escalates to "@slack-backend_1_5-oncall", "@pagerduty-backend_1_5"
 
 "backend_1_5_inventory_slo_3":
   Guarantees 98.44% over 90d window as measured by "inventory_slo" with: {
@@ -99,6 +103,7 @@
     inventory_slo_param_7: 78.33,
     req_1_field_0: "zgnby"
   }
+  Escalates to "@slack-backend_1_5-oncall", "@pagerduty-backend_1_5"
 
 "backend_1_5_profiles_slo_0":
   Guarantees 96.08% over 30d window as measured by "profiles_slo" with: {

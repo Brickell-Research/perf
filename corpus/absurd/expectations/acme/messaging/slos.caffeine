@@ -65,6 +65,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_cart_slo_4":
   Guarantees 97.34% over 7d window as measured by "cart_slo" with: {
@@ -82,6 +83,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_cart_slo_5":
   Guarantees 96.93% over 90d window as measured by "cart_slo" with: {
@@ -99,6 +101,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_cart_slo_6":
   Guarantees 99.02% over 7d window as measured by "cart_slo" with: {
@@ -133,6 +136,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_cart_slo_8":
   Guarantees 95.3% over 7d window as measured by "cart_slo" with: {
@@ -371,6 +375,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_cart_slo_22":
   Guarantees 99.14% over 30d window as measured by "cart_slo" with: {
@@ -388,6 +393,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_cart_slo_23":
   Guarantees 95.47% over 7d window as measured by "cart_slo" with: {

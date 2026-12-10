@@ -25,6 +25,7 @@
     intrusion_detection_slo_param_8: [false, false, false, false],
     intrusion_detection_slo_param_9: 59.94
   }
+  Escalates to "@slack-data-oncall"
 
 "data_intrusion_detection_slo_2":
   Guarantees 97.18% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -53,6 +54,7 @@
     intrusion_detection_slo_param_8: [true],
     intrusion_detection_slo_param_9: 54.27
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_intrusion_detection_slo_4":
   Guarantees 97.15% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -95,6 +97,7 @@
     intrusion_detection_slo_param_8: [false],
     intrusion_detection_slo_param_9: 58.09
   }
+  Escalates to "@slack-data-oncall"
 
 "data_intrusion_detection_slo_7":
   Guarantees 99.19% over 90d window as measured by "intrusion_detection_slo" with: {
@@ -109,6 +112,7 @@
     intrusion_detection_slo_param_8: [true, true, true, true],
     intrusion_detection_slo_param_9: 46.49
   }
+  Escalates to "@slack-data-oncall"
 
 "data_intrusion_detection_slo_8":
   Guarantees 95.26% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -235,6 +239,7 @@
     intrusion_detection_slo_param_8: [true, true],
     intrusion_detection_slo_param_9: 75.17
   }
+  Escalates to "@slack-data-oncall"
 
 "data_intrusion_detection_slo_17":
   Guarantees 96.81% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -291,6 +296,7 @@
     intrusion_detection_slo_param_8: [false, false, true],
     intrusion_detection_slo_param_9: 20.59
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_intrusion_detection_slo_21":
   Guarantees 98.85% over 7d window as measured by "intrusion_detection_slo" with: {

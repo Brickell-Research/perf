@@ -16,6 +16,7 @@
     req_1_field_1: 268,
     req_1_field_2: false
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_token_service_slo_1":
   Guarantees 96.41% over 30d window as measured by "token_service_slo" with: {
@@ -35,6 +36,7 @@
     req_1_field_1: 7191,
     req_1_field_2: true
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_token_service_slo_2":
   Guarantees 98.21% over 30d window as measured by "token_service_slo" with: {
@@ -54,6 +56,7 @@
     req_1_field_1: 2503,
     req_1_field_2: true
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_token_service_slo_3":
   Guarantees 99.02% over 90d window as measured by "token_service_slo" with: {
@@ -73,6 +76,7 @@
     req_1_field_1: 1186,
     req_1_field_2: true
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_token_service_slo_4":
   Guarantees 95.82% over 7d window as measured by "token_service_slo" with: {
@@ -111,6 +115,7 @@
     req_1_field_1: 6389,
     req_1_field_2: false
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_token_service_slo_6":
   Guarantees 96.0% over 90d window as measured by "token_service_slo" with: {
@@ -168,6 +173,7 @@
     req_1_field_1: 9952,
     req_1_field_2: true
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_token_service_slo_9":
   Guarantees 97.27% over 30d window as measured by "token_service_slo" with: {
@@ -187,6 +193,7 @@
     req_1_field_1: 9743,
     req_1_field_2: true
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_token_service_slo_10":
   Guarantees 97.08% over 90d window as measured by "token_service_slo" with: {
@@ -244,6 +251,7 @@
     req_1_field_1: 3314,
     req_1_field_2: true
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_token_service_slo_13":
   Guarantees 95.77% over 7d window as measured by "token_service_slo" with: {
@@ -282,3 +290,4 @@
     req_1_field_1: 821,
     req_1_field_2: false
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"

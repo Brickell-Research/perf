@@ -9,6 +9,7 @@
     req_0_field_1: true,
     req_0_field_2: 31.31
   }
+  Escalates to "@slack-platform_4_0-oncall", "@pagerduty-platform_4_0"
 
 "platform_4_0_messaging_slo_1":
   Guarantees 96.81% over 30d window as measured by "messaging_slo" with: {
@@ -45,6 +46,7 @@
     req_0_field_1: true,
     req_0_field_2: 49.92
   }
+  Escalates to "@slack-platform_4_0-oncall"
 
 "platform_4_0_checkout_slo_0":
   Guarantees 97.18% over 30d window as measured by "checkout_slo" with: {
@@ -63,6 +65,7 @@
     checkout_slo_param_3: 72.65,
     req_2_field_0: "xakevsqdwabbera"
   }
+  Escalates to "@slack-platform_4_0-oncall", "@pagerduty-platform_4_0"
 
 "platform_4_0_checkout_slo_2":
   Guarantees 95.34% over 7d window as measured by "checkout_slo" with: {
@@ -87,6 +90,7 @@
     req_0_field_1: false,
     req_0_field_2: 64.01
   }
+  Escalates to "@slack-platform_4_0-oncall"
 
 "platform_4_0_logging_slo_1":
   Guarantees 98.81% over 90d window as measured by "logging_slo" with: {

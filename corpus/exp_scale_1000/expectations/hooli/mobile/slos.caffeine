@@ -6,6 +6,7 @@
     users_slo_param_3: ["takmbp", "xlgoexbkjzn", "nghfabhjbscqaa", "dvjalxgb"],
     users_slo_param_4: 52.89
   }
+  Escalates to "@slack-mobile_3_4-oncall"
 
 "mobile_3_4_users_slo_1":
   Guarantees 99.63% over 90d window as measured by "users_slo" with: {
@@ -69,6 +70,7 @@
     req_0_field_1: true,
     req_0_field_2: 40.86
   }
+  Escalates to "@slack-mobile_3_4-oncall", "@pagerduty-mobile_3_4"
 
 "mobile_3_4_logging_slo_1":
   Guarantees 95.16% over 30d window as measured by "logging_slo" with: {
@@ -114,6 +116,7 @@
     req_0_field_1: false,
     req_0_field_2: 57.78
   }
+  Escalates to "@slack-mobile_3_4-oncall"
 
 "mobile_3_4_search_slo_0":
   Guarantees 97.01% over 7d window as measured by "search_slo" with: {

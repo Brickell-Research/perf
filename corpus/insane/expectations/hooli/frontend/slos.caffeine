@@ -109,6 +109,7 @@
     pdf_generator_slo_param_10: "draft",
     pdf_generator_slo_param_11: 45.15
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_pdf_generator_slo_7":
   Guarantees 99.78% over 90d window as measured by "pdf_generator_slo" with: {
@@ -221,6 +222,7 @@
     pdf_generator_slo_param_10: "published",
     pdf_generator_slo_param_11: 80.11
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_pdf_generator_slo_14":
   Guarantees 95.49% over 30d window as measured by "pdf_generator_slo" with: {

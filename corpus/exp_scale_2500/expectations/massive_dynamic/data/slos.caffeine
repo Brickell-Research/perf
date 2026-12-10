@@ -8,6 +8,7 @@
     monitoring_slo_param_5: 31.08,
     monitoring_slo_param_6: 22.24
   }
+  Escalates to "@slack-data_7_7-oncall"
 
 "data_7_7_monitoring_slo_1":
   Guarantees 97.66% over 7d window as measured by "monitoring_slo" with: {

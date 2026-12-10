@@ -7,6 +7,7 @@
     billing_slo_param_4: 43.13,
     billing_slo_param_5: 95.45
   }
+  Escalates to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_billing_slo_1":
   Guarantees 99.93% over 7d window as measured by "billing_slo" with: {
@@ -17,6 +18,7 @@
     billing_slo_param_4: 31.79,
     billing_slo_param_5: 56.65
   }
+  Escalates to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_billing_slo_2":
   Guarantees 95.92% over 90d window as measured by "billing_slo" with: {
@@ -39,6 +41,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "jirsjoikxum"
   }
+  Escalates to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_shipping_slo_1":
   Guarantees 95.47% over 7d window as measured by "shipping_slo" with: {
@@ -138,6 +141,7 @@
     gateway_slo_param_6: 24.86,
     req_1_field_0: "yzhoheymcjsxmh"
   }
+  Escalates to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_gateway_slo_2":
   Guarantees 98.14% over 90d window as measured by "gateway_slo" with: {
@@ -174,6 +178,7 @@
     gateway_slo_param_6: 47.62,
     req_1_field_0: "hcminb"
   }
+  Escalates to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_notifications_slo_0":
   Guarantees 96.35% over 30d window as measured by "notifications_slo" with: {
@@ -248,6 +253,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "ehavkhuqbkl"
   }
+  Escalates to "@slack-frontend_12_6-oncall", "@pagerduty-frontend_12_6"
 
 "frontend_12_6_shipping_slo_2":
   Guarantees 97.65% over 30d window as measured by "shipping_slo" with: {
@@ -296,6 +302,7 @@
     orders_slo_param_2: 360,
     orders_slo_param_3: "waidgezazodwe"
   }
+  Escalates to "@slack-frontend_12_6-oncall", "@pagerduty-frontend_12_6"
 
 "frontend_12_6_orders_slo_3":
   Guarantees 97.61% over 90d window as measured by "orders_slo" with: {
@@ -304,6 +311,7 @@
     orders_slo_param_2: 178,
     orders_slo_param_3: "jlmeuc"
   }
+  Escalates to "@slack-frontend_12_6-oncall"
 
 "frontend_12_6_notifications_slo_0":
   Guarantees 95.1% over 30d window as measured by "notifications_slo" with: {
@@ -413,6 +421,7 @@
     inventory_slo_param_7: 85.97,
     req_1_field_0: "rkmpiqpsfhlvme"
   }
+  Escalates to "@slack-frontend_20_6-oncall"
 
 "frontend_20_6_inventory_slo_3":
   Guarantees 98.86% over 30d window as measured by "inventory_slo" with: {

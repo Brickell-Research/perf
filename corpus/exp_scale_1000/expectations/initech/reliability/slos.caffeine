@@ -27,6 +27,7 @@
     cart_slo_param_4: 30.78,
     cart_slo_param_5: 293
   }
+  Escalates to "@slack-reliability_2_9-oncall"
 
 "reliability_2_9_users_slo_0":
   Guarantees 97.48% over 30d window as measured by "users_slo" with: {
@@ -63,6 +64,7 @@
     users_slo_param_3: ["fljdqdudb", "salar"],
     users_slo_param_4: 8.75
   }
+  Escalates to "@slack-reliability_2_9-oncall", "@pagerduty-reliability_2_9"
 
 "reliability_2_9_orders_slo_0":
   Guarantees 98.58% over 90d window as measured by "orders_slo" with: {
@@ -95,6 +97,7 @@
     orders_slo_param_2: 422,
     orders_slo_param_3: "dimcliuz"
   }
+  Escalates to "@slack-reliability_2_9-oncall"
 
 "reliability_2_9_orders_slo_4":
   Guarantees 99.03% over 90d window as measured by "orders_slo" with: {
@@ -103,3 +106,4 @@
     orders_slo_param_2: 51,
     orders_slo_param_3: "fwedt"
   }
+  Escalates to "@slack-reliability_2_9-oncall"

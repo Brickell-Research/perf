@@ -23,6 +23,7 @@
     inventory_slo_param_7: 55.63,
     req_1_field_0: "vpxbyv"
   }
+  Escalates to "@slack-messaging_1_14-oncall", "@pagerduty-messaging_1_14"
 
 "messaging_1_14_inventory_slo_2":
   Guarantees 99.54% over 90d window as measured by "inventory_slo" with: {

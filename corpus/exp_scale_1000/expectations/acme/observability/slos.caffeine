@@ -7,6 +7,7 @@
     billing_slo_param_4: 61.38,
     billing_slo_param_5: 61.3
   }
+  Escalates to "@slack-observability_0_18-oncall", "@pagerduty-observability_0_18"
 
 "observability_0_18_billing_slo_1":
   Guarantees 95.81% over 90d window as measured by "billing_slo" with: {
@@ -27,6 +28,7 @@
     billing_slo_param_4: 37.95,
     billing_slo_param_5: 11.76
   }
+  Escalates to "@slack-observability_0_18-oncall"
 
 "observability_0_18_notifications_slo_0":
   Guarantees 97.04% over 90d window as measured by "notifications_slo" with: {
@@ -74,6 +76,7 @@
     users_slo_param_3: ["dzivueifet", "tmluxykixi", "ifiarebajet", "xwsvbtaijjlaol"],
     users_slo_param_4: 28.24
   }
+  Escalates to "@slack-observability_0_18-oncall"
 
 "observability_0_18_users_slo_3":
   Guarantees 98.47% over 30d window as measured by "users_slo" with: {

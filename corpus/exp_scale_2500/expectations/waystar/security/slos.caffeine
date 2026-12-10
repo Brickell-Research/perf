@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 52.24
   }
+  Escalates to "@slack-security_5_8-oncall"
 
 "security_13_8_shipping_slo_0":
   Guarantees 95.55% over 90d window as measured by "shipping_slo" with: {
@@ -31,3 +32,4 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "oukenshutg"
   }
+  Escalates to "@slack-security_13_8-oncall", "@pagerduty-security_13_8"

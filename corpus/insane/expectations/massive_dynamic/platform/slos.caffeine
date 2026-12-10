@@ -9,6 +9,7 @@
     cache_slo_param_6: 5726,
     cache_slo_param_7: ["arugni"]
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_cache_slo_1":
   Guarantees 98.31% over 90d window as measured by "cache_slo" with: {
@@ -33,6 +34,7 @@
     cache_slo_param_6: 7810,
     cache_slo_param_7: ["acbwhiztggo", "sochbytipsze"]
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_3":
   Guarantees 95.21% over 30d window as measured by "cache_slo" with: {
@@ -93,6 +95,7 @@
     cache_slo_param_6: 1859,
     cache_slo_param_7: ["wkjdkja", "sichekggx"]
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_8":
   Guarantees 98.72% over 30d window as measured by "cache_slo" with: {
@@ -105,6 +108,7 @@
     cache_slo_param_6: 8684,
     cache_slo_param_7: ["kkcvyh", "bnjrqdxrzyrpiw", "yokpjypnl"]
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_cache_slo_9":
   Guarantees 95.18% over 90d window as measured by "cache_slo" with: {
@@ -129,6 +133,7 @@
     cache_slo_param_6: 7444,
     cache_slo_param_7: ["atthfnjxaeon", "kxohsrvncufmen"]
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_cache_slo_11":
   Guarantees 96.21% over 7d window as measured by "cache_slo" with: {
@@ -165,6 +170,7 @@
     cache_slo_param_6: 597,
     cache_slo_param_7: ["mneagxzewgd", "wbwaozlsfhny", "xfnsvjkyikss"]
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_cache_slo_14":
   Guarantees 96.69% over 30d window as measured by "cache_slo" with: {

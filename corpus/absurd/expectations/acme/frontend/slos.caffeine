@@ -136,6 +136,7 @@
     notifications_slo_param_9: { key_0: 2.68, key_1: 93.51 },
     req_0_field_0: false
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_9":
   Guarantees 95.86% over 90d window as measured by "notifications_slo" with: {
@@ -215,6 +216,7 @@
     notifications_slo_param_9: { key_0: 46.03, key_1: 65.8 },
     req_0_field_0: false
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_14":
   Guarantees 97.14% over 90d window as measured by "notifications_slo" with: {
@@ -230,6 +232,7 @@
     notifications_slo_param_9: { key_0: 6.7, key_1: 27.19, key_2: 46.65 },
     req_0_field_0: false
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_15":
   Guarantees 96.89% over 90d window as measured by "notifications_slo" with: {
@@ -260,6 +263,7 @@
     notifications_slo_param_9: { key_0: 5.02, key_1: 25.94 },
     req_0_field_0: true
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_17":
   Guarantees 99.96% over 7d window as measured by "notifications_slo" with: {
@@ -335,6 +339,7 @@
     notifications_slo_param_9: { key_0: 95.68 },
     req_0_field_0: true
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_notifications_slo_22":
   Guarantees 98.61% over 7d window as measured by "notifications_slo" with: {
@@ -350,6 +355,7 @@
     notifications_slo_param_9: { key_0: 19.43, key_1: 49.91 },
     req_0_field_0: true
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_notifications_slo_23":
   Guarantees 96.42% over 7d window as measured by "notifications_slo" with: {
@@ -365,6 +371,7 @@
     notifications_slo_param_9: { key_0: 82.23 },
     req_0_field_0: true
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_notifications_slo_24":
   Guarantees 97.24% over 90d window as measured by "notifications_slo" with: {
@@ -380,3 +387,4 @@
     notifications_slo_param_9: { key_0: 75.26, key_1: 35.77 },
     req_0_field_0: false
   }
+  Escalates to "@slack-frontend-oncall"

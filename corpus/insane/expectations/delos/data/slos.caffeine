@@ -85,6 +85,7 @@
     scheduler_slo_param_5: true,
     scheduler_slo_param_6: 17.38
   }
+  Escalates to "@slack-data-oncall"
 
 "data_scheduler_slo_8":
   Guarantees 97.63% over 90d window as measured by "scheduler_slo" with: {
@@ -96,6 +97,7 @@
     scheduler_slo_param_5: true,
     scheduler_slo_param_6: 46.02
   }
+  Escalates to "@slack-data-oncall"
 
 "data_scheduler_slo_9":
   Guarantees 98.69% over 7d window as measured by "scheduler_slo" with: {
@@ -107,6 +109,7 @@
     scheduler_slo_param_5: false,
     scheduler_slo_param_6: 54.76
   }
+  Escalates to "@slack-data-oncall"
 
 "data_scheduler_slo_10":
   Guarantees 96.04% over 7d window as measured by "scheduler_slo" with: {
@@ -140,6 +143,7 @@
     scheduler_slo_param_5: false,
     scheduler_slo_param_6: 34.3
   }
+  Escalates to "@slack-data-oncall"
 
 "data_scheduler_slo_13":
   Guarantees 99.64% over 7d window as measured by "scheduler_slo" with: {

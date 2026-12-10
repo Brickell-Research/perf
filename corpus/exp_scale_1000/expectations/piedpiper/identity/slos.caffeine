@@ -17,6 +17,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 6399
   }
+  Escalates to "@slack-identity_4_15-oncall", "@pagerduty-identity_4_15"
 
 "identity_4_15_payments_slo_2":
   Guarantees 95.3% over 30d window as measured by "payments_slo" with: {
@@ -96,6 +97,7 @@
     inventory_slo_param_7: 55.98,
     req_1_field_0: "tntqbgueookl"
   }
+  Escalates to "@slack-identity_4_15-oncall"
 
 "identity_4_15_inventory_slo_3":
   Guarantees 96.2% over 90d window as measured by "inventory_slo" with: {
@@ -129,6 +131,7 @@
     billing_slo_param_4: 39.38,
     billing_slo_param_5: 2.75
   }
+  Escalates to "@slack-identity_4_15-oncall", "@pagerduty-identity_4_15"
 
 "identity_4_15_billing_slo_2":
   Guarantees 97.03% over 30d window as measured by "billing_slo" with: {

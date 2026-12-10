@@ -15,6 +15,7 @@
     users_slo_param_3: ["dbzsxphqrkbsl", "yupqng", "edoqcqvpuiy"],
     users_slo_param_4: 21.06
   }
+  Escalates to "@slack-platform_3_0-oncall", "@pagerduty-platform_3_0"
 
 "platform_3_0_users_slo_2":
   Guarantees 98.96% over 90d window as measured by "users_slo" with: {
@@ -24,6 +25,7 @@
     users_slo_param_3: ["hracmbhmujmjdh", "faioro", "flldrxvyycizz", "rdeye"],
     users_slo_param_4: 49.07
   }
+  Escalates to "@slack-platform_3_0-oncall"
 
 "platform_3_0_users_slo_3":
   Guarantees 96.51% over 7d window as measured by "users_slo" with: {
@@ -33,6 +35,7 @@
     users_slo_param_3: ["uvoojtvekgezf", "ilcnpqcyiz", "pswfnjhlj", "uriewtpzfmzffr"],
     users_slo_param_4: 77.5
   }
+  Escalates to "@slack-platform_3_0-oncall", "@pagerduty-platform_3_0"
 
 "platform_3_0_users_slo_4":
   Guarantees 99.75% over 90d window as measured by "users_slo" with: {
@@ -42,6 +45,7 @@
     users_slo_param_3: ["auvqktv"],
     users_slo_param_4: 93.9
   }
+  Escalates to "@slack-platform_3_0-oncall"
 
 "platform_3_0_scheduler_slo_0":
   Guarantees 95.74% over 30d window as measured by "scheduler_slo" with: {
@@ -121,6 +125,7 @@
     monitoring_slo_param_5: 16.81,
     monitoring_slo_param_6: 51.84
   }
+  Escalates to "@slack-platform_3_0-oncall", "@pagerduty-platform_3_0"
 
 "platform_3_0_monitoring_slo_2":
   Guarantees 96.48% over 7d window as measured by "monitoring_slo" with: {
@@ -164,6 +169,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "obdgplvnipdjbcn"
   }
+  Escalates to "@slack-platform_11_0-oncall", "@pagerduty-platform_11_0"
 
 "platform_11_0_search_slo_1":
   Guarantees 99.22% over 7d window as measured by "search_slo" with: {
@@ -200,6 +206,7 @@
     orders_slo_param_2: 84,
     orders_slo_param_3: "jpqsqecslysdz"
   }
+  Escalates to "@slack-platform_11_0-oncall"
 
 "platform_11_0_orders_slo_2":
   Guarantees 95.29% over 90d window as measured by "orders_slo" with: {

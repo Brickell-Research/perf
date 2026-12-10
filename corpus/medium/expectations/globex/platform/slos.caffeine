@@ -7,6 +7,7 @@
     req_0_field_0: true,
     req_0_field_1: 10.2
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_inventory_slo_1":
   Guarantees 97.32% over 90d window as measured by "inventory_slo" with: {
@@ -17,6 +18,7 @@
     req_0_field_0: false,
     req_0_field_1: 24.39
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_inventory_slo_2":
   Guarantees 98.72% over 30d window as measured by "inventory_slo" with: {
@@ -27,6 +29,7 @@
     req_0_field_0: false,
     req_0_field_1: 42.56
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_checkout_slo_0":
   Guarantees 97.86% over 30d window as measured by "checkout_slo" with: {
@@ -36,6 +39,7 @@
     checkout_slo_param_3: [true, false, true],
     checkout_slo_param_4: 201
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_checkout_slo_1":
   Guarantees 96.32% over 7d window as measured by "checkout_slo" with: {

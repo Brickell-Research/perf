@@ -9,6 +9,7 @@
     req_2_field_0: false,
     req_2_field_1: "forqvsc"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_1":
   Guarantees 97.0% over 30d window as measured by "firewall_slo" with: {
@@ -45,6 +46,7 @@
     req_2_field_0: false,
     req_2_field_1: "eyxqdrn"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_4":
   Guarantees 97.28% over 90d window as measured by "firewall_slo" with: {
@@ -81,6 +83,7 @@
     req_2_field_0: true,
     req_2_field_1: "khirgfn"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_firewall_slo_7":
   Guarantees 96.29% over 7d window as measured by "firewall_slo" with: {
@@ -153,6 +156,7 @@
     req_2_field_0: false,
     req_2_field_1: "hsjamaxtajth"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_13":
   Guarantees 96.4% over 30d window as measured by "firewall_slo" with: {
@@ -165,6 +169,7 @@
     req_2_field_0: true,
     req_2_field_1: "xrtjarsq"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_14":
   Guarantees 98.74% over 7d window as measured by "firewall_slo" with: {

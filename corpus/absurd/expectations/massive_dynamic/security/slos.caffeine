@@ -10,6 +10,7 @@
     compliance_checker_slo_param_7: "canary",
     compliance_checker_slo_param_8: "axugpzn"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_1":
   Guarantees 95.87% over 30d window as measured by "compliance_checker_slo" with: {
@@ -62,6 +63,7 @@
     compliance_checker_slo_param_7: "demo",
     compliance_checker_slo_param_8: "zhqtjizg"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_5":
   Guarantees 98.29% over 7d window as measured by "compliance_checker_slo" with: {
@@ -75,6 +77,7 @@
     compliance_checker_slo_param_7: "canary",
     compliance_checker_slo_param_8: "zpqyqcrygjgie"
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_compliance_checker_slo_6":
   Guarantees 99.67% over 30d window as measured by "compliance_checker_slo" with: {
@@ -88,6 +91,7 @@
     compliance_checker_slo_param_7: "demo",
     compliance_checker_slo_param_8: "euwvxtpq"
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_compliance_checker_slo_7":
   Guarantees 96.19% over 30d window as measured by "compliance_checker_slo" with: {
@@ -127,6 +131,7 @@
     compliance_checker_slo_param_7: "test",
     compliance_checker_slo_param_8: "bboeyauvtunve"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_10":
   Guarantees 97.49% over 30d window as measured by "compliance_checker_slo" with: {
@@ -140,6 +145,7 @@
     compliance_checker_slo_param_7: "canary",
     compliance_checker_slo_param_8: "luppafytiewb"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_11":
   Guarantees 95.22% over 90d window as measured by "compliance_checker_slo" with: {
@@ -179,6 +185,7 @@
     compliance_checker_slo_param_7: "test",
     compliance_checker_slo_param_8: "fvdnxdrhyy"
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_compliance_checker_slo_14":
   Guarantees 97.97% over 90d window as measured by "compliance_checker_slo" with: {
@@ -231,6 +238,7 @@
     compliance_checker_slo_param_7: "test",
     compliance_checker_slo_param_8: "apstpgpgarfcjrd"
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_compliance_checker_slo_18":
   Guarantees 98.27% over 30d window as measured by "compliance_checker_slo" with: {
@@ -257,6 +265,7 @@
     compliance_checker_slo_param_7: "demo",
     compliance_checker_slo_param_8: "aksnvanggo"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_20":
   Guarantees 97.03% over 7d window as measured by "compliance_checker_slo" with: {
@@ -283,6 +292,7 @@
     compliance_checker_slo_param_7: "demo",
     compliance_checker_slo_param_8: "hmckb"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_22":
   Guarantees 98.24% over 90d window as measured by "compliance_checker_slo" with: {
@@ -309,6 +319,7 @@
     compliance_checker_slo_param_7: "demo",
     compliance_checker_slo_param_8: "kigthz"
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_24":
   Guarantees 99.44% over 30d window as measured by "compliance_checker_slo" with: {

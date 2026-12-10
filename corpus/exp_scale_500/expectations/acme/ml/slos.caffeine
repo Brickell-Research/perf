@@ -41,6 +41,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "dolcckjqvon"
   }
+  Escalates to "@slack-ml_0_12-oncall", "@pagerduty-ml_0_12"
 
 "ml_0_12_search_slo_0":
   Guarantees 97.69% over 7d window as measured by "search_slo" with: {
@@ -61,6 +62,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "tidoajxipwmqvyq"
   }
+  Escalates to "@slack-ml_0_12-oncall", "@pagerduty-ml_0_12"
 
 "ml_0_12_search_slo_2":
   Guarantees 95.61% over 90d window as measured by "search_slo" with: {

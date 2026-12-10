@@ -5,6 +5,7 @@
     orders_slo_param_2: 122,
     orders_slo_param_3: "rfqwqkq"
   }
+  Escalates to "@slack-devops_4_10-oncall", "@pagerduty-devops_4_10"
 
 "devops_4_10_orders_slo_1":
   Guarantees 95.32% over 90d window as measured by "orders_slo" with: {
@@ -31,6 +32,7 @@
     billing_slo_param_4: 40.64,
     billing_slo_param_5: 34.04
   }
+  Escalates to "@slack-devops_4_10-oncall"
 
 "devops_4_10_billing_slo_1":
   Guarantees 99.52% over 90d window as measured by "billing_slo" with: {
@@ -51,6 +53,7 @@
     billing_slo_param_4: 51.82,
     billing_slo_param_5: 88.18
   }
+  Escalates to "@slack-devops_4_10-oncall"
 
 "devops_4_10_billing_slo_3":
   Guarantees 95.46% over 7d window as measured by "billing_slo" with: {
@@ -71,6 +74,7 @@
     billing_slo_param_4: 37.85,
     billing_slo_param_5: 25.19
   }
+  Escalates to "@slack-devops_4_10-oncall", "@pagerduty-devops_4_10"
 
 "devops_4_10_notifications_slo_0":
   Guarantees 95.67% over 7d window as measured by "notifications_slo" with: {
@@ -91,6 +95,7 @@
     analytics_slo_param_4: 44.98,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-devops_4_10-oncall"
 
 "devops_4_10_analytics_slo_1":
   Guarantees 98.71% over 30d window as measured by "analytics_slo" with: {
@@ -101,6 +106,7 @@
     analytics_slo_param_4: 98.76,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-devops_4_10-oncall"
 
 "devops_4_10_analytics_slo_2":
   Guarantees 99.67% over 7d window as measured by "analytics_slo" with: {

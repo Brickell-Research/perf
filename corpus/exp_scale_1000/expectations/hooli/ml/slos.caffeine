@@ -47,6 +47,7 @@
     analytics_slo_param_4: 51.26,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-ml_3_12-oncall"
 
 "ml_3_12_shipping_slo_0":
   Guarantees 99.06% over 7d window as measured by "shipping_slo" with: {
@@ -59,6 +60,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "jdjnvghbqw"
   }
+  Escalates to "@slack-ml_3_12-oncall", "@pagerduty-ml_3_12"
 
 "ml_3_12_shipping_slo_1":
   Guarantees 98.71% over 90d window as measured by "shipping_slo" with: {

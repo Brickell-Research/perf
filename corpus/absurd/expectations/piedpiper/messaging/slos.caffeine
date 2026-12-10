@@ -170,6 +170,7 @@
     certificate_authority_slo_param_7: false,
     certificate_authority_slo_param_8: "vmxshacuci"
   }
+  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
 
 "messaging_certificate_authority_slo_13":
   Guarantees 97.44% over 30d window as measured by "certificate_authority_slo" with: {
@@ -183,6 +184,7 @@
     certificate_authority_slo_param_7: true,
     certificate_authority_slo_param_8: "fztzbqoeaxlfti"
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_certificate_authority_slo_14":
   Guarantees 99.4% over 7d window as measured by "certificate_authority_slo" with: {
@@ -265,6 +267,7 @@
     certificate_authority_slo_param_7: false,
     certificate_authority_slo_param_8: "iwart"
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_certificate_authority_slo_20":
   Guarantees 98.56% over 30d window as measured by "certificate_authority_slo" with: {
@@ -278,6 +281,7 @@
     certificate_authority_slo_param_7: false,
     certificate_authority_slo_param_8: "ihxhyifa"
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_certificate_authority_slo_21":
   Guarantees 99.28% over 7d window as measured by "certificate_authority_slo" with: {
@@ -291,6 +295,7 @@
     certificate_authority_slo_param_7: false,
     certificate_authority_slo_param_8: "drnyjjszekqkjj"
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_certificate_authority_slo_22":
   Guarantees 99.03% over 7d window as measured by "certificate_authority_slo" with: {
@@ -321,6 +326,7 @@
     certificate_authority_slo_param_7: false,
     certificate_authority_slo_param_8: "ynakrv"
   }
+  Escalates to "@slack-messaging-oncall"
 
 "messaging_certificate_authority_slo_24":
   Guarantees 96.59% over 90d window as measured by "certificate_authority_slo" with: {
@@ -334,3 +340,4 @@
     certificate_authority_slo_param_7: true,
     certificate_authority_slo_param_8: "avhyckkuuigp"
   }
+  Escalates to "@slack-messaging-oncall"

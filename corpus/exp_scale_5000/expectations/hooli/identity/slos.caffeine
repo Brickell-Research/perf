@@ -17,6 +17,7 @@
     notifications_slo_param_4: 66.55,
     notifications_slo_param_5: 82.97
   }
+  Escalates to "@slack-identity_3_15-oncall", "@pagerduty-identity_3_15"
 
 "identity_11_15_auth_slo_0":
   Guarantees 95.14% over 30d window as measured by "auth_slo" with: {
@@ -44,6 +45,7 @@
     auth_slo_param_3: { key_0: 2360 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-identity_11_15-oncall"
 
 "identity_11_15_recommendations_slo_0":
   Guarantees 99.23% over 7d window as measured by "recommendations_slo" with: {
@@ -54,6 +56,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 42.93
   }
+  Escalates to "@slack-identity_11_15-oncall", "@pagerduty-identity_11_15"
 
 "identity_11_15_recommendations_slo_1":
   Guarantees 97.02% over 30d window as measured by "recommendations_slo" with: {
@@ -64,6 +67,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 59.92
   }
+  Escalates to "@slack-identity_11_15-oncall", "@pagerduty-identity_11_15"
 
 "identity_11_15_payments_slo_0":
   Guarantees 95.88% over 90d window as measured by "payments_slo" with: {
@@ -175,6 +179,7 @@
     users_slo_param_3: ["gegguyrca"],
     users_slo_param_4: 85.14
   }
+  Escalates to "@slack-identity_19_15-oncall"
 
 "identity_19_15_users_slo_1":
   Guarantees 98.94% over 90d window as measured by "users_slo" with: {
@@ -193,6 +198,7 @@
     users_slo_param_3: ["dgopvie"],
     users_slo_param_4: 86.65
   }
+  Escalates to "@slack-identity_19_15-oncall"
 
 "identity_19_15_users_slo_3":
   Guarantees 96.47% over 7d window as measured by "users_slo" with: {
@@ -202,6 +208,7 @@
     users_slo_param_3: ["xlknqee", "ehwnxtfmughsu", "ellklogdbmhri"],
     users_slo_param_4: 50.35
   }
+  Escalates to "@slack-identity_19_15-oncall"
 
 "identity_19_15_notifications_slo_0":
   Guarantees 95.54% over 30d window as measured by "notifications_slo" with: {

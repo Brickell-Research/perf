@@ -65,6 +65,7 @@
     webhook_relay_slo_param_10: "canary",
     webhook_relay_slo_param_11: 77.87
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_webhook_relay_slo_4":
   Guarantees 95.97% over 30d window as measured by "webhook_relay_slo" with: {
@@ -117,6 +118,7 @@
     webhook_relay_slo_param_10: "demo",
     webhook_relay_slo_param_11: 84.91
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_webhook_relay_slo_7":
   Guarantees 95.04% over 90d window as measured by "webhook_relay_slo" with: {
@@ -281,6 +283,7 @@
     webhook_relay_slo_param_10: "canary",
     webhook_relay_slo_param_11: 16.74
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_webhook_relay_slo_17":
   Guarantees 98.33% over 7d window as measured by "webhook_relay_slo" with: {
@@ -297,6 +300,7 @@
     webhook_relay_slo_param_10: "test",
     webhook_relay_slo_param_11: 84.14
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_webhook_relay_slo_18":
   Guarantees 99.86% over 30d window as measured by "webhook_relay_slo" with: {
@@ -329,6 +333,7 @@
     webhook_relay_slo_param_10: "test",
     webhook_relay_slo_param_11: 38.55
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_webhook_relay_slo_20":
   Guarantees 97.01% over 7d window as measured by "webhook_relay_slo" with: {
@@ -349,6 +354,7 @@
     webhook_relay_slo_param_10: "staging",
     webhook_relay_slo_param_11: 79.83
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_webhook_relay_slo_21":
   Guarantees 96.34% over 7d window as measured by "webhook_relay_slo" with: {

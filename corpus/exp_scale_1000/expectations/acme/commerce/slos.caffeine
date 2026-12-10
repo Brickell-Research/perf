@@ -36,6 +36,7 @@
     inventory_slo_param_7: 49.03,
     req_1_field_0: "tdlsenufy"
   }
+  Escalates to "@slack-commerce_0_16-oncall", "@pagerduty-commerce_0_16"
 
 "commerce_0_16_inventory_slo_3":
   Guarantees 95.03% over 30d window as measured by "inventory_slo" with: {
@@ -69,6 +70,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 62.85
   }
+  Escalates to "@slack-commerce_0_16-oncall", "@pagerduty-commerce_0_16"
 
 "commerce_0_16_recommendations_slo_2":
   Guarantees 98.14% over 30d window as measured by "recommendations_slo" with: {
@@ -109,6 +111,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 41
   }
+  Escalates to "@slack-commerce_0_16-oncall", "@pagerduty-commerce_0_16"
 
 "commerce_0_16_payments_slo_2":
   Guarantees 99.72% over 7d window as measured by "payments_slo" with: {

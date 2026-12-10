@@ -39,6 +39,7 @@
     config_server_slo_param_8: 49.09,
     req_1_field_0: true
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_config_server_slo_3":
   Guarantees 99.77% over 7d window as measured by "config_server_slo" with: {
@@ -53,6 +54,7 @@
     config_server_slo_param_8: 54.05,
     req_1_field_0: false
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_config_server_slo_4":
   Guarantees 95.06% over 30d window as measured by "config_server_slo" with: {
@@ -137,6 +139,7 @@
     config_server_slo_param_8: 47.98,
     req_1_field_0: true
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_config_server_slo_10":
   Guarantees 97.25% over 30d window as measured by "config_server_slo" with: {
@@ -305,6 +308,7 @@
     config_server_slo_param_8: 65.41,
     req_1_field_0: false
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_config_server_slo_22":
   Guarantees 98.73% over 90d window as measured by "config_server_slo" with: {
@@ -347,3 +351,4 @@
     config_server_slo_param_8: 46.27,
     req_1_field_0: true
   }
+  Escalates to "@slack-growth-oncall"

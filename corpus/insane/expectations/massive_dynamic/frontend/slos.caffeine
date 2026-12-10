@@ -116,6 +116,7 @@
     event_bus_slo_param_11: 924,
     req_4_field_0: 4.05
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_7":
   Guarantees 99.47% over 90d window as measured by "event_bus_slo" with: {

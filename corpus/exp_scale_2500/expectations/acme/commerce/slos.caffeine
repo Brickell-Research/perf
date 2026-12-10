@@ -83,6 +83,7 @@
     orders_slo_param_2: 181,
     orders_slo_param_3: "aidur"
   }
+  Escalates to "@slack-commerce_8_16-oncall", "@pagerduty-commerce_8_16"
 
 "commerce_8_16_catalog_slo_0":
   Guarantees 98.55% over 7d window as measured by "catalog_slo" with: {
@@ -113,6 +114,7 @@
     catalog_slo_param_4: 82.42,
     catalog_slo_param_5: 21.8
   }
+  Escalates to "@slack-commerce_8_16-oncall", "@pagerduty-commerce_8_16"
 
 "commerce_8_16_catalog_slo_3":
   Guarantees 97.78% over 30d window as measured by "catalog_slo" with: {

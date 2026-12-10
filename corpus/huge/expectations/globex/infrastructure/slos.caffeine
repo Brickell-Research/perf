@@ -33,6 +33,7 @@
     req_1_field_0: 19.66,
     req_1_field_1: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_etl_pipeline_slo_2":
   Guarantees 99.09% over 90d window as measured by "etl_pipeline_slo" with: {
@@ -105,6 +106,7 @@
     req_1_field_0: 50.47,
     req_1_field_1: false
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_etl_pipeline_slo_6":
   Guarantees 97.89% over 7d window as measured by "etl_pipeline_slo" with: {
@@ -174,6 +176,7 @@
     data_warehouse_slo_param_5: [false, true, true],
     data_warehouse_slo_param_6: 4806
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_data_warehouse_slo_3":
   Guarantees 98.5% over 7d window as measured by "data_warehouse_slo" with: {
@@ -185,6 +188,7 @@
     data_warehouse_slo_param_5: [false, true, true, false],
     data_warehouse_slo_param_6: 5514
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_data_warehouse_slo_4":
   Guarantees 99.54% over 90d window as measured by "data_warehouse_slo" with: {
@@ -207,6 +211,7 @@
     data_warehouse_slo_param_5: [false, true, false, true],
     data_warehouse_slo_param_6: 2413
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_data_warehouse_slo_6":
   Guarantees 98.98% over 30d window as measured by "data_warehouse_slo" with: {
@@ -218,6 +223,7 @@
     data_warehouse_slo_param_5: [false, false],
     data_warehouse_slo_param_6: 5932
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_data_warehouse_slo_7":
   Guarantees 97.44% over 7d window as measured by "data_warehouse_slo" with: {
@@ -265,6 +271,7 @@
     req_0_field_0: "vpwxrsdovejcb",
     req_0_field_1: "xhigyptu"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_event_bus_slo_3":
   Guarantees 98.92% over 90d window as measured by "event_bus_slo" with: {
@@ -277,6 +284,7 @@
     req_0_field_0: "kjwssxyzalikvxg",
     req_0_field_1: "mnautlohdnoqep"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_event_bus_slo_4":
   Guarantees 96.45% over 7d window as measured by "event_bus_slo" with: {
@@ -289,6 +297,7 @@
     req_0_field_0: "oayxjd",
     req_0_field_1: "ujnzdm"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_event_bus_slo_5":
   Guarantees 99.42% over 30d window as measured by "event_bus_slo" with: {
@@ -301,6 +310,7 @@
     req_0_field_0: "dvjvsatbkyxkyl",
     req_0_field_1: "vhwznxpx"
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_event_bus_slo_6":
   Guarantees 97.84% over 7d window as measured by "event_bus_slo" with: {

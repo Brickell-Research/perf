@@ -16,6 +16,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_1":
   Guarantees 95.39% over 90d window as measured by "storage_slo" with: {
@@ -50,6 +51,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_storage_slo_3":
   Guarantees 96.35% over 30d window as measured by "storage_slo" with: {
@@ -129,6 +131,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_8":
   Guarantees 96.08% over 30d window as measured by "storage_slo" with: {
@@ -189,6 +192,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_12":
   Guarantees 99.7% over 30d window as measured by "storage_slo" with: {
@@ -208,6 +212,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_storage_slo_13":
   Guarantees 96.07% over 30d window as measured by "storage_slo" with: {
@@ -355,6 +360,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_storage_slo_22":
   Guarantees 98.87% over 90d window as measured by "storage_slo" with: {

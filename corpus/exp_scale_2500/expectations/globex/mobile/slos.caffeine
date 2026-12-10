@@ -9,6 +9,7 @@
     gateway_slo_param_6: 42.05,
     req_1_field_0: "qnwdk"
   }
+  Escalates to "@slack-mobile_1_4-oncall", "@pagerduty-mobile_1_4"
 
 "mobile_1_4_gateway_slo_1":
   Guarantees 96.93% over 7d window as measured by "gateway_slo" with: {
@@ -41,6 +42,7 @@
     cart_slo_param_4: 57.47,
     cart_slo_param_5: 184
   }
+  Escalates to "@slack-mobile_9_4-oncall", "@pagerduty-mobile_9_4"
 
 "mobile_9_4_search_slo_0":
   Guarantees 96.96% over 90d window as measured by "search_slo" with: {

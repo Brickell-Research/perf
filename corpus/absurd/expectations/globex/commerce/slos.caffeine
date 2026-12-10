@@ -57,6 +57,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_pdf_generator_slo_4":
   Guarantees 98.72% over 90d window as measured by "pdf_generator_slo" with: {
@@ -87,6 +88,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_6":
   Guarantees 96.71% over 90d window as measured by "pdf_generator_slo" with: {
@@ -102,6 +104,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_pdf_generator_slo_7":
   Guarantees 95.64% over 90d window as measured by "pdf_generator_slo" with: {
@@ -132,6 +135,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_9":
   Guarantees 97.49% over 90d window as measured by "pdf_generator_slo" with: {
@@ -192,6 +196,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_13":
   Guarantees 96.03% over 7d window as measured by "pdf_generator_slo" with: {
@@ -222,6 +227,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_pdf_generator_slo_15":
   Guarantees 97.87% over 30d window as measured by "pdf_generator_slo" with: {
@@ -267,6 +273,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_18":
   Guarantees 99.46% over 90d window as measured by "pdf_generator_slo" with: {
@@ -282,6 +289,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_pdf_generator_slo_19":
   Guarantees 99.49% over 90d window as measured by "pdf_generator_slo" with: {
@@ -312,6 +320,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_21":
   Guarantees 95.77% over 30d window as measured by "pdf_generator_slo" with: {
@@ -342,6 +351,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_23":
   Guarantees 95.41% over 30d window as measured by "pdf_generator_slo" with: {
@@ -372,3 +382,4 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-commerce-oncall"

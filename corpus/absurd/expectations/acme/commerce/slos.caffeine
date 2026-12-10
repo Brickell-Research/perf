@@ -88,6 +88,7 @@
     messaging_slo_param_7: 33.47,
     messaging_slo_param_8: "rohbbxpxc"
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_messaging_slo_7":
   Guarantees 96.66% over 30d window as measured by "messaging_slo" with: {
@@ -101,6 +102,7 @@
     messaging_slo_param_7: 98.63,
     messaging_slo_param_8: "afhxwkyqepa"
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_messaging_slo_8":
   Guarantees 97.23% over 7d window as measured by "messaging_slo" with: {
@@ -153,6 +155,7 @@
     messaging_slo_param_7: 47.49,
     messaging_slo_param_8: "hdgwxv"
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_messaging_slo_12":
   Guarantees 98.24% over 7d window as measured by "messaging_slo" with: {
@@ -205,6 +208,7 @@
     messaging_slo_param_7: 82.09,
     messaging_slo_param_8: "looiixovwdwvh"
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_messaging_slo_16":
   Guarantees 99.54% over 7d window as measured by "messaging_slo" with: {
@@ -218,6 +222,7 @@
     messaging_slo_param_7: 96.54,
     messaging_slo_param_8: "zqeppsm"
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_messaging_slo_17":
   Guarantees 98.14% over 90d window as measured by "messaging_slo" with: {
@@ -231,6 +236,7 @@
     messaging_slo_param_7: 26.86,
     messaging_slo_param_8: "icipvjguwpoxwt"
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_messaging_slo_18":
   Guarantees 96.03% over 30d window as measured by "messaging_slo" with: {
@@ -257,6 +263,7 @@
     messaging_slo_param_7: 1.05,
     messaging_slo_param_8: "lzqrllmsllefxdx"
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_messaging_slo_20":
   Guarantees 99.76% over 30d window as measured by "messaging_slo" with: {
@@ -270,6 +277,7 @@
     messaging_slo_param_7: 18.77,
     messaging_slo_param_8: "wjqkosggdqt"
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_messaging_slo_21":
   Guarantees 96.98% over 90d window as measured by "messaging_slo" with: {
@@ -309,6 +317,7 @@
     messaging_slo_param_7: 20.17,
     messaging_slo_param_8: "iycuaarwm"
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_messaging_slo_24":
   Guarantees 97.83% over 30d window as measured by "messaging_slo" with: {
@@ -322,3 +331,4 @@
     messaging_slo_param_7: 38.7,
     messaging_slo_param_8: "wzrleuanfdoe"
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"

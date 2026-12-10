@@ -42,6 +42,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_pdf_generator_slo_3":
   Guarantees 97.25% over 7d window as measured by "pdf_generator_slo" with: {
@@ -147,6 +148,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_pdf_generator_slo_10":
   Guarantees 95.91% over 30d window as measured by "pdf_generator_slo" with: {
@@ -177,6 +179,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_pdf_generator_slo_12":
   Guarantees 99.14% over 90d window as measured by "pdf_generator_slo" with: {
@@ -327,6 +330,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_pdf_generator_slo_22":
   Guarantees 96.48% over 7d window as measured by "pdf_generator_slo" with: {

@@ -28,6 +28,7 @@
     auth_slo_param_3: { key_0: 8661 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-infrastructure_3_3-oncall"
 
 "infrastructure_3_3_auth_slo_1":
   Guarantees 98.33% over 90d window as measured by "auth_slo" with: {

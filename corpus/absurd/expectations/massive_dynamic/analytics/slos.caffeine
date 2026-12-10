@@ -67,6 +67,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 57.01
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_analytics_slo_7":
   Guarantees 98.71% over 90d window as measured by "analytics_slo" with: {
@@ -97,6 +98,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 32.61
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_analytics_slo_10":
   Guarantees 99.0% over 30d window as measured by "analytics_slo" with: {
@@ -107,6 +109,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 60.71
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_analytics_slo_11":
   Guarantees 99.22% over 30d window as measured by "analytics_slo" with: {
@@ -117,6 +120,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 75.98
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_analytics_slo_12":
   Guarantees 97.6% over 30d window as measured by "analytics_slo" with: {
@@ -157,6 +161,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 67.75
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_analytics_slo_16":
   Guarantees 98.79% over 7d window as measured by "analytics_slo" with: {
@@ -167,6 +172,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 87.68
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_analytics_slo_17":
   Guarantees 97.42% over 30d window as measured by "analytics_slo" with: {
@@ -187,6 +193,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 47.05
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_analytics_slo_19":
   Guarantees 98.67% over 7d window as measured by "analytics_slo" with: {
@@ -207,6 +214,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 54.73
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_analytics_slo_21":
   Guarantees 98.82% over 30d window as measured by "analytics_slo" with: {
@@ -217,6 +225,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 54.96
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_analytics_slo_22":
   Guarantees 97.21% over 30d window as measured by "analytics_slo" with: {
@@ -247,3 +256,4 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 75.35
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"

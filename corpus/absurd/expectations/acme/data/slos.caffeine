@@ -17,6 +17,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 36.67
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_2":
   Guarantees 99.22% over 7d window as measured by "analytics_slo" with: {
@@ -57,6 +58,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 86.88
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_6":
   Guarantees 97.14% over 30d window as measured by "analytics_slo" with: {
@@ -77,6 +79,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 63.73
   }
+  Escalates to "@slack-data-oncall"
 
 "data_analytics_slo_8":
   Guarantees 98.83% over 7d window as measured by "analytics_slo" with: {
@@ -87,6 +90,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 77.09
   }
+  Escalates to "@slack-data-oncall"
 
 "data_analytics_slo_9":
   Guarantees 96.08% over 7d window as measured by "analytics_slo" with: {
@@ -117,6 +121,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 75.01
   }
+  Escalates to "@slack-data-oncall"
 
 "data_analytics_slo_12":
   Guarantees 95.57% over 90d window as measured by "analytics_slo" with: {
@@ -207,6 +212,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 41.93
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_21":
   Guarantees 96.98% over 30d window as measured by "analytics_slo" with: {
@@ -217,6 +223,7 @@
     analytics_slo_param_4: false,
     analytics_slo_param_5: 41.28
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_22":
   Guarantees 97.26% over 30d window as measured by "analytics_slo" with: {
@@ -227,6 +234,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 73.48
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_analytics_slo_23":
   Guarantees 98.66% over 30d window as measured by "analytics_slo" with: {
@@ -237,6 +245,7 @@
     analytics_slo_param_4: true,
     analytics_slo_param_5: 45.28
   }
+  Escalates to "@slack-data-oncall"
 
 "data_analytics_slo_24":
   Guarantees 95.87% over 7d window as measured by "analytics_slo" with: {

@@ -47,6 +47,7 @@
     analytics_slo_param_4: 48.76,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-infrastructure_6_3-oncall"
 
 "infrastructure_6_3_analytics_slo_3":
   Guarantees 98.28% over 90d window as measured by "analytics_slo" with: {
@@ -57,6 +58,7 @@
     analytics_slo_param_4: 71.27,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-infrastructure_6_3-oncall"
 
 "infrastructure_6_3_orders_slo_0":
   Guarantees 95.75% over 30d window as measured by "orders_slo" with: {
@@ -73,6 +75,7 @@
     orders_slo_param_2: 303,
     orders_slo_param_3: "pgikp"
   }
+  Escalates to "@slack-infrastructure_6_3-oncall", "@pagerduty-infrastructure_6_3"
 
 "infrastructure_6_3_orders_slo_2":
   Guarantees 98.2% over 90d window as measured by "orders_slo" with: {
@@ -89,6 +92,7 @@
     orders_slo_param_2: 412,
     orders_slo_param_3: "cfextggoqsa"
   }
+  Escalates to "@slack-infrastructure_6_3-oncall", "@pagerduty-infrastructure_6_3"
 
 "infrastructure_6_3_orders_slo_4":
   Guarantees 99.85% over 7d window as measured by "orders_slo" with: {
@@ -97,6 +101,7 @@
     orders_slo_param_2: 60,
     orders_slo_param_3: "grrbd"
   }
+  Escalates to "@slack-infrastructure_6_3-oncall"
 
 "infrastructure_6_3_scheduler_slo_0":
   Guarantees 97.98% over 30d window as measured by "scheduler_slo" with: {
@@ -144,6 +149,7 @@
     req_0_field_1: false,
     req_0_field_2: 66.03
   }
+  Escalates to "@slack-infrastructure_6_3-oncall", "@pagerduty-infrastructure_6_3"
 
 "infrastructure_6_3_messaging_slo_3":
   Guarantees 95.38% over 90d window as measured by "messaging_slo" with: {

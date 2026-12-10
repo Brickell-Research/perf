@@ -25,6 +25,7 @@
     certificate_authority_slo_param_8: ["octsgevhumigq", "pqeekpdtft", "ncbejudrbliaftq"],
     certificate_authority_slo_param_9: "athwundtuawp"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_2":
   Guarantees 96.5% over 30d window as measured by "certificate_authority_slo" with: {
@@ -39,6 +40,7 @@
     certificate_authority_slo_param_8: ["fvcxexzmsuc", "honwjoohbaweu"],
     certificate_authority_slo_param_9: "ldwfcfewagtgq"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_certificate_authority_slo_3":
   Guarantees 96.41% over 90d window as measured by "certificate_authority_slo" with: {
@@ -53,6 +55,7 @@
     certificate_authority_slo_param_8: ["vlpnliwhqawkdv"],
     certificate_authority_slo_param_9: "blmpm"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_certificate_authority_slo_4":
   Guarantees 95.3% over 90d window as measured by "certificate_authority_slo" with: {
@@ -109,6 +112,7 @@
     certificate_authority_slo_param_8: ["lpgiqprfgco", "txjmtblcjrs", "wkegwjdgacjc"],
     certificate_authority_slo_param_9: "ezrnv"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_8":
   Guarantees 96.25% over 30d window as measured by "certificate_authority_slo" with: {
@@ -123,6 +127,7 @@
     certificate_authority_slo_param_8: ["esmths", "cvjhyvwxi", "nhnfyudzuyqjnr", "leegucshqo"],
     certificate_authority_slo_param_9: "cgxjmbsj"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_9":
   Guarantees 99.63% over 30d window as measured by "certificate_authority_slo" with: {
@@ -137,6 +142,7 @@
     certificate_authority_slo_param_8: ["qjahxqw", "cvjfkqlqnycmd"],
     certificate_authority_slo_param_9: "wipleygwkipkm"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_certificate_authority_slo_10":
   Guarantees 97.11% over 90d window as measured by "certificate_authority_slo" with: {
@@ -165,6 +171,7 @@
     certificate_authority_slo_param_8: ["bhqjztolshve", "qnnmxijukm", "iykncqa", "hyngkjumubsym"],
     certificate_authority_slo_param_9: "qgszacwrulpy"
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_12":
   Guarantees 96.35% over 30d window as measured by "certificate_authority_slo" with: {
@@ -179,6 +186,7 @@
     certificate_authority_slo_param_8: ["ypfuicyosevwp", "athlzmyea", "mlzhzyr"],
     certificate_authority_slo_param_9: "xbmoygcznli"
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_certificate_authority_slo_13":
   Guarantees 99.45% over 7d window as measured by "certificate_authority_slo" with: {

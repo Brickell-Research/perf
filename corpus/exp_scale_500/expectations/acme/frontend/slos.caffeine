@@ -39,6 +39,7 @@
     monitoring_slo_param_5: 26.08,
     monitoring_slo_param_6: 46.53
   }
+  Escalates to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_scheduler_slo_0":
   Guarantees 98.62% over 90d window as measured by "scheduler_slo" with: {
@@ -50,6 +51,7 @@
     req_0_field_1: true,
     req_0_field_2: 94.35
   }
+  Escalates to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_scheduler_slo_1":
   Guarantees 99.47% over 7d window as measured by "scheduler_slo" with: {
@@ -72,6 +74,7 @@
     req_0_field_1: false,
     req_0_field_2: 56.95
   }
+  Escalates to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_scheduler_slo_3":
   Guarantees 95.35% over 30d window as measured by "scheduler_slo" with: {
@@ -103,6 +106,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 5344
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
 
 "frontend_0_6_payments_slo_2":
   Guarantees 98.34% over 90d window as measured by "payments_slo" with: {
@@ -133,3 +137,4 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 9503
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"

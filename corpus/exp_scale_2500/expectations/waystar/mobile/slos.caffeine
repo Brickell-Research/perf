@@ -17,6 +17,7 @@
     notifications_slo_param_4: 49.83,
     notifications_slo_param_5: 33.25
   }
+  Escalates to "@slack-mobile_5_4-oncall", "@pagerduty-mobile_5_4"
 
 "mobile_5_4_notifications_slo_2":
   Guarantees 98.08% over 90d window as measured by "notifications_slo" with: {
@@ -59,6 +60,7 @@
     gateway_slo_param_6: 80.63,
     req_1_field_0: "bjdbzsxdum"
   }
+  Escalates to "@slack-mobile_5_4-oncall"
 
 "mobile_5_4_gateway_slo_1":
   Guarantees 96.73% over 7d window as measured by "gateway_slo" with: {
@@ -71,6 +73,7 @@
     gateway_slo_param_6: 64.23,
     req_1_field_0: "ugvxi"
   }
+  Escalates to "@slack-mobile_5_4-oncall", "@pagerduty-mobile_5_4"
 
 "mobile_5_4_gateway_slo_2":
   Guarantees 97.43% over 30d window as measured by "gateway_slo" with: {
@@ -83,6 +86,7 @@
     gateway_slo_param_6: 82.45,
     req_1_field_0: "rcksmvomqkoxo"
   }
+  Escalates to "@slack-mobile_5_4-oncall", "@pagerduty-mobile_5_4"
 
 "mobile_5_4_gateway_slo_3":
   Guarantees 96.61% over 90d window as measured by "gateway_slo" with: {
@@ -128,6 +132,7 @@
     users_slo_param_3: ["oqbvgfjwxcykyo", "kfjinfmnzl", "whhraxqqrzoxz", "zjlwrx"],
     users_slo_param_4: 1.64
   }
+  Escalates to "@slack-mobile_5_4-oncall"
 
 "mobile_5_4_users_slo_1":
   Guarantees 95.52% over 30d window as measured by "users_slo" with: {
@@ -157,6 +162,7 @@
     monitoring_slo_param_5: 41.45,
     monitoring_slo_param_6: 50.16
   }
+  Escalates to "@slack-mobile_5_4-oncall", "@pagerduty-mobile_5_4"
 
 "mobile_5_4_monitoring_slo_1":
   Guarantees 96.52% over 30d window as measured by "monitoring_slo" with: {
@@ -200,6 +206,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "staqsipmuyp"
   }
+  Escalates to "@slack-mobile_13_4-oncall", "@pagerduty-mobile_13_4"
 
 "mobile_13_4_search_slo_1":
   Guarantees 96.86% over 7d window as measured by "search_slo" with: {
@@ -210,6 +217,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "twslmx"
   }
+  Escalates to "@slack-mobile_13_4-oncall", "@pagerduty-mobile_13_4"
 
 "mobile_13_4_scheduler_slo_0":
   Guarantees 99.26% over 30d window as measured by "scheduler_slo" with: {
@@ -254,6 +262,7 @@
     req_0_field_1: false,
     req_0_field_2: 31.35
   }
+  Escalates to "@slack-mobile_13_4-oncall"
 
 "mobile_13_4_messaging_slo_0":
   Guarantees 99.89% over 30d window as measured by "messaging_slo" with: {
@@ -290,6 +299,7 @@
     gateway_slo_param_6: 25.88,
     req_1_field_0: "uzrvdn"
   }
+  Escalates to "@slack-mobile_13_4-oncall", "@pagerduty-mobile_13_4"
 
 "mobile_13_4_gateway_slo_1":
   Guarantees 96.18% over 30d window as measured by "gateway_slo" with: {

@@ -27,6 +27,7 @@
     catalog_slo_param_4: 27.49,
     catalog_slo_param_5: 80.65
   }
+  Escalates to "@slack-observability_4_18-oncall"
 
 "observability_4_18_catalog_slo_1":
   Guarantees 98.1% over 90d window as measured by "catalog_slo" with: {
@@ -55,6 +56,7 @@
     auth_slo_param_3: { key_0: 4158, key_1: 2988, key_2: 436 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-observability_4_18-oncall"
 
 "observability_4_18_auth_slo_2":
   Guarantees 97.97% over 7d window as measured by "auth_slo" with: {
@@ -73,6 +75,7 @@
     auth_slo_param_3: { key_0: 3367, key_1: 1006 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-observability_4_18-oncall", "@pagerduty-observability_4_18"
 
 "observability_12_18_scheduler_slo_0":
   Guarantees 98.7% over 7d window as measured by "scheduler_slo" with: {
@@ -84,6 +87,7 @@
     req_0_field_1: false,
     req_0_field_2: 29.53
   }
+  Escalates to "@slack-observability_12_18-oncall", "@pagerduty-observability_12_18"
 
 "observability_20_18_logging_slo_0":
   Guarantees 97.75% over 30d window as measured by "logging_slo" with: {
@@ -99,6 +103,7 @@
     req_0_field_1: false,
     req_0_field_2: 29.47
   }
+  Escalates to "@slack-observability_20_18-oncall", "@pagerduty-observability_20_18"
 
 "observability_20_18_recommendations_slo_0":
   Guarantees 96.97% over 30d window as measured by "recommendations_slo" with: {
@@ -109,6 +114,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 25.53
   }
+  Escalates to "@slack-observability_20_18-oncall", "@pagerduty-observability_20_18"
 
 "observability_20_18_recommendations_slo_1":
   Guarantees 96.9% over 90d window as measured by "recommendations_slo" with: {
@@ -219,6 +225,7 @@
     catalog_slo_param_4: 88.16,
     catalog_slo_param_5: 85.91
   }
+  Escalates to "@slack-observability_20_18-oncall"
 
 "observability_20_18_catalog_slo_2":
   Guarantees 96.69% over 7d window as measured by "catalog_slo" with: {
@@ -229,6 +236,7 @@
     catalog_slo_param_4: 73.37,
     catalog_slo_param_5: 96.72
   }
+  Escalates to "@slack-observability_20_18-oncall", "@pagerduty-observability_20_18"
 
 "observability_20_18_catalog_slo_3":
   Guarantees 96.44% over 90d window as measured by "catalog_slo" with: {
@@ -249,6 +257,7 @@
     catalog_slo_param_4: 26.1,
     catalog_slo_param_5: 82.46
   }
+  Escalates to "@slack-observability_20_18-oncall"
 
 "observability_20_18_users_slo_0":
   Guarantees 97.55% over 7d window as measured by "users_slo" with: {
@@ -276,3 +285,4 @@
     users_slo_param_3: ["dijdswoaab"],
     users_slo_param_4: 22.03
   }
+  Escalates to "@slack-observability_20_18-oncall"

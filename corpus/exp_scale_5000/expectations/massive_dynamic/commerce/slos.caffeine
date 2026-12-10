@@ -7,6 +7,7 @@
     notifications_slo_param_4: 58.35,
     notifications_slo_param_5: 44.46
   }
+  Escalates to "@slack-commerce_7_16-oncall", "@pagerduty-commerce_7_16"
 
 "commerce_7_16_notifications_slo_1":
   Guarantees 99.71% over 30d window as measured by "notifications_slo" with: {
@@ -27,6 +28,7 @@
     notifications_slo_param_4: 10.04,
     notifications_slo_param_5: 94.58
   }
+  Escalates to "@slack-commerce_7_16-oncall", "@pagerduty-commerce_7_16"
 
 "commerce_7_16_catalog_slo_0":
   Guarantees 97.96% over 7d window as measured by "catalog_slo" with: {
@@ -37,6 +39,7 @@
     catalog_slo_param_4: 28.58,
     catalog_slo_param_5: 11.98
   }
+  Escalates to "@slack-commerce_7_16-oncall", "@pagerduty-commerce_7_16"
 
 "commerce_7_16_catalog_slo_1":
   Guarantees 95.82% over 7d window as measured by "catalog_slo" with: {
@@ -69,6 +72,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "vrdyfa"
   }
+  Escalates to "@slack-commerce_7_16-oncall", "@pagerduty-commerce_7_16"
 
 "commerce_7_16_profiles_slo_2":
   Guarantees 95.06% over 30d window as measured by "profiles_slo" with: {
@@ -103,6 +107,7 @@
     req_0_field_1: false,
     req_0_field_2: 4.22
   }
+  Escalates to "@slack-commerce_15_16-oncall", "@pagerduty-commerce_15_16"
 
 "commerce_15_16_logging_slo_0":
   Guarantees 98.79% over 90d window as measured by "logging_slo" with: {
@@ -166,6 +171,7 @@
     users_slo_param_3: ["ohquiimfzbqdso", "nxswwqfanjyzx"],
     users_slo_param_4: 90.83
   }
+  Escalates to "@slack-commerce_15_16-oncall"
 
 "commerce_15_16_users_slo_2":
   Guarantees 96.23% over 7d window as measured by "users_slo" with: {
@@ -193,6 +199,7 @@
     users_slo_param_3: ["lzhrw", "adsktsfibtizzsz", "kljinlqoattbyl", "mjjxnnkq"],
     users_slo_param_4: 8.12
   }
+  Escalates to "@slack-commerce_15_16-oncall", "@pagerduty-commerce_15_16"
 
 "commerce_15_16_recommendations_slo_0":
   Guarantees 96.09% over 7d window as measured by "recommendations_slo" with: {
@@ -203,6 +210,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 55.84
   }
+  Escalates to "@slack-commerce_15_16-oncall"
 
 "commerce_15_16_recommendations_slo_1":
   Guarantees 95.36% over 30d window as measured by "recommendations_slo" with: {
@@ -233,6 +241,7 @@
     billing_slo_param_4: 29.65,
     billing_slo_param_5: 44.96
   }
+  Escalates to "@slack-commerce_15_16-oncall"
 
 "commerce_23_16_cart_slo_0":
   Guarantees 98.25% over 90d window as measured by "cart_slo" with: {
@@ -243,6 +252,7 @@
     cart_slo_param_4: 42.87,
     cart_slo_param_5: 657
   }
+  Escalates to "@slack-commerce_23_16-oncall", "@pagerduty-commerce_23_16"
 
 "commerce_23_16_cart_slo_1":
   Guarantees 96.24% over 90d window as measured by "cart_slo" with: {
@@ -253,6 +263,7 @@
     cart_slo_param_4: 57.07,
     cart_slo_param_5: 310
   }
+  Escalates to "@slack-commerce_23_16-oncall"
 
 "commerce_23_16_cart_slo_2":
   Guarantees 95.95% over 30d window as measured by "cart_slo" with: {
@@ -318,6 +329,7 @@
     users_slo_param_3: ["ltjfhds", "vjntqxc", "tzxgjsqpqxnq"],
     users_slo_param_4: 58.39
   }
+  Escalates to "@slack-commerce_23_16-oncall"
 
 "commerce_23_16_catalog_slo_0":
   Guarantees 99.3% over 30d window as measured by "catalog_slo" with: {
@@ -348,6 +360,7 @@
     catalog_slo_param_4: 27.77,
     catalog_slo_param_5: 69.3
   }
+  Escalates to "@slack-commerce_23_16-oncall", "@pagerduty-commerce_23_16"
 
 "commerce_23_16_catalog_slo_3":
   Guarantees 98.8% over 7d window as measured by "catalog_slo" with: {

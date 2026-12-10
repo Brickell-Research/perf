@@ -27,6 +27,7 @@
     compliance_checker_slo_param_9: "test",
     compliance_checker_slo_param_10: true
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_2":
   Guarantees 97.16% over 7d window as measured by "compliance_checker_slo" with: {
@@ -110,6 +111,7 @@
     compliance_checker_slo_param_9: "production",
     compliance_checker_slo_param_10: false
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_compliance_checker_slo_7":
   Guarantees 99.94% over 90d window as measured by "compliance_checker_slo" with: {
@@ -125,6 +127,7 @@
     compliance_checker_slo_param_9: "test",
     compliance_checker_slo_param_10: true
   }
+  Escalates to "@slack-security-oncall", "@pagerduty-security"
 
 "security_compliance_checker_slo_8":
   Guarantees 95.54% over 30d window as measured by "compliance_checker_slo" with: {
@@ -219,6 +222,7 @@
     compliance_checker_slo_param_9: "development",
     compliance_checker_slo_param_10: false
   }
+  Escalates to "@slack-security-oncall"
 
 "security_compliance_checker_slo_14":
   Guarantees 99.5% over 30d window as measured by "compliance_checker_slo" with: {

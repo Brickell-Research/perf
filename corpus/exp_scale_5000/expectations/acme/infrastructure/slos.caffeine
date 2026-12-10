@@ -42,6 +42,7 @@
     req_0_field_1: true,
     req_0_field_2: 88.88
   }
+  Escalates to "@slack-infrastructure_0_3-oncall", "@pagerduty-infrastructure_0_3"
 
 "infrastructure_0_3_logging_slo_3":
   Guarantees 98.33% over 7d window as measured by "logging_slo" with: {
@@ -57,6 +58,7 @@
     req_0_field_1: true,
     req_0_field_2: 41.27
   }
+  Escalates to "@slack-infrastructure_0_3-oncall", "@pagerduty-infrastructure_0_3"
 
 "infrastructure_0_3_auth_slo_0":
   Guarantees 95.21% over 90d window as measured by "auth_slo" with: {
@@ -75,6 +77,7 @@
     auth_slo_param_3: { key_0: 1876, key_1: 5301, key_2: 4255 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-infrastructure_0_3-oncall", "@pagerduty-infrastructure_0_3"
 
 "infrastructure_0_3_auth_slo_2":
   Guarantees 95.03% over 90d window as measured by "auth_slo" with: {
@@ -102,6 +105,7 @@
     auth_slo_param_3: { key_0: 3596, key_1: 8294 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-infrastructure_0_3-oncall", "@pagerduty-infrastructure_0_3"
 
 "infrastructure_0_3_inventory_slo_0":
   Guarantees 95.49% over 7d window as measured by "inventory_slo" with: {
@@ -205,6 +209,7 @@
     monitoring_slo_param_5: 17.2,
     monitoring_slo_param_6: 37.44
   }
+  Escalates to "@slack-infrastructure_8_3-oncall"
 
 "infrastructure_8_3_monitoring_slo_1":
   Guarantees 95.34% over 7d window as measured by "monitoring_slo" with: {
@@ -270,6 +275,7 @@
     monitoring_slo_param_5: 50.61,
     monitoring_slo_param_6: 52.01
   }
+  Escalates to "@slack-infrastructure_16_3-oncall", "@pagerduty-infrastructure_16_3"
 
 "infrastructure_16_3_monitoring_slo_2":
   Guarantees 97.99% over 7d window as measured by "monitoring_slo" with: {
@@ -281,6 +287,7 @@
     monitoring_slo_param_5: 63.0,
     monitoring_slo_param_6: 19.06
   }
+  Escalates to "@slack-infrastructure_16_3-oncall"
 
 "infrastructure_16_3_monitoring_slo_3":
   Guarantees 98.78% over 7d window as measured by "monitoring_slo" with: {
@@ -312,6 +319,7 @@
     checkout_slo_param_3: 73.89,
     req_2_field_0: "jidqnraijk"
   }
+  Escalates to "@slack-infrastructure_24_3-oncall"
 
 "infrastructure_24_3_orders_slo_0":
   Guarantees 99.65% over 30d window as measured by "orders_slo" with: {
@@ -336,6 +344,7 @@
     orders_slo_param_2: 331,
     orders_slo_param_3: "hzakyfodmpmf"
   }
+  Escalates to "@slack-infrastructure_24_3-oncall", "@pagerduty-infrastructure_24_3"
 
 "infrastructure_24_3_orders_slo_3":
   Guarantees 97.52% over 7d window as measured by "orders_slo" with: {
@@ -344,6 +353,7 @@
     orders_slo_param_2: 208,
     orders_slo_param_3: "jwolluapt"
   }
+  Escalates to "@slack-infrastructure_24_3-oncall", "@pagerduty-infrastructure_24_3"
 
 "infrastructure_24_3_cart_slo_0":
   Guarantees 95.38% over 30d window as measured by "cart_slo" with: {
@@ -384,6 +394,7 @@
     cart_slo_param_4: 26.81,
     cart_slo_param_5: 690
   }
+  Escalates to "@slack-infrastructure_24_3-oncall", "@pagerduty-infrastructure_24_3"
 
 "infrastructure_24_3_cart_slo_4":
   Guarantees 98.09% over 30d window as measured by "cart_slo" with: {
@@ -414,6 +425,7 @@
     catalog_slo_param_4: 33.63,
     catalog_slo_param_5: 12.98
   }
+  Escalates to "@slack-infrastructure_24_3-oncall"
 
 "infrastructure_24_3_catalog_slo_2":
   Guarantees 98.43% over 7d window as measured by "catalog_slo" with: {
@@ -424,6 +436,7 @@
     catalog_slo_param_4: 43.48,
     catalog_slo_param_5: 92.44
   }
+  Escalates to "@slack-infrastructure_24_3-oncall", "@pagerduty-infrastructure_24_3"
 
 "infrastructure_24_3_catalog_slo_3":
   Guarantees 97.57% over 7d window as measured by "catalog_slo" with: {
@@ -444,3 +457,4 @@
     catalog_slo_param_4: 74.4,
     catalog_slo_param_5: 71.97
   }
+  Escalates to "@slack-infrastructure_24_3-oncall"

@@ -21,6 +21,8 @@ CORPUS_DIR = os.path.join(PERF_DIR, "corpus")
 
 # --- Deterministic randomness ---
 random.seed(42)
+# Separate stream so adding escalations doesn't shift the main seeded corpus.
+_escalation_rng = random.Random(7)
 
 # --- Name pools ---
 SERVICES = [
@@ -447,6 +449,12 @@ def gen_expectation_file(measurement_name, fields, num_expectations, org, team):
             lines.append(f"    {fname}: {val}{comma}")
 
         lines.append("  }")
+        # Datadog rejects the fast burn rate below ~95.4% on 90d windows.
+        if threshold >= 96.0 and _escalation_rng.random() < 0.4:
+            targets = [f'"@slack-{team}-oncall"']
+            if _escalation_rng.random() < 0.5:
+                targets.append(f'"@pagerduty-{team}"')
+            lines.append(f"  Escalates to {', '.join(targets)}")
         # Blank line between items (formatter style)
         lines.append("")
 

@@ -25,6 +25,7 @@
     session_manager_slo_param_8: { key_0: 76.47, key_1: 37.53 },
     session_manager_slo_param_9: 12
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_session_manager_slo_2":
   Guarantees 96.28% over 7d window as measured by "session_manager_slo" with: {
@@ -207,3 +208,4 @@
     session_manager_slo_param_8: { key_0: 49.48, key_1: 43.35, key_2: 36.81 },
     session_manager_slo_param_9: 18
   }
+  Escalates to "@slack-payments-oncall"

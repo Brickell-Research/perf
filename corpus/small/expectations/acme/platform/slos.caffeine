@@ -1,11 +1,14 @@
 "platform_checkout_slo_0":
   Guarantees 98.0% over 90d window as measured by "checkout_slo" with: { checkout_slo_param_0: "dctopacg" }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_checkout_slo_1":
   Guarantees 97.11% over 30d window as measured by "checkout_slo" with: { checkout_slo_param_0: "ssklhwte" }
 
 "platform_auth_slo_0":
   Guarantees 99.14% over 90d window as measured by "auth_slo" with: { auth_slo_param_0: "ftcjjig", auth_slo_param_1: "snzjo" }
+  Escalates to "@slack-platform-oncall"
 
 "platform_auth_slo_1":
   Guarantees 96.35% over 90d window as measured by "auth_slo" with: { auth_slo_param_0: "psbfhcgchq", auth_slo_param_1: "ejrsrbqngm" }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"

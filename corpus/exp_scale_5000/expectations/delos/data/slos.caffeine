@@ -99,6 +99,7 @@
     analytics_slo_param_4: 23.65,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-data_14_7-oncall", "@pagerduty-data_14_7"
 
 "data_22_7_orders_slo_0":
   Guarantees 99.0% over 7d window as measured by "orders_slo" with: {
@@ -144,6 +145,7 @@
     req_0_field_1: false,
     req_0_field_2: 9.01
   }
+  Escalates to "@slack-data_22_7-oncall", "@pagerduty-data_22_7"
 
 "data_22_7_scheduler_slo_1":
   Guarantees 97.02% over 7d window as measured by "scheduler_slo" with: {

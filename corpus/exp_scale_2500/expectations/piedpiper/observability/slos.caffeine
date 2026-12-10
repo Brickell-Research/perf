@@ -19,6 +19,7 @@
     monitoring_slo_param_5: 18.1,
     monitoring_slo_param_6: 25.28
   }
+  Escalates to "@slack-observability_4_18-oncall", "@pagerduty-observability_4_18"
 
 "observability_4_18_monitoring_slo_1":
   Guarantees 96.9% over 30d window as measured by "monitoring_slo" with: {
@@ -41,6 +42,7 @@
     monitoring_slo_param_5: 28.09,
     monitoring_slo_param_6: 46.42
   }
+  Escalates to "@slack-observability_4_18-oncall", "@pagerduty-observability_4_18"
 
 "observability_4_18_monitoring_slo_3":
   Guarantees 98.77% over 7d window as measured by "monitoring_slo" with: {
@@ -70,6 +72,7 @@
     users_slo_param_3: ["fodyctomo", "kvjvcfcdyoi", "wxvxfv", "sbaeesoq"],
     users_slo_param_4: 36.94
   }
+  Escalates to "@slack-observability_4_18-oncall", "@pagerduty-observability_4_18"
 
 "observability_4_18_analytics_slo_0":
   Guarantees 99.32% over 90d window as measured by "analytics_slo" with: {
@@ -90,6 +93,7 @@
     analytics_slo_param_4: 90.17,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-observability_4_18-oncall", "@pagerduty-observability_4_18"
 
 "observability_12_18_profiles_slo_0":
   Guarantees 98.89% over 30d window as measured by "profiles_slo" with: {
@@ -138,6 +142,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "fypmnk"
   }
+  Escalates to "@slack-observability_12_18-oncall", "@pagerduty-observability_12_18"
 
 "observability_12_18_messaging_slo_0":
   Guarantees 98.56% over 90d window as measured by "messaging_slo" with: {
@@ -162,6 +167,7 @@
     req_0_field_1: false,
     req_0_field_2: 60.02
   }
+  Escalates to "@slack-observability_12_18-oncall", "@pagerduty-observability_12_18"
 
 "observability_12_18_messaging_slo_2":
   Guarantees 95.75% over 7d window as measured by "messaging_slo" with: {

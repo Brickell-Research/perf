@@ -67,6 +67,7 @@
     cart_slo_param_4: 62.88,
     cart_slo_param_5: 199
   }
+  Escalates to "@slack-data_4_7-oncall", "@pagerduty-data_4_7"
 
 "data_12_7_inventory_slo_0":
   Guarantees 98.92% over 90d window as measured by "inventory_slo" with: {
@@ -93,3 +94,4 @@
     inventory_slo_param_7: 44.72,
     req_1_field_0: "oalocaltdmvfyc"
   }
+  Escalates to "@slack-data_12_7-oncall", "@pagerduty-data_12_7"

@@ -33,6 +33,7 @@
     catalog_slo_param_4: 84.12,
     catalog_slo_param_5: 88.11
   }
+  Escalates to "@slack-security_2_8-oncall"
 
 "security_2_8_catalog_slo_1":
   Guarantees 95.73% over 90d window as measured by "catalog_slo" with: {
@@ -73,6 +74,7 @@
     catalog_slo_param_4: 29.28,
     catalog_slo_param_5: 82.92
   }
+  Escalates to "@slack-security_2_8-oncall"
 
 "security_2_8_analytics_slo_0":
   Guarantees 95.99% over 7d window as measured by "analytics_slo" with: {

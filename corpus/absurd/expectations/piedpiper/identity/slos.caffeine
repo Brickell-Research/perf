@@ -23,6 +23,7 @@
     vpn_gateway_slo_param_7: true,
     vpn_gateway_slo_param_8: "zvxuntanmb"
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_vpn_gateway_slo_2":
   Guarantees 96.24% over 7d window as measured by "vpn_gateway_slo" with: {
@@ -127,6 +128,7 @@
     vpn_gateway_slo_param_7: false,
     vpn_gateway_slo_param_8: "nfylhmkwjehjgv"
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_vpn_gateway_slo_10":
   Guarantees 95.33% over 90d window as measured by "vpn_gateway_slo" with: {
@@ -153,6 +155,7 @@
     vpn_gateway_slo_param_7: true,
     vpn_gateway_slo_param_8: "xfrisnk"
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_vpn_gateway_slo_12":
   Guarantees 96.66% over 90d window as measured by "vpn_gateway_slo" with: {
@@ -166,6 +169,7 @@
     vpn_gateway_slo_param_7: false,
     vpn_gateway_slo_param_8: "qofenftx"
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_vpn_gateway_slo_13":
   Guarantees 99.51% over 7d window as measured by "vpn_gateway_slo" with: {
@@ -205,6 +209,7 @@
     vpn_gateway_slo_param_7: false,
     vpn_gateway_slo_param_8: "ejdhxamfizm"
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_vpn_gateway_slo_16":
   Guarantees 99.65% over 90d window as measured by "vpn_gateway_slo" with: {
@@ -231,6 +236,7 @@
     vpn_gateway_slo_param_7: false,
     vpn_gateway_slo_param_8: "pswjwmvefqfu"
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_vpn_gateway_slo_18":
   Guarantees 96.96% over 7d window as measured by "vpn_gateway_slo" with: {
@@ -257,6 +263,7 @@
     vpn_gateway_slo_param_7: false,
     vpn_gateway_slo_param_8: "qvckvkophfgvrih"
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_vpn_gateway_slo_20":
   Guarantees 95.0% over 7d window as measured by "vpn_gateway_slo" with: {
@@ -283,6 +290,7 @@
     vpn_gateway_slo_param_7: true,
     vpn_gateway_slo_param_8: "lnign"
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_vpn_gateway_slo_22":
   Guarantees 98.84% over 30d window as measured by "vpn_gateway_slo" with: {

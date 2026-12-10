@@ -10,6 +10,7 @@
     req_4_field_0: "wtxna",
     req_4_field_1: 36.1
   }
+  Escalates to "@slack-search-oncall"
 
 "search_secrets_manager_slo_1":
   Guarantees 99.28% over 90d window as measured by "secrets_manager_slo" with: {
@@ -36,6 +37,7 @@
     req_4_field_0: "pycsftdx",
     req_4_field_1: 82.99
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_secrets_manager_slo_3":
   Guarantees 97.31% over 90d window as measured by "secrets_manager_slo" with: {
@@ -153,6 +155,7 @@
     req_4_field_0: "sossglojf",
     req_4_field_1: 4.64
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_secrets_manager_slo_12":
   Guarantees 95.4% over 7d window as measured by "secrets_manager_slo" with: {
@@ -231,6 +234,7 @@
     req_4_field_0: "ohbneuopta",
     req_4_field_1: 84.74
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_secrets_manager_slo_18":
   Guarantees 98.47% over 7d window as measured by "secrets_manager_slo" with: {
@@ -244,6 +248,7 @@
     req_4_field_0: "dkttpetohzl",
     req_4_field_1: 6.69
   }
+  Escalates to "@slack-search-oncall"
 
 "search_secrets_manager_slo_19":
   Guarantees 99.98% over 30d window as measured by "secrets_manager_slo" with: {
@@ -257,6 +262,7 @@
     req_4_field_0: "dmmqrpfsveg",
     req_4_field_1: 25.91
   }
+  Escalates to "@slack-search-oncall"
 
 "search_secrets_manager_slo_20":
   Guarantees 98.54% over 30d window as measured by "secrets_manager_slo" with: {
@@ -296,6 +302,7 @@
     req_4_field_0: "rhlwemcjai",
     req_4_field_1: 75.2
   }
+  Escalates to "@slack-search-oncall"
 
 "search_secrets_manager_slo_23":
   Guarantees 95.85% over 30d window as measured by "secrets_manager_slo" with: {

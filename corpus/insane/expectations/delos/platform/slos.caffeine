@@ -10,6 +10,7 @@
     billing_slo_param_7: "demo",
     billing_slo_param_8: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_billing_slo_1":
   Guarantees 95.3% over 90d window as measured by "billing_slo" with: {
@@ -49,6 +50,7 @@
     billing_slo_param_7: "production",
     billing_slo_param_8: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_billing_slo_4":
   Guarantees 97.95% over 30d window as measured by "billing_slo" with: {
@@ -62,6 +64,7 @@
     billing_slo_param_7: "development",
     billing_slo_param_8: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_billing_slo_5":
   Guarantees 95.86% over 7d window as measured by "billing_slo" with: {
@@ -127,6 +130,7 @@
     billing_slo_param_7: "demo",
     billing_slo_param_8: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_billing_slo_10":
   Guarantees 97.61% over 90d window as measured by "billing_slo" with: {
@@ -140,6 +144,7 @@
     billing_slo_param_7: "demo",
     billing_slo_param_8: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_billing_slo_11":
   Guarantees 99.25% over 7d window as measured by "billing_slo" with: {
@@ -166,6 +171,7 @@
     billing_slo_param_7: "production",
     billing_slo_param_8: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_billing_slo_13":
   Guarantees 97.43% over 30d window as measured by "billing_slo" with: {

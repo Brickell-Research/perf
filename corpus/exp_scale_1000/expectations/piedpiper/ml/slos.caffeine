@@ -7,6 +7,7 @@
     cart_slo_param_4: 22.56,
     cart_slo_param_5: 231
   }
+  Escalates to "@slack-ml_4_12-oncall"
 
 "ml_4_12_cart_slo_1":
   Guarantees 96.31% over 90d window as measured by "cart_slo" with: {
@@ -27,6 +28,7 @@
     cart_slo_param_4: 20.18,
     cart_slo_param_5: 872
   }
+  Escalates to "@slack-ml_4_12-oncall"
 
 "ml_4_12_cart_slo_3":
   Guarantees 95.04% over 30d window as measured by "cart_slo" with: {
@@ -50,6 +52,7 @@
     inventory_slo_param_7: 82.53,
     req_1_field_0: "uzynfl"
   }
+  Escalates to "@slack-ml_4_12-oncall", "@pagerduty-ml_4_12"
 
 "ml_4_12_inventory_slo_1":
   Guarantees 95.29% over 30d window as measured by "inventory_slo" with: {
@@ -76,6 +79,7 @@
     inventory_slo_param_7: 28.9,
     req_1_field_0: "qqycjvge"
   }
+  Escalates to "@slack-ml_4_12-oncall"
 
 "ml_4_12_inventory_slo_3":
   Guarantees 96.86% over 30d window as measured by "inventory_slo" with: {
@@ -109,6 +113,7 @@
     billing_slo_param_4: 22.59,
     billing_slo_param_5: 22.44
   }
+  Escalates to "@slack-ml_4_12-oncall", "@pagerduty-ml_4_12"
 
 "ml_4_12_billing_slo_2":
   Guarantees 97.99% over 30d window as measured by "billing_slo" with: {

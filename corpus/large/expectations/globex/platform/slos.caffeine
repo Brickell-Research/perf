@@ -8,6 +8,7 @@
     search_slo_param_5: 40,
     req_1_field_0: 13.08
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_search_slo_1":
   Guarantees 98.09% over 7d window as measured by "search_slo" with: {
@@ -19,6 +20,7 @@
     search_slo_param_5: 40,
     req_1_field_0: 3.47
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_search_slo_2":
   Guarantees 96.2% over 90d window as measured by "search_slo" with: {
@@ -30,6 +32,7 @@
     search_slo_param_5: 40,
     req_1_field_0: 24.79
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_search_slo_3":
   Guarantees 99.04% over 30d window as measured by "search_slo" with: {
@@ -41,6 +44,7 @@
     search_slo_param_5: 40,
     req_1_field_0: 83.67
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_search_slo_4":
   Guarantees 98.65% over 30d window as measured by "search_slo" with: {
@@ -52,6 +56,7 @@
     search_slo_param_5: 40,
     req_1_field_0: 97.59
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_recommendations_slo_0":
   Guarantees 95.8% over 7d window as measured by "recommendations_slo" with: {

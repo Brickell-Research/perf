@@ -13,6 +13,7 @@
     orders_slo_param_2: 113,
     orders_slo_param_3: "rkrsgmkongbn"
   }
+  Escalates to "@slack-networking_6_19-oncall"
 
 "networking_6_19_orders_slo_2":
   Guarantees 98.44% over 90d window as measured by "orders_slo" with: {
@@ -21,6 +22,7 @@
     orders_slo_param_2: 258,
     orders_slo_param_3: "jxpowdmki"
   }
+  Escalates to "@slack-networking_6_19-oncall", "@pagerduty-networking_6_19"
 
 "networking_6_19_logging_slo_0":
   Guarantees 97.33% over 7d window as measured by "logging_slo" with: {
@@ -96,6 +98,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "qrqomayyo"
   }
+  Escalates to "@slack-networking_6_19-oncall", "@pagerduty-networking_6_19"
 
 "networking_6_19_cart_slo_0":
   Guarantees 99.91% over 90d window as measured by "cart_slo" with: {
@@ -106,6 +109,7 @@
     cart_slo_param_4: 44.5,
     cart_slo_param_5: 628
   }
+  Escalates to "@slack-networking_6_19-oncall"
 
 "networking_6_19_cart_slo_1":
   Guarantees 95.33% over 90d window as measured by "cart_slo" with: {

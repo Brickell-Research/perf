@@ -41,6 +41,7 @@
     orders_slo_param_2: 49,
     orders_slo_param_3: "gjqvpiki"
   }
+  Escalates to "@slack-devops_6_10-oncall", "@pagerduty-devops_6_10"
 
 "devops_6_10_orders_slo_3":
   Guarantees 95.66% over 90d window as measured by "orders_slo" with: {
@@ -93,6 +94,7 @@
     gateway_slo_param_6: 27.26,
     req_1_field_0: "ynhwjh"
   }
+  Escalates to "@slack-devops_6_10-oncall", "@pagerduty-devops_6_10"
 
 "devops_14_10_gateway_slo_0":
   Guarantees 99.93% over 90d window as measured by "gateway_slo" with: {
@@ -170,6 +172,7 @@
     req_0_field_1: false,
     req_0_field_2: 54.33
   }
+  Escalates to "@slack-devops_14_10-oncall"
 
 "devops_14_10_scheduler_slo_0":
   Guarantees 98.21% over 30d window as measured by "scheduler_slo" with: {
@@ -192,6 +195,7 @@
     req_0_field_1: true,
     req_0_field_2: 51.39
   }
+  Escalates to "@slack-devops_14_10-oncall", "@pagerduty-devops_14_10"
 
 "devops_14_10_scheduler_slo_2":
   Guarantees 96.12% over 90d window as measured by "scheduler_slo" with: {
@@ -203,6 +207,7 @@
     req_0_field_1: true,
     req_0_field_2: 76.79
   }
+  Escalates to "@slack-devops_14_10-oncall"
 
 "devops_14_10_scheduler_slo_3":
   Guarantees 99.47% over 7d window as measured by "scheduler_slo" with: {
@@ -214,6 +219,7 @@
     req_0_field_1: true,
     req_0_field_2: 43.55
   }
+  Escalates to "@slack-devops_14_10-oncall", "@pagerduty-devops_14_10"
 
 "devops_22_10_billing_slo_0":
   Guarantees 95.81% over 7d window as measured by "billing_slo" with: {
@@ -264,3 +270,4 @@
     billing_slo_param_4: 37.58,
     billing_slo_param_5: 36.29
   }
+  Escalates to "@slack-devops_22_10-oncall", "@pagerduty-devops_22_10"

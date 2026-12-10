@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 75.63,
     recommendations_slo_param_5: 2.28
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_recommendations_slo_1":
   Guarantees 98.01% over 30d window as measured by "recommendations_slo" with: {
@@ -17,6 +18,7 @@
     recommendations_slo_param_4: 62.76,
     recommendations_slo_param_5: 11.12
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_recommendations_slo_2":
   Guarantees 95.2% over 30d window as measured by "recommendations_slo" with: {
@@ -57,6 +59,7 @@
     recommendations_slo_param_4: 58.66,
     recommendations_slo_param_5: 45.94
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_recommendations_slo_6":
   Guarantees 99.52% over 7d window as measured by "recommendations_slo" with: {
@@ -90,6 +93,7 @@
     req_3_field_1: 5004,
     req_3_field_2: 5244
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_billing_slo_1":
   Guarantees 96.96% over 30d window as measured by "billing_slo" with: {
@@ -129,6 +133,7 @@
     req_3_field_1: 3520,
     req_3_field_2: 3017
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_billing_slo_4":
   Guarantees 99.22% over 7d window as measured by "billing_slo" with: {
@@ -142,6 +147,7 @@
     req_3_field_1: 2593,
     req_3_field_2: 8414
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_billing_slo_5":
   Guarantees 95.91% over 7d window as measured by "billing_slo" with: {

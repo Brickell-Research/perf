@@ -57,6 +57,7 @@
     req_0_field_1: false,
     req_0_field_2: 6.78
   }
+  Escalates to "@slack-commerce_3_16-oncall"
 
 "commerce_3_16_logging_slo_4":
   Guarantees 98.08% over 90d window as measured by "logging_slo" with: {
@@ -100,6 +101,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "sngbpsgsa"
   }
+  Escalates to "@slack-commerce_3_16-oncall", "@pagerduty-commerce_3_16"
 
 "commerce_3_16_profiles_slo_1":
   Guarantees 96.02% over 7d window as measured by "profiles_slo" with: {
@@ -111,6 +113,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "ldsfdjwj"
   }
+  Escalates to "@slack-commerce_3_16-oncall"
 
 "commerce_3_16_profiles_slo_2":
   Guarantees 97.31% over 30d window as measured by "profiles_slo" with: {
@@ -122,6 +125,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "dcgixod"
   }
+  Escalates to "@slack-commerce_3_16-oncall", "@pagerduty-commerce_3_16"
 
 "commerce_3_16_profiles_slo_3":
   Guarantees 97.38% over 7d window as measured by "profiles_slo" with: {

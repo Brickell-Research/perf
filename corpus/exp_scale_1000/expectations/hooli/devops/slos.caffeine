@@ -33,6 +33,7 @@
     auth_slo_param_3: { key_0: 7218, key_1: 3642, key_2: 5928 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-devops_3_10-oncall", "@pagerduty-devops_3_10"
 
 "devops_3_10_auth_slo_4":
   Guarantees 95.48% over 7d window as measured by "auth_slo" with: {

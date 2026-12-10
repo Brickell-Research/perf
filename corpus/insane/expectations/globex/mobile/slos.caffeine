@@ -51,6 +51,7 @@
     req_0_field_0: true,
     req_0_field_1: true
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_cart_slo_3":
   Guarantees 98.71% over 30d window as measured by "cart_slo" with: {
@@ -123,6 +124,7 @@
     req_0_field_0: true,
     req_0_field_1: false
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_cart_slo_7":
   Guarantees 97.43% over 7d window as measured by "cart_slo" with: {
@@ -195,6 +197,7 @@
     req_0_field_0: true,
     req_0_field_1: false
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_cart_slo_11":
   Guarantees 96.51% over 30d window as measured by "cart_slo" with: {
@@ -213,6 +216,7 @@
     req_0_field_0: false,
     req_0_field_1: false
   }
+  Escalates to "@slack-mobile-oncall"
 
 "mobile_cart_slo_12":
   Guarantees 98.5% over 7d window as measured by "cart_slo" with: {
@@ -249,6 +253,7 @@
     req_0_field_0: false,
     req_0_field_1: false
   }
+  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
 
 "mobile_cart_slo_14":
   Guarantees 98.19% over 7d window as measured by "cart_slo" with: {

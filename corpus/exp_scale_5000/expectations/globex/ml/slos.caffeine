@@ -5,6 +5,7 @@
     orders_slo_param_2: 88,
     orders_slo_param_3: "wxzdt"
   }
+  Escalates to "@slack-ml_1_12-oncall", "@pagerduty-ml_1_12"
 
 "ml_1_12_orders_slo_1":
   Guarantees 96.94% over 90d window as measured by "orders_slo" with: {
@@ -74,6 +75,7 @@
     req_0_field_1: true,
     req_0_field_2: 38.78
   }
+  Escalates to "@slack-ml_1_12-oncall"
 
 "ml_1_12_messaging_slo_1":
   Guarantees 97.36% over 30d window as measured by "messaging_slo" with: {
@@ -125,6 +127,7 @@
     inventory_slo_param_7: 73.66,
     req_1_field_0: "odyedkv"
   }
+  Escalates to "@slack-ml_1_12-oncall"
 
 "ml_1_12_inventory_slo_3":
   Guarantees 97.95% over 7d window as measured by "inventory_slo" with: {
@@ -138,6 +141,7 @@
     inventory_slo_param_7: 19.64,
     req_1_field_0: "hjvnskgalxubgi"
   }
+  Escalates to "@slack-ml_1_12-oncall"
 
 "ml_9_12_billing_slo_0":
   Guarantees 96.99% over 7d window as measured by "billing_slo" with: {
@@ -178,6 +182,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 18.69
   }
+  Escalates to "@slack-ml_9_12-oncall", "@pagerduty-ml_9_12"
 
 "ml_9_12_recommendations_slo_3":
   Guarantees 98.93% over 30d window as measured by "recommendations_slo" with: {
@@ -198,6 +203,7 @@
     cart_slo_param_4: 18.91,
     cart_slo_param_5: 635
   }
+  Escalates to "@slack-ml_9_12-oncall"
 
 "ml_9_12_cart_slo_1":
   Guarantees 95.1% over 90d window as measured by "cart_slo" with: {
@@ -216,6 +222,7 @@
     orders_slo_param_2: 368,
     orders_slo_param_3: "kczuesbmudyxgxq"
   }
+  Escalates to "@slack-ml_9_12-oncall"
 
 "ml_17_12_recommendations_slo_0":
   Guarantees 97.46% over 90d window as measured by "recommendations_slo" with: {
@@ -226,6 +233,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 29.91
   }
+  Escalates to "@slack-ml_17_12-oncall"
 
 "ml_17_12_recommendations_slo_1":
   Guarantees 97.77% over 7d window as measured by "recommendations_slo" with: {
@@ -236,6 +244,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 52.84
   }
+  Escalates to "@slack-ml_17_12-oncall"
 
 "ml_17_12_recommendations_slo_2":
   Guarantees 98.97% over 30d window as measured by "recommendations_slo" with: {

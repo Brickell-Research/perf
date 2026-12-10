@@ -6,6 +6,7 @@
     users_slo_param_3: ["xgvkctptlon"],
     users_slo_param_4: 0.43
   }
+  Escalates to "@slack-search_3_13-oncall"
 
 "search_3_13_users_slo_1":
   Guarantees 97.61% over 30d window as measured by "users_slo" with: {
@@ -52,6 +53,7 @@
     billing_slo_param_4: 31.4,
     billing_slo_param_5: 82.04
   }
+  Escalates to "@slack-search_3_13-oncall", "@pagerduty-search_3_13"
 
 "search_3_13_billing_slo_1":
   Guarantees 98.73% over 7d window as measured by "billing_slo" with: {
@@ -72,6 +74,7 @@
     billing_slo_param_4: 30.8,
     billing_slo_param_5: 4.94
   }
+  Escalates to "@slack-search_3_13-oncall"
 
 "search_11_13_recommendations_slo_0":
   Guarantees 96.36% over 7d window as measured by "recommendations_slo" with: {
@@ -82,6 +85,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 30.94
   }
+  Escalates to "@slack-search_11_13-oncall", "@pagerduty-search_11_13"
 
 "search_11_13_recommendations_slo_1":
   Guarantees 99.56% over 7d window as measured by "recommendations_slo" with: {
@@ -92,6 +96,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 17.88
   }
+  Escalates to "@slack-search_11_13-oncall"
 
 "search_11_13_auth_slo_0":
   Guarantees 95.56% over 90d window as measured by "auth_slo" with: {
@@ -110,6 +115,7 @@
     auth_slo_param_3: { key_0: 3080, key_1: 1225, key_2: 2426 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-search_11_13-oncall"
 
 "search_11_13_auth_slo_2":
   Guarantees 95.8% over 30d window as measured by "auth_slo" with: {
@@ -147,6 +153,7 @@
     catalog_slo_param_4: 35.94,
     catalog_slo_param_5: 82.14
   }
+  Escalates to "@slack-search_11_13-oncall", "@pagerduty-search_11_13"
 
 "search_11_13_catalog_slo_1":
   Guarantees 99.76% over 30d window as measured by "catalog_slo" with: {
@@ -157,6 +164,7 @@
     catalog_slo_param_4: 70.7,
     catalog_slo_param_5: 26.15
   }
+  Escalates to "@slack-search_11_13-oncall"
 
 "search_11_13_catalog_slo_2":
   Guarantees 97.43% over 30d window as measured by "catalog_slo" with: {
@@ -167,6 +175,7 @@
     catalog_slo_param_4: 67.64,
     catalog_slo_param_5: 34.33
   }
+  Escalates to "@slack-search_11_13-oncall", "@pagerduty-search_11_13"
 
 "search_11_13_profiles_slo_0":
   Guarantees 98.41% over 7d window as measured by "profiles_slo" with: {
@@ -182,6 +191,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "symkilgrs"
   }
+  Escalates to "@slack-search_11_13-oncall", "@pagerduty-search_11_13"
 
 "search_11_13_profiles_slo_1":
   Guarantees 96.92% over 30d window as measured by "profiles_slo" with: {
@@ -193,3 +203,4 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "cvfyipzfi"
   }
+  Escalates to "@slack-search_11_13-oncall"

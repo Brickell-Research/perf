@@ -33,6 +33,7 @@
     users_slo_param_3: ["enqgbkzkwl"],
     users_slo_param_4: 44.38
   }
+  Escalates to "@slack-growth_1_2-oncall"
 
 "growth_1_2_users_slo_4":
   Guarantees 95.2% over 30d window as measured by "users_slo" with: {
@@ -72,6 +73,7 @@
     req_0_field_1: true,
     req_0_field_2: 91.79
   }
+  Escalates to "@slack-growth_1_2-oncall", "@pagerduty-growth_1_2"
 
 "growth_1_2_messaging_slo_0":
   Guarantees 96.05% over 30d window as measured by "messaging_slo" with: {
@@ -84,6 +86,7 @@
     req_0_field_1: false,
     req_0_field_2: 47.34
   }
+  Escalates to "@slack-growth_1_2-oncall"
 
 "growth_1_2_auth_slo_0":
   Guarantees 96.17% over 30d window as measured by "auth_slo" with: {

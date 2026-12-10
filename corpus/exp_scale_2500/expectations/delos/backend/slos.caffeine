@@ -61,6 +61,7 @@
     req_0_field_1: true,
     req_0_field_2: 6.66
   }
+  Escalates to "@slack-backend_6_5-oncall", "@pagerduty-backend_6_5"
 
 "backend_6_5_messaging_slo_2":
   Guarantees 95.41% over 90d window as measured by "messaging_slo" with: {
@@ -150,6 +151,7 @@
     inventory_slo_param_7: 24.05,
     req_1_field_0: "osrelq"
   }
+  Escalates to "@slack-backend_6_5-oncall", "@pagerduty-backend_6_5"
 
 "backend_6_5_inventory_slo_1":
   Guarantees 97.5% over 7d window as measured by "inventory_slo" with: {
@@ -172,6 +174,7 @@
     auth_slo_param_3: { key_0: 7061, key_1: 3174 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-backend_6_5-oncall"
 
 "backend_6_5_auth_slo_1":
   Guarantees 97.42% over 7d window as measured by "auth_slo" with: {
@@ -181,6 +184,7 @@
     auth_slo_param_3: { key_0: 6198, key_1: 711, key_2: 4286 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-backend_6_5-oncall"
 
 "backend_6_5_auth_slo_2":
   Guarantees 97.96% over 30d window as measured by "auth_slo" with: {
@@ -190,6 +194,7 @@
     auth_slo_param_3: { key_0: 8754, key_1: 9640 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-backend_6_5-oncall", "@pagerduty-backend_6_5"
 
 "backend_6_5_auth_slo_3":
   Guarantees 98.25% over 30d window as measured by "auth_slo" with: {
@@ -208,3 +213,4 @@
     auth_slo_param_3: { key_0: 7577, key_1: 4203, key_2: 9873 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-backend_6_5-oncall"

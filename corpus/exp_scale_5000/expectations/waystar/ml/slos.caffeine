@@ -7,6 +7,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 9708
   }
+  Escalates to "@slack-ml_5_12-oncall"
 
 "ml_5_12_profiles_slo_0":
   Guarantees 95.15% over 30d window as measured by "profiles_slo" with: {
@@ -29,6 +30,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "hhuiqbzlz"
   }
+  Escalates to "@slack-ml_5_12-oncall"
 
 "ml_5_12_search_slo_0":
   Guarantees 97.93% over 7d window as measured by "search_slo" with: {
@@ -69,6 +71,7 @@
     analytics_slo_param_4: 9.64,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-ml_13_12-oncall"
 
 "ml_13_12_orders_slo_0":
   Guarantees 95.6% over 7d window as measured by "orders_slo" with: {
@@ -121,6 +124,7 @@
     billing_slo_param_4: 49.86,
     billing_slo_param_5: 34.13
   }
+  Escalates to "@slack-ml_21_12-oncall", "@pagerduty-ml_21_12"
 
 "ml_21_12_billing_slo_2":
   Guarantees 99.74% over 30d window as measured by "billing_slo" with: {
@@ -141,6 +145,7 @@
     billing_slo_param_4: 65.53,
     billing_slo_param_5: 51.1
   }
+  Escalates to "@slack-ml_21_12-oncall", "@pagerduty-ml_21_12"
 
 "ml_21_12_payments_slo_0":
   Guarantees 97.41% over 90d window as measured by "payments_slo" with: {
@@ -162,6 +167,7 @@
     req_0_field_1: false,
     req_0_field_2: 96.14
   }
+  Escalates to "@slack-ml_21_12-oncall"
 
 "ml_21_12_scheduler_slo_1":
   Guarantees 99.23% over 7d window as measured by "scheduler_slo" with: {

@@ -41,6 +41,7 @@
     orders_slo_param_2: 73,
     orders_slo_param_3: "qukjvbg"
   }
+  Escalates to "@slack-identity_1_15-oncall"
 
 "identity_1_15_orders_slo_1":
   Guarantees 95.54% over 90d window as measured by "orders_slo" with: {
@@ -144,6 +145,7 @@
     notifications_slo_param_4: 80.86,
     notifications_slo_param_5: 52.45
   }
+  Escalates to "@slack-identity_1_15-oncall"
 
 "identity_1_15_notifications_slo_2":
   Guarantees 96.76% over 7d window as measured by "notifications_slo" with: {
@@ -154,6 +156,7 @@
     notifications_slo_param_4: 66.46,
     notifications_slo_param_5: 41.98
   }
+  Escalates to "@slack-identity_1_15-oncall"
 
 "identity_9_15_notifications_slo_0":
   Guarantees 99.19% over 90d window as measured by "notifications_slo" with: {
@@ -164,6 +167,7 @@
     notifications_slo_param_4: 22.82,
     notifications_slo_param_5: 68.26
   }
+  Escalates to "@slack-identity_9_15-oncall", "@pagerduty-identity_9_15"
 
 "identity_9_15_messaging_slo_0":
   Guarantees 98.1% over 7d window as measured by "messaging_slo" with: {
@@ -176,6 +180,7 @@
     req_0_field_1: false,
     req_0_field_2: 90.31
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_9_15_messaging_slo_1":
   Guarantees 97.93% over 7d window as measured by "messaging_slo" with: {
@@ -188,6 +193,7 @@
     req_0_field_1: true,
     req_0_field_2: 58.67
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_9_15_messaging_slo_2":
   Guarantees 99.64% over 90d window as measured by "messaging_slo" with: {
@@ -220,6 +226,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 1916
   }
+  Escalates to "@slack-identity_9_15-oncall", "@pagerduty-identity_9_15"
 
 "identity_9_15_payments_slo_2":
   Guarantees 95.59% over 90d window as measured by "payments_slo" with: {
@@ -240,6 +247,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 8603
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_9_15_payments_slo_4":
   Guarantees 98.08% over 90d window as measured by "payments_slo" with: {
@@ -259,6 +267,7 @@
     users_slo_param_3: ["fqdbrom"],
     users_slo_param_4: 5.79
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_9_15_users_slo_1":
   Guarantees 98.36% over 30d window as measured by "users_slo" with: {
@@ -277,6 +286,7 @@
     users_slo_param_3: ["kgdjfzucjr", "zrnka", "hannsbwwloyw"],
     users_slo_param_4: 64.72
   }
+  Escalates to "@slack-identity_9_15-oncall"
 
 "identity_9_15_users_slo_3":
   Guarantees 99.94% over 30d window as measured by "users_slo" with: {

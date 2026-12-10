@@ -42,6 +42,7 @@
     data_warehouse_slo_param_9: 61.36,
     data_warehouse_slo_param_10: 2279
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_3":
   Guarantees 96.05% over 90d window as measured by "data_warehouse_slo" with: {
@@ -72,6 +73,7 @@
     data_warehouse_slo_param_9: 56.54,
     data_warehouse_slo_param_10: 4739
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_data_warehouse_slo_5":
   Guarantees 96.68% over 90d window as measured by "data_warehouse_slo" with: {
@@ -87,6 +89,7 @@
     data_warehouse_slo_param_9: 53.82,
     data_warehouse_slo_param_10: 2167
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_6":
   Guarantees 98.84% over 90d window as measured by "data_warehouse_slo" with: {
@@ -102,6 +105,7 @@
     data_warehouse_slo_param_9: 50.77,
     data_warehouse_slo_param_10: 6937
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_7":
   Guarantees 97.26% over 30d window as measured by "data_warehouse_slo" with: {
@@ -117,6 +121,7 @@
     data_warehouse_slo_param_9: 57.13,
     data_warehouse_slo_param_10: 9686
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_8":
   Guarantees 97.38% over 30d window as measured by "data_warehouse_slo" with: {
@@ -132,6 +137,7 @@
     data_warehouse_slo_param_9: 49.05,
     data_warehouse_slo_param_10: 5358
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_data_warehouse_slo_9":
   Guarantees 97.19% over 7d window as measured by "data_warehouse_slo" with: {
@@ -162,6 +168,7 @@
     data_warehouse_slo_param_9: 54.48,
     data_warehouse_slo_param_10: 5543
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_data_warehouse_slo_11":
   Guarantees 98.79% over 30d window as measured by "data_warehouse_slo" with: {
@@ -252,6 +259,7 @@
     data_warehouse_slo_param_9: 57.26,
     data_warehouse_slo_param_10: 3271
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_data_warehouse_slo_17":
   Guarantees 99.03% over 90d window as measured by "data_warehouse_slo" with: {
@@ -297,6 +305,7 @@
     data_warehouse_slo_param_9: 57.71,
     data_warehouse_slo_param_10: 6237
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_20":
   Guarantees 97.22% over 90d window as measured by "data_warehouse_slo" with: {
@@ -312,6 +321,7 @@
     data_warehouse_slo_param_9: 55.84,
     data_warehouse_slo_param_10: 3806
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_data_warehouse_slo_21":
   Guarantees 98.75% over 7d window as measured by "data_warehouse_slo" with: {
@@ -327,6 +337,7 @@
     data_warehouse_slo_param_9: 59.99,
     data_warehouse_slo_param_10: 1352
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_data_warehouse_slo_22":
   Guarantees 99.7% over 7d window as measured by "data_warehouse_slo" with: {
@@ -357,6 +368,7 @@
     data_warehouse_slo_param_9: 54.65,
     data_warehouse_slo_param_10: 8695
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_24":
   Guarantees 99.55% over 7d window as measured by "data_warehouse_slo" with: {
@@ -372,3 +384,4 @@
     data_warehouse_slo_param_9: 60.05,
     data_warehouse_slo_param_10: 8674
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"

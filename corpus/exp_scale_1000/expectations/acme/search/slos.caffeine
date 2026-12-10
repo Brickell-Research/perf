@@ -27,6 +27,7 @@
     notifications_slo_param_4: 2.4,
     notifications_slo_param_5: 6.36
   }
+  Escalates to "@slack-search_0_13-oncall", "@pagerduty-search_0_13"
 
 "search_0_13_notifications_slo_2":
   Guarantees 99.3% over 30d window as measured by "notifications_slo" with: {
@@ -37,6 +38,7 @@
     notifications_slo_param_4: 40.0,
     notifications_slo_param_5: 84.74
   }
+  Escalates to "@slack-search_0_13-oncall"
 
 "search_0_13_notifications_slo_3":
   Guarantees 99.69% over 7d window as measured by "notifications_slo" with: {

@@ -77,6 +77,7 @@
     req_0_field_1: false,
     req_0_field_2: 97.44
   }
+  Escalates to "@slack-networking_2_19-oncall", "@pagerduty-networking_2_19"
 
 "networking_2_19_logging_slo_2":
   Guarantees 98.7% over 30d window as measured by "logging_slo" with: {
@@ -92,6 +93,7 @@
     req_0_field_1: true,
     req_0_field_2: 70.59
   }
+  Escalates to "@slack-networking_2_19-oncall", "@pagerduty-networking_2_19"
 
 "networking_2_19_logging_slo_3":
   Guarantees 95.02% over 90d window as measured by "logging_slo" with: {
@@ -122,6 +124,7 @@
     req_0_field_1: false,
     req_0_field_2: 93.31
   }
+  Escalates to "@slack-networking_10_19-oncall"
 
 "networking_10_19_logging_slo_1":
   Guarantees 96.58% over 7d window as measured by "logging_slo" with: {
@@ -176,6 +179,7 @@
     auth_slo_param_3: { key_0: 8810, key_1: 5224, key_2: 6150 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-networking_10_19-oncall", "@pagerduty-networking_10_19"
 
 "networking_10_19_auth_slo_1":
   Guarantees 98.64% over 30d window as measured by "auth_slo" with: {

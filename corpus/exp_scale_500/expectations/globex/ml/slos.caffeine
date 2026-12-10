@@ -12,6 +12,7 @@
     req_0_field_1: true,
     req_0_field_2: 9.01
   }
+  Escalates to "@slack-ml_1_12-oncall"
 
 "ml_1_12_logging_slo_1":
   Guarantees 98.0% over 90d window as measured by "logging_slo" with: {
@@ -27,6 +28,7 @@
     req_0_field_1: false,
     req_0_field_2: 85.02
   }
+  Escalates to "@slack-ml_1_12-oncall", "@pagerduty-ml_1_12"
 
 "ml_1_12_logging_slo_2":
   Guarantees 95.48% over 7d window as measured by "logging_slo" with: {
@@ -57,3 +59,4 @@
     req_0_field_1: false,
     req_0_field_2: 83.46
   }
+  Escalates to "@slack-ml_1_12-oncall", "@pagerduty-ml_1_12"

@@ -27,6 +27,7 @@
     cart_slo_param_4: 44.78,
     cart_slo_param_5: 91
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"
 
 "growth_2_2_monitoring_slo_0":
   Guarantees 98.72% over 30d window as measured by "monitoring_slo" with: {
@@ -49,6 +50,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "nlkshrebkchm"
   }
+  Escalates to "@slack-growth_2_2-oncall"
 
 "growth_2_2_profiles_slo_1":
   Guarantees 97.47% over 30d window as measured by "profiles_slo" with: {
@@ -103,6 +105,7 @@
     analytics_slo_param_4: 95.24,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-growth_2_2-oncall"
 
 "growth_2_2_analytics_slo_1":
   Guarantees 95.68% over 30d window as measured by "analytics_slo" with: {
@@ -133,3 +136,4 @@
     analytics_slo_param_4: 98.28,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-growth_2_2-oncall", "@pagerduty-growth_2_2"

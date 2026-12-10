@@ -33,6 +33,7 @@
     req_0_field_1: false,
     req_0_field_2: 56.04
   }
+  Escalates to "@slack-observability_4_18-oncall"
 
 "observability_4_18_messaging_slo_3":
   Guarantees 99.21% over 30d window as measured by "messaging_slo" with: {
@@ -45,6 +46,7 @@
     req_0_field_1: false,
     req_0_field_2: 79.7
   }
+  Escalates to "@slack-observability_4_18-oncall"
 
 "observability_4_18_logging_slo_0":
   Guarantees 98.26% over 90d window as measured by "logging_slo" with: {
@@ -75,6 +77,7 @@
     req_0_field_1: true,
     req_0_field_2: 47.72
   }
+  Escalates to "@slack-observability_4_18-oncall", "@pagerduty-observability_4_18"
 
 "observability_4_18_logging_slo_2":
   Guarantees 96.75% over 7d window as measured by "logging_slo" with: {
@@ -130,6 +133,7 @@
     notifications_slo_param_4: 28.83,
     notifications_slo_param_5: 79.88
   }
+  Escalates to "@slack-observability_4_18-oncall"
 
 "observability_4_18_analytics_slo_0":
   Guarantees 98.49% over 30d window as measured by "analytics_slo" with: {
@@ -160,6 +164,7 @@
     analytics_slo_param_4: 53.47,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-observability_4_18-oncall"
 
 "observability_4_18_analytics_slo_3":
   Guarantees 95.32% over 30d window as measured by "analytics_slo" with: {

@@ -27,6 +27,7 @@
     search_slo_param_9: 31,
     search_slo_param_10: 16.65
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_search_slo_2":
   Guarantees 97.82% over 7d window as measured by "search_slo" with: {
@@ -72,6 +73,7 @@
     search_slo_param_9: 45,
     search_slo_param_10: 18.31
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_search_slo_5":
   Guarantees 97.39% over 30d window as measured by "search_slo" with: {
@@ -102,6 +104,7 @@
     search_slo_param_9: 45,
     search_slo_param_10: 72.2
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_search_slo_7":
   Guarantees 99.81% over 30d window as measured by "search_slo" with: {
@@ -132,6 +135,7 @@
     search_slo_param_9: 85,
     search_slo_param_10: 80.08
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_search_slo_9":
   Guarantees 97.02% over 30d window as measured by "search_slo" with: {
@@ -207,6 +211,7 @@
     search_slo_param_9: 85,
     search_slo_param_10: 33.75
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_search_slo_14":
   Guarantees 95.45% over 30d window as measured by "search_slo" with: {
@@ -327,6 +332,7 @@
     search_slo_param_9: 85,
     search_slo_param_10: 68.0
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_search_slo_22":
   Guarantees 97.91% over 7d window as measured by "search_slo" with: {
@@ -342,6 +348,7 @@
     search_slo_param_9: 31,
     search_slo_param_10: 83.86
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_search_slo_23":
   Guarantees 99.9% over 30d window as measured by "search_slo" with: {
@@ -357,6 +364,7 @@
     search_slo_param_9: 31,
     search_slo_param_10: 62.28
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_search_slo_24":
   Guarantees 96.1% over 90d window as measured by "search_slo" with: {

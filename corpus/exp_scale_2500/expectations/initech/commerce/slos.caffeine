@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 31.76
   }
+  Escalates to "@slack-commerce_2_16-oncall"
 
 "commerce_2_16_cart_slo_0":
   Guarantees 98.7% over 90d window as measured by "cart_slo" with: {
@@ -17,6 +18,7 @@
     cart_slo_param_4: 29.0,
     cart_slo_param_5: 230
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_cart_slo_1":
   Guarantees 97.96% over 30d window as measured by "cart_slo" with: {
@@ -47,6 +49,7 @@
     cart_slo_param_4: 31.26,
     cart_slo_param_5: 306
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_cart_slo_4":
   Guarantees 95.94% over 7d window as measured by "cart_slo" with: {
@@ -77,6 +80,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 2822
   }
+  Escalates to "@slack-commerce_2_16-oncall"
 
 "commerce_2_16_payments_slo_2":
   Guarantees 99.75% over 30d window as measured by "payments_slo" with: {
@@ -98,6 +102,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "mqdyhqz"
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_profiles_slo_1":
   Guarantees 99.86% over 90d window as measured by "profiles_slo" with: {
@@ -109,6 +114,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "rrmmrennmhlthlv"
   }
+  Escalates to "@slack-commerce_2_16-oncall", "@pagerduty-commerce_2_16"
 
 "commerce_2_16_profiles_slo_2":
   Guarantees 95.68% over 90d window as measured by "profiles_slo" with: {
@@ -131,6 +137,7 @@
     monitoring_slo_param_5: 40.11,
     monitoring_slo_param_6: 43.03
   }
+  Escalates to "@slack-commerce_2_16-oncall"
 
 "commerce_2_16_monitoring_slo_1":
   Guarantees 99.31% over 90d window as measured by "monitoring_slo" with: {
@@ -198,6 +205,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "beykrjwploy"
   }
+  Escalates to "@slack-commerce_10_16-oncall"
 
 "commerce_10_16_shipping_slo_1":
   Guarantees 99.49% over 90d window as measured by "shipping_slo" with: {
@@ -222,6 +230,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "kkoxhaiy"
   }
+  Escalates to "@slack-commerce_10_16-oncall"
 
 "commerce_10_16_orders_slo_0":
   Guarantees 96.89% over 30d window as measured by "orders_slo" with: {
@@ -263,6 +272,7 @@
     req_0_field_1: false,
     req_0_field_2: 24.97
   }
+  Escalates to "@slack-commerce_10_16-oncall", "@pagerduty-commerce_10_16"
 
 "commerce_10_16_scheduler_slo_3":
   Guarantees 98.03% over 30d window as measured by "scheduler_slo" with: {
@@ -285,6 +295,7 @@
     req_0_field_1: true,
     req_0_field_2: 98.85
   }
+  Escalates to "@slack-commerce_10_16-oncall", "@pagerduty-commerce_10_16"
 
 "commerce_10_16_auth_slo_0":
   Guarantees 98.26% over 7d window as measured by "auth_slo" with: {

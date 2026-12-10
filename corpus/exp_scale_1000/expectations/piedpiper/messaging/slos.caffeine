@@ -37,6 +37,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 3695
   }
+  Escalates to "@slack-messaging_4_14-oncall"
 
 "messaging_4_14_payments_slo_2":
   Guarantees 95.85% over 30d window as measured by "payments_slo" with: {
@@ -77,6 +78,7 @@
     req_0_field_1: false,
     req_0_field_2: 81.71
   }
+  Escalates to "@slack-messaging_4_14-oncall", "@pagerduty-messaging_4_14"
 
 "messaging_4_14_shipping_slo_0":
   Guarantees 95.63% over 30d window as measured by "shipping_slo" with: {

@@ -27,6 +27,7 @@
     req_0_field_1: true,
     req_0_field_2: 48.69
   }
+  Escalates to "@slack-analytics_0_17-oncall", "@pagerduty-analytics_0_17"
 
 "analytics_0_17_logging_slo_2":
   Guarantees 97.58% over 30d window as measured by "logging_slo" with: {
@@ -64,6 +65,7 @@
     req_0_field_1: false,
     req_0_field_2: 80.73
   }
+  Escalates to "@slack-analytics_0_17-oncall", "@pagerduty-analytics_0_17"
 
 "analytics_0_17_messaging_slo_1":
   Guarantees 98.27% over 30d window as measured by "messaging_slo" with: {
@@ -76,6 +78,7 @@
     req_0_field_1: true,
     req_0_field_2: 4.54
   }
+  Escalates to "@slack-analytics_0_17-oncall", "@pagerduty-analytics_0_17"
 
 "analytics_0_17_messaging_slo_2":
   Guarantees 96.82% over 7d window as measured by "messaging_slo" with: {
@@ -122,6 +125,7 @@
     req_0_field_1: true,
     req_0_field_2: 63.41
   }
+  Escalates to "@slack-analytics_0_17-oncall", "@pagerduty-analytics_0_17"
 
 "analytics_0_17_scheduler_slo_2":
   Guarantees 95.84% over 7d window as measured by "scheduler_slo" with: {

@@ -7,6 +7,7 @@
     notifications_slo_param_4: 34.03,
     notifications_slo_param_5: 89.92
   }
+  Escalates to "@slack-mobile_0_4-oncall"
 
 "mobile_0_4_notifications_slo_1":
   Guarantees 98.29% over 30d window as measured by "notifications_slo" with: {
@@ -45,6 +46,7 @@
     users_slo_param_3: ["ngulcbkfjgiootx", "whpnlv"],
     users_slo_param_4: 65.9
   }
+  Escalates to "@slack-mobile_0_4-oncall", "@pagerduty-mobile_0_4"
 
 "mobile_0_4_users_slo_2":
   Guarantees 99.97% over 30d window as measured by "users_slo" with: {
@@ -84,6 +86,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "fabtgmbtq"
   }
+  Escalates to "@slack-mobile_0_4-oncall"
 
 "mobile_8_4_scheduler_slo_0":
   Guarantees 95.72% over 90d window as measured by "scheduler_slo" with: {
@@ -106,6 +109,7 @@
     req_0_field_1: true,
     req_0_field_2: 12.77
   }
+  Escalates to "@slack-mobile_8_4-oncall", "@pagerduty-mobile_8_4"
 
 "mobile_8_4_scheduler_slo_2":
   Guarantees 95.13% over 7d window as measured by "scheduler_slo" with: {
@@ -128,6 +132,7 @@
     req_0_field_1: false,
     req_0_field_2: 79.81
   }
+  Escalates to "@slack-mobile_8_4-oncall"
 
 "mobile_8_4_scheduler_slo_4":
   Guarantees 97.53% over 30d window as measured by "scheduler_slo" with: {

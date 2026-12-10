@@ -7,6 +7,7 @@
     notifications_slo_param_4: 68.97,
     notifications_slo_param_5: 32.82
   }
+  Escalates to "@slack-frontend_1_6-oncall", "@pagerduty-frontend_1_6"
 
 "frontend_1_6_notifications_slo_1":
   Guarantees 97.59% over 30d window as measured by "notifications_slo" with: {
@@ -17,6 +18,7 @@
     notifications_slo_param_4: 87.2,
     notifications_slo_param_5: 14.24
   }
+  Escalates to "@slack-frontend_1_6-oncall"
 
 "frontend_1_6_notifications_slo_2":
   Guarantees 96.6% over 7d window as measured by "notifications_slo" with: {
@@ -73,6 +75,7 @@
     gateway_slo_param_6: 84.06,
     req_1_field_0: "ikhgbzcgvxnqigr"
   }
+  Escalates to "@slack-frontend_1_6-oncall", "@pagerduty-frontend_1_6"
 
 "frontend_1_6_gateway_slo_3":
   Guarantees 96.44% over 30d window as measured by "gateway_slo" with: {
@@ -107,6 +110,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "syqbvx"
   }
+  Escalates to "@slack-frontend_1_6-oncall"
 
 "frontend_1_6_recommendations_slo_0":
   Guarantees 96.46% over 90d window as measured by "recommendations_slo" with: {
@@ -127,3 +131,4 @@
     catalog_slo_param_4: 31.29,
     catalog_slo_param_5: 0.09
   }
+  Escalates to "@slack-frontend_1_6-oncall"

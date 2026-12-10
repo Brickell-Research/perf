@@ -7,6 +7,7 @@
     billing_slo_param_4: 43.0,
     billing_slo_param_5: 95.4
   }
+  Escalates to "@slack-backend_6_5-oncall"
 
 "backend_6_5_billing_slo_1":
   Guarantees 97.36% over 7d window as measured by "billing_slo" with: {
@@ -51,6 +52,7 @@
     gateway_slo_param_6: 47.39,
     req_1_field_0: "kawhvqcrfzj"
   }
+  Escalates to "@slack-backend_6_5-oncall", "@pagerduty-backend_6_5"
 
 "backend_6_5_gateway_slo_2":
   Guarantees 98.59% over 90d window as measured by "gateway_slo" with: {
@@ -99,6 +101,7 @@
     req_0_field_1: false,
     req_0_field_2: 82.02
   }
+  Escalates to "@slack-backend_14_5-oncall"
 
 "backend_14_5_messaging_slo_2":
   Guarantees 97.36% over 90d window as measured by "messaging_slo" with: {
@@ -123,6 +126,7 @@
     req_0_field_1: true,
     req_0_field_2: 99.65
   }
+  Escalates to "@slack-backend_14_5-oncall"
 
 "backend_14_5_messaging_slo_4":
   Guarantees 97.78% over 30d window as measured by "messaging_slo" with: {
@@ -185,6 +189,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 976
   }
+  Escalates to "@slack-backend_22_5-oncall"
 
 "backend_22_5_recommendations_slo_0":
   Guarantees 98.37% over 90d window as measured by "recommendations_slo" with: {
@@ -225,6 +230,7 @@
     billing_slo_param_4: 30.69,
     billing_slo_param_5: 57.76
   }
+  Escalates to "@slack-backend_22_5-oncall"
 
 "backend_22_5_billing_slo_1":
   Guarantees 95.29% over 90d window as measured by "billing_slo" with: {
@@ -255,6 +261,7 @@
     billing_slo_param_4: 44.47,
     billing_slo_param_5: 51.14
   }
+  Escalates to "@slack-backend_22_5-oncall", "@pagerduty-backend_22_5"
 
 "backend_22_5_auth_slo_0":
   Guarantees 96.47% over 30d window as measured by "auth_slo" with: {

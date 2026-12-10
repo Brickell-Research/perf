@@ -106,6 +106,7 @@
     logging_slo_param_9: "draft",
     logging_slo_param_10: { key_0: true, key_1: false, key_2: true }
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_logging_slo_7":
   Guarantees 99.46% over 90d window as measured by "logging_slo" with: {
@@ -204,6 +205,7 @@
     logging_slo_param_9: "inactive",
     logging_slo_param_10: { key_0: false, key_1: false }
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_logging_slo_13":
   Guarantees 96.37% over 30d window as measured by "logging_slo" with: {
@@ -223,6 +225,7 @@
     logging_slo_param_9: "draft",
     logging_slo_param_10: { key_0: true, key_1: true, key_2: false }
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_logging_slo_14":
   Guarantees 97.63% over 7d window as measured by "logging_slo" with: {
@@ -238,3 +241,4 @@
     logging_slo_param_9: "draft",
     logging_slo_param_10: { key_0: true, key_1: false }
   }
+  Escalates to "@slack-reliability-oncall"

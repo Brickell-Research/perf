@@ -87,6 +87,7 @@
     req_0_field_0: "xnlcunquvqg",
     req_0_field_1: "eicaaudqozoat"
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_orders_slo_5":
   Guarantees 98.58% over 30d window as measured by "orders_slo" with: {
@@ -105,6 +106,7 @@
     req_0_field_0: "ifsyg",
     req_0_field_1: "fcsqmvlyxgfv"
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_orders_slo_6":
   Guarantees 98.76% over 30d window as measured by "orders_slo" with: {
@@ -154,6 +156,7 @@
     inventory_slo_param_7: { key_0: true, key_1: false },
     inventory_slo_param_8: 61
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_inventory_slo_1":
   Guarantees 99.49% over 7d window as measured by "inventory_slo" with: {
@@ -193,6 +196,7 @@
     inventory_slo_param_7: { key_0: false, key_1: true },
     inventory_slo_param_8: 9
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_inventory_slo_4":
   Guarantees 98.11% over 90d window as measured by "inventory_slo" with: {
@@ -206,6 +210,7 @@
     inventory_slo_param_7: { key_0: true, key_1: false, key_2: true },
     inventory_slo_param_8: 61
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_inventory_slo_5":
   Guarantees 99.97% over 7d window as measured by "inventory_slo" with: {
@@ -271,6 +276,7 @@
     shipping_slo_param_7: false,
     shipping_slo_param_8: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_shipping_slo_2":
   Guarantees 96.16% over 90d window as measured by "shipping_slo" with: {
@@ -323,6 +329,7 @@
     shipping_slo_param_7: false,
     shipping_slo_param_8: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_shipping_slo_6":
   Guarantees 98.4% over 90d window as measured by "shipping_slo" with: {
@@ -336,6 +343,7 @@
     shipping_slo_param_7: true,
     shipping_slo_param_8: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_shipping_slo_7":
   Guarantees 95.65% over 30d window as measured by "shipping_slo" with: {

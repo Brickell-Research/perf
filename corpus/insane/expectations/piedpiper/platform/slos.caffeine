@@ -39,6 +39,7 @@
     feature_flags_slo_param_8: "staging",
     req_4_field_0: 49.04
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_feature_flags_slo_3":
   Guarantees 95.4% over 7d window as measured by "feature_flags_slo" with: {
@@ -67,6 +68,7 @@
     feature_flags_slo_param_8: "qa",
     req_4_field_0: 1.09
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_5":
   Guarantees 97.32% over 7d window as measured by "feature_flags_slo" with: {
@@ -109,6 +111,7 @@
     feature_flags_slo_param_8: "staging",
     req_4_field_0: 3.26
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_8":
   Guarantees 96.33% over 90d window as measured by "feature_flags_slo" with: {
@@ -165,6 +168,7 @@
     feature_flags_slo_param_8: "staging",
     req_4_field_0: 97.78
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_feature_flags_slo_12":
   Guarantees 98.15% over 90d window as measured by "feature_flags_slo" with: {
@@ -179,6 +183,7 @@
     feature_flags_slo_param_8: "perf",
     req_4_field_0: 34.34
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_feature_flags_slo_13":
   Guarantees 97.11% over 7d window as measured by "feature_flags_slo" with: {

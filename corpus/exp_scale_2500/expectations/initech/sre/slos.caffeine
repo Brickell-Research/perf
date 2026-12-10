@@ -5,6 +5,7 @@
     orders_slo_param_2: 121,
     orders_slo_param_3: "xwvegwgkwiyyx"
   }
+  Escalates to "@slack-sre_2_11-oncall", "@pagerduty-sre_2_11"
 
 "sre_2_11_checkout_slo_0":
   Guarantees 97.03% over 30d window as measured by "checkout_slo" with: {
@@ -24,6 +25,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 4916
   }
+  Escalates to "@slack-sre_2_11-oncall"
 
 "sre_2_11_auth_slo_0":
   Guarantees 95.78% over 90d window as measured by "auth_slo" with: {
@@ -81,6 +83,7 @@
     analytics_slo_param_4: 30.08,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-sre_10_11-oncall"
 
 "sre_10_11_analytics_slo_3":
   Guarantees 96.97% over 30d window as measured by "analytics_slo" with: {
@@ -134,3 +137,4 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "tvwrkzhyc"
   }
+  Escalates to "@slack-sre_10_11-oncall", "@pagerduty-sre_10_11"

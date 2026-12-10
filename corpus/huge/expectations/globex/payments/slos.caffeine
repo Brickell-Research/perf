@@ -29,6 +29,7 @@
     monitoring_slo_param_10: "staging",
     monitoring_slo_param_11: 91
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_monitoring_slo_2":
   Guarantees 96.32% over 90d window as measured by "monitoring_slo" with: {
@@ -45,6 +46,7 @@
     monitoring_slo_param_10: "canary",
     monitoring_slo_param_11: 96
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_monitoring_slo_3":
   Guarantees 99.72% over 7d window as measured by "monitoring_slo" with: {
@@ -61,6 +63,7 @@
     monitoring_slo_param_10: "canary",
     monitoring_slo_param_11: 86
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_monitoring_slo_4":
   Guarantees 97.4% over 90d window as measured by "monitoring_slo" with: {
@@ -125,6 +128,7 @@
     monitoring_slo_param_10: "canary",
     monitoring_slo_param_11: 86
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_logging_slo_0":
   Guarantees 95.34% over 90d window as measured by "logging_slo" with: {
@@ -202,6 +206,7 @@
     logging_slo_param_5: 62.47,
     logging_slo_param_6: 89.03
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_logging_slo_7":
   Guarantees 96.85% over 7d window as measured by "logging_slo" with: {
@@ -255,6 +260,7 @@
     cache_slo_param_8: 56.43,
     cache_slo_param_9: "development"
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_cache_slo_3":
   Guarantees 96.69% over 90d window as measured by "cache_slo" with: {
@@ -297,6 +303,7 @@
     cache_slo_param_8: 27.3,
     cache_slo_param_9: "demo"
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_cache_slo_6":
   Guarantees 95.26% over 7d window as measured by "cache_slo" with: {
@@ -325,3 +332,4 @@
     cache_slo_param_8: 49.56,
     cache_slo_param_9: "demo"
   }
+  Escalates to "@slack-payments-oncall"

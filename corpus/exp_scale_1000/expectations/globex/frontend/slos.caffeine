@@ -69,6 +69,7 @@
     analytics_slo_param_4: 85.54,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-frontend_1_6-oncall", "@pagerduty-frontend_1_6"
 
 "frontend_1_6_analytics_slo_2":
   Guarantees 95.01% over 7d window as measured by "analytics_slo" with: {

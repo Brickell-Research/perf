@@ -57,6 +57,7 @@
     auth_slo_param_6: true,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_auth_slo_5":
   Guarantees 96.62% over 7d window as measured by "auth_slo" with: {
@@ -105,6 +106,7 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_auth_slo_9":
   Guarantees 97.4% over 90d window as measured by "auth_slo" with: {
@@ -129,6 +131,7 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_auth_slo_11":
   Guarantees 96.66% over 90d window as measured by "auth_slo" with: {
@@ -177,6 +180,7 @@
     auth_slo_param_6: true,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_auth_slo_15":
   Guarantees 97.83% over 30d window as measured by "auth_slo" with: {
@@ -201,6 +205,7 @@
     auth_slo_param_6: true,
     auth_slo_param_7: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_auth_slo_17":
   Guarantees 97.41% over 30d window as measured by "auth_slo" with: {
@@ -261,6 +266,7 @@
     auth_slo_param_6: true,
     auth_slo_param_7: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_auth_slo_22":
   Guarantees 97.68% over 30d window as measured by "auth_slo" with: {
@@ -273,6 +279,7 @@
     auth_slo_param_6: true,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_auth_slo_23":
   Guarantees 99.69% over 30d window as measured by "auth_slo" with: {
@@ -297,3 +304,4 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
+  Escalates to "@slack-payments-oncall"

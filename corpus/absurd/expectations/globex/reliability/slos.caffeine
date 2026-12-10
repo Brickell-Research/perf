@@ -53,6 +53,7 @@
     load_balancer_slo_param_8: 91.9,
     load_balancer_slo_param_9: 73.65
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_load_balancer_slo_4":
   Guarantees 97.15% over 30d window as measured by "load_balancer_slo" with: {
@@ -221,6 +222,7 @@
     load_balancer_slo_param_8: 87.12,
     load_balancer_slo_param_9: 13.58
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_load_balancer_slo_16":
   Guarantees 95.43% over 7d window as measured by "load_balancer_slo" with: {
@@ -277,6 +279,7 @@
     load_balancer_slo_param_8: 83.4,
     load_balancer_slo_param_9: 33.61
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_load_balancer_slo_20":
   Guarantees 99.12% over 90d window as measured by "load_balancer_slo" with: {
@@ -291,6 +294,7 @@
     load_balancer_slo_param_8: 26.54,
     load_balancer_slo_param_9: 83.38
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_load_balancer_slo_21":
   Guarantees 98.67% over 90d window as measured by "load_balancer_slo" with: {
@@ -305,6 +309,7 @@
     load_balancer_slo_param_8: 43.91,
     load_balancer_slo_param_9: 47.83
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_load_balancer_slo_22":
   Guarantees 97.34% over 30d window as measured by "load_balancer_slo" with: {

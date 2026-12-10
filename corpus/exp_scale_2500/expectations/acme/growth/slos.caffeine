@@ -6,6 +6,7 @@
     auth_slo_param_3: { key_0: 7891 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-growth_0_2-oncall"
 
 "growth_0_2_auth_slo_1":
   Guarantees 95.61% over 90d window as measured by "auth_slo" with: {
@@ -24,6 +25,7 @@
     auth_slo_param_3: { key_0: 6875 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-growth_0_2-oncall"
 
 "growth_0_2_auth_slo_3":
   Guarantees 98.58% over 90d window as measured by "auth_slo" with: {
@@ -33,6 +35,7 @@
     auth_slo_param_3: { key_0: 2534 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-growth_0_2-oncall", "@pagerduty-growth_0_2"
 
 "growth_0_2_auth_slo_4":
   Guarantees 98.5% over 30d window as measured by "auth_slo" with: {
@@ -42,6 +45,7 @@
     auth_slo_param_3: { key_0: 4691, key_1: 1459, key_2: 6654 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-growth_0_2-oncall", "@pagerduty-growth_0_2"
 
 "growth_0_2_scheduler_slo_0":
   Guarantees 97.08% over 7d window as measured by "scheduler_slo" with: {
@@ -64,6 +68,7 @@
     req_0_field_1: false,
     req_0_field_2: 15.08
   }
+  Escalates to "@slack-growth_0_2-oncall"
 
 "growth_0_2_orders_slo_0":
   Guarantees 95.21% over 90d window as measured by "orders_slo" with: {
@@ -80,6 +85,7 @@
     orders_slo_param_2: 321,
     orders_slo_param_3: "hfoepo"
   }
+  Escalates to "@slack-growth_0_2-oncall"
 
 "growth_0_2_orders_slo_2":
   Guarantees 95.04% over 30d window as measured by "orders_slo" with: {
@@ -244,6 +250,7 @@
     req_0_field_1: true,
     req_0_field_2: 43.11
   }
+  Escalates to "@slack-growth_8_2-oncall", "@pagerduty-growth_8_2"
 
 "growth_8_2_messaging_slo_2":
   Guarantees 98.6% over 90d window as measured by "messaging_slo" with: {
@@ -256,6 +263,7 @@
     req_0_field_1: true,
     req_0_field_2: 27.5
   }
+  Escalates to "@slack-growth_8_2-oncall", "@pagerduty-growth_8_2"
 
 "growth_8_2_billing_slo_0":
   Guarantees 99.83% over 30d window as measured by "billing_slo" with: {
@@ -266,6 +274,7 @@
     billing_slo_param_4: 38.47,
     billing_slo_param_5: 13.22
   }
+  Escalates to "@slack-growth_8_2-oncall", "@pagerduty-growth_8_2"
 
 "growth_8_2_billing_slo_1":
   Guarantees 96.07% over 90d window as measured by "billing_slo" with: {
@@ -296,6 +305,7 @@
     billing_slo_param_4: 58.89,
     billing_slo_param_5: 2.58
   }
+  Escalates to "@slack-growth_8_2-oncall"
 
 "growth_8_2_billing_slo_4":
   Guarantees 98.61% over 7d window as measured by "billing_slo" with: {

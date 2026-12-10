@@ -10,6 +10,7 @@
     ab_testing_slo_param_7: 80.12,
     ab_testing_slo_param_8: 60.49
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_ab_testing_slo_1":
   Guarantees 96.74% over 90d window as measured by "ab_testing_slo" with: {
@@ -62,6 +63,7 @@
     ab_testing_slo_param_7: 94.27,
     ab_testing_slo_param_8: 47.65
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_ab_testing_slo_5":
   Guarantees 98.71% over 30d window as measured by "ab_testing_slo" with: {
@@ -140,6 +142,7 @@
     ab_testing_slo_param_7: 94.51,
     ab_testing_slo_param_8: 54.32
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_ab_testing_slo_11":
   Guarantees 99.87% over 90d window as measured by "ab_testing_slo" with: {
@@ -153,6 +156,7 @@
     ab_testing_slo_param_7: 94.5,
     ab_testing_slo_param_8: 53.41
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_ab_testing_slo_12":
   Guarantees 95.35% over 90d window as measured by "ab_testing_slo" with: {
@@ -179,6 +183,7 @@
     ab_testing_slo_param_7: 87.45,
     ab_testing_slo_param_8: 48.13
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_ab_testing_slo_14":
   Guarantees 95.34% over 7d window as measured by "ab_testing_slo" with: {
@@ -322,3 +327,4 @@
     ab_testing_slo_param_7: 3.18,
     ab_testing_slo_param_8: 53.14
   }
+  Escalates to "@slack-payments-oncall"

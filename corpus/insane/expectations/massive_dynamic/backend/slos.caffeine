@@ -205,6 +205,7 @@
     req_2_field_0: false,
     req_2_field_1: "lvxfkjixedcm"
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_data_warehouse_slo_13":
   Guarantees 96.56% over 7d window as measured by "data_warehouse_slo" with: {
@@ -237,3 +238,4 @@
     req_2_field_0: false,
     req_2_field_1: "ssfkl"
   }
+  Escalates to "@slack-backend-oncall"

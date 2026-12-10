@@ -84,6 +84,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 5695
   }
+  Escalates to "@slack-platform_2_0-oncall", "@pagerduty-platform_2_0"
 
 "platform_2_0_payments_slo_2":
   Guarantees 96.89% over 90d window as measured by "payments_slo" with: {

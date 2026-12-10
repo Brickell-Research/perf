@@ -17,6 +17,7 @@
     analytics_slo_param_4: 0.74,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-security_2_8-oncall"
 
 "security_2_8_analytics_slo_2":
   Guarantees 95.44% over 30d window as measured by "analytics_slo" with: {
@@ -63,6 +64,7 @@
     orders_slo_param_2: 117,
     orders_slo_param_3: "enfbhnttlziuqbt"
   }
+  Escalates to "@slack-security_2_8-oncall", "@pagerduty-security_2_8"
 
 "security_2_8_orders_slo_2":
   Guarantees 99.73% over 90d window as measured by "orders_slo" with: {
@@ -87,3 +89,4 @@
     orders_slo_param_2: 429,
     orders_slo_param_3: "cukzhqviadx"
   }
+  Escalates to "@slack-security_2_8-oncall"

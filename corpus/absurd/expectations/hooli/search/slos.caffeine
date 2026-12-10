@@ -27,6 +27,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-search-oncall"
 
 "search_ml_inference_slo_2":
   Guarantees 97.71% over 7d window as measured by "ml_inference_slo" with: {
@@ -57,6 +58,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_ml_inference_slo_4":
   Guarantees 95.33% over 90d window as measured by "ml_inference_slo" with: {
@@ -132,6 +134,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_ml_inference_slo_9":
   Guarantees 98.1% over 30d window as measured by "ml_inference_slo" with: {
@@ -177,6 +180,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-search-oncall"
 
 "search_ml_inference_slo_12":
   Guarantees 96.23% over 90d window as measured by "ml_inference_slo" with: {
@@ -192,6 +196,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-search-oncall"
 
 "search_ml_inference_slo_13":
   Guarantees 96.36% over 90d window as measured by "ml_inference_slo" with: {
@@ -222,6 +227,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_ml_inference_slo_15":
   Guarantees 96.72% over 90d window as measured by "ml_inference_slo" with: {
@@ -237,6 +243,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_ml_inference_slo_16":
   Guarantees 97.72% over 90d window as measured by "ml_inference_slo" with: {
@@ -252,6 +259,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-search-oncall", "@pagerduty-search"
 
 "search_ml_inference_slo_17":
   Guarantees 99.09% over 90d window as measured by "ml_inference_slo" with: {
@@ -297,6 +305,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-search-oncall"
 
 "search_ml_inference_slo_20":
   Guarantees 99.14% over 30d window as measured by "ml_inference_slo" with: {
@@ -342,6 +351,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-search-oncall"
 
 "search_ml_inference_slo_23":
   Guarantees 95.4% over 7d window as measured by "ml_inference_slo" with: {

@@ -37,6 +37,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 52.8
   }
+  Escalates to "@slack-growth_6_2-oncall", "@pagerduty-growth_6_2"
 
 "growth_6_2_recommendations_slo_4":
   Guarantees 96.61% over 7d window as measured by "recommendations_slo" with: {
@@ -67,6 +68,7 @@
     cart_slo_param_4: 21.04,
     cart_slo_param_5: 220
   }
+  Escalates to "@slack-growth_6_2-oncall"
 
 "growth_6_2_cart_slo_2":
   Guarantees 99.68% over 30d window as measured by "cart_slo" with: {
@@ -97,6 +99,7 @@
     cart_slo_param_4: 39.53,
     cart_slo_param_5: 23
   }
+  Escalates to "@slack-growth_6_2-oncall"
 
 "growth_6_2_monitoring_slo_0":
   Guarantees 99.48% over 7d window as measured by "monitoring_slo" with: {
@@ -141,6 +144,7 @@
     monitoring_slo_param_5: 38.43,
     monitoring_slo_param_6: 50.05
   }
+  Escalates to "@slack-growth_6_2-oncall"
 
 "growth_6_2_monitoring_slo_4":
   Guarantees 97.02% over 30d window as measured by "monitoring_slo" with: {
@@ -152,6 +156,7 @@
     monitoring_slo_param_5: 20.83,
     monitoring_slo_param_6: 53.88
   }
+  Escalates to "@slack-growth_6_2-oncall"
 
 "growth_6_2_users_slo_0":
   Guarantees 97.53% over 7d window as measured by "users_slo" with: {

@@ -141,6 +141,7 @@
     firewall_slo_param_10: 2146,
     firewall_slo_param_11: 87.56
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_firewall_slo_2":
   Guarantees 98.69% over 90d window as measured by "firewall_slo" with: {
@@ -237,6 +238,7 @@
     firewall_slo_param_10: 4848,
     firewall_slo_param_11: 66.89
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_intrusion_detection_slo_0":
   Guarantees 99.48% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -257,6 +259,7 @@
     intrusion_detection_slo_param_4: 527,
     intrusion_detection_slo_param_5: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_intrusion_detection_slo_2":
   Guarantees 96.54% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -267,6 +270,7 @@
     intrusion_detection_slo_param_4: 7109,
     intrusion_detection_slo_param_5: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_intrusion_detection_slo_3":
   Guarantees 95.51% over 30d window as measured by "intrusion_detection_slo" with: {
@@ -307,6 +311,7 @@
     intrusion_detection_slo_param_4: 4489,
     intrusion_detection_slo_param_5: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_intrusion_detection_slo_7":
   Guarantees 96.96% over 30d window as measured by "intrusion_detection_slo" with: {
@@ -317,3 +322,4 @@
     intrusion_detection_slo_param_4: 1682,
     intrusion_detection_slo_param_5: false
   }
+  Escalates to "@slack-platform-oncall"

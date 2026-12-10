@@ -21,6 +21,7 @@
     media_processor_slo_param_6: { key_0: true, key_1: false, key_2: false },
     media_processor_slo_param_7: 80.34
   }
+  Escalates to "@slack-backend-oncall"
 
 "backend_media_processor_slo_2":
   Guarantees 98.73% over 7d window as measured by "media_processor_slo" with: {
@@ -45,6 +46,7 @@
     media_processor_slo_param_6: { key_0: false, key_1: false },
     media_processor_slo_param_7: 70.61
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_media_processor_slo_4":
   Guarantees 95.77% over 7d window as measured by "media_processor_slo" with: {
@@ -93,6 +95,7 @@
     media_processor_slo_param_6: { key_0: false, key_1: true },
     media_processor_slo_param_7: 65.15
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_media_processor_slo_8":
   Guarantees 98.16% over 90d window as measured by "media_processor_slo" with: {
@@ -105,6 +108,7 @@
     media_processor_slo_param_6: { key_0: false, key_1: true, key_2: true },
     media_processor_slo_param_7: 95.64
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_media_processor_slo_9":
   Guarantees 98.3% over 30d window as measured by "media_processor_slo" with: {
@@ -141,6 +145,7 @@
     media_processor_slo_param_6: { key_0: false, key_1: true },
     media_processor_slo_param_7: 67.52
   }
+  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
 
 "backend_media_processor_slo_12":
   Guarantees 99.49% over 30d window as measured by "media_processor_slo" with: {
@@ -177,3 +182,4 @@
     media_processor_slo_param_6: { key_0: true, key_1: false },
     media_processor_slo_param_7: 69.28
   }
+  Escalates to "@slack-backend-oncall"

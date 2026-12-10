@@ -17,6 +17,7 @@
     billing_slo_param_4: 30.53,
     billing_slo_param_5: 95.8
   }
+  Escalates to "@slack-devops_2_10-oncall", "@pagerduty-devops_2_10"
 
 "devops_2_10_billing_slo_2":
   Guarantees 95.58% over 90d window as measured by "billing_slo" with: {

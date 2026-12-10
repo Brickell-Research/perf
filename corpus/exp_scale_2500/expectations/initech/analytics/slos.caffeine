@@ -44,6 +44,7 @@
     catalog_slo_param_4: 62.27,
     catalog_slo_param_5: 24.6
   }
+  Escalates to "@slack-analytics_2_17-oncall"
 
 "analytics_2_17_catalog_slo_2":
   Guarantees 97.77% over 30d window as measured by "catalog_slo" with: {
@@ -54,6 +55,7 @@
     catalog_slo_param_4: 82.03,
     catalog_slo_param_5: 99.92
   }
+  Escalates to "@slack-analytics_2_17-oncall", "@pagerduty-analytics_2_17"
 
 "analytics_2_17_catalog_slo_3":
   Guarantees 95.75% over 90d window as measured by "catalog_slo" with: {
@@ -74,6 +76,7 @@
     catalog_slo_param_4: 77.12,
     catalog_slo_param_5: 57.29
   }
+  Escalates to "@slack-analytics_10_17-oncall", "@pagerduty-analytics_10_17"
 
 "analytics_10_17_catalog_slo_1":
   Guarantees 96.17% over 7d window as measured by "catalog_slo" with: {
@@ -114,6 +117,7 @@
     catalog_slo_param_4: 48.94,
     catalog_slo_param_5: 40.03
   }
+  Escalates to "@slack-analytics_10_17-oncall"
 
 "analytics_10_17_checkout_slo_0":
   Guarantees 98.69% over 7d window as measured by "checkout_slo" with: {
@@ -123,6 +127,7 @@
     checkout_slo_param_3: 60.21,
     req_2_field_0: "frjokoyyprkd"
   }
+  Escalates to "@slack-analytics_10_17-oncall", "@pagerduty-analytics_10_17"
 
 "analytics_10_17_billing_slo_0":
   Guarantees 99.51% over 30d window as measured by "billing_slo" with: {
@@ -133,6 +138,7 @@
     billing_slo_param_4: 40.28,
     billing_slo_param_5: 84.04
   }
+  Escalates to "@slack-analytics_10_17-oncall", "@pagerduty-analytics_10_17"
 
 "analytics_10_17_billing_slo_1":
   Guarantees 98.35% over 90d window as measured by "billing_slo" with: {
@@ -173,6 +179,7 @@
     billing_slo_param_4: 37.08,
     billing_slo_param_5: 92.98
   }
+  Escalates to "@slack-analytics_10_17-oncall"
 
 "analytics_10_17_logging_slo_0":
   Guarantees 98.55% over 7d window as measured by "logging_slo" with: {
@@ -203,6 +210,7 @@
     req_0_field_1: false,
     req_0_field_2: 18.35
   }
+  Escalates to "@slack-analytics_10_17-oncall"
 
 "analytics_10_17_logging_slo_2":
   Guarantees 99.48% over 30d window as measured by "logging_slo" with: {
@@ -218,3 +226,4 @@
     req_0_field_1: true,
     req_0_field_2: 0.69
   }
+  Escalates to "@slack-analytics_10_17-oncall"

@@ -8,6 +8,7 @@
     monitoring_slo_param_5: 57.95,
     monitoring_slo_param_6: 31.11
   }
+  Escalates to "@slack-sre_0_11-oncall"
 
 "sre_0_11_analytics_slo_0":
   Guarantees 95.91% over 90d window as measured by "analytics_slo" with: {
@@ -28,6 +29,7 @@
     analytics_slo_param_4: 61.69,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-sre_0_11-oncall"
 
 "sre_0_11_notifications_slo_0":
   Guarantees 99.08% over 7d window as measured by "notifications_slo" with: {

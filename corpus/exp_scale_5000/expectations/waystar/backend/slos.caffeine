@@ -37,6 +37,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "voncrqkuhntrqw"
   }
+  Escalates to "@slack-backend_5_5-oncall", "@pagerduty-backend_5_5"
 
 "backend_5_5_search_slo_2":
   Guarantees 96.82% over 30d window as measured by "search_slo" with: {
@@ -69,6 +70,7 @@
     req_0_field_1: true,
     req_0_field_2: 4.99
   }
+  Escalates to "@slack-backend_5_5-oncall"
 
 "backend_5_5_messaging_slo_1":
   Guarantees 97.2% over 7d window as measured by "messaging_slo" with: {
@@ -81,6 +83,7 @@
     req_0_field_1: false,
     req_0_field_2: 24.29
   }
+  Escalates to "@slack-backend_5_5-oncall", "@pagerduty-backend_5_5"
 
 "backend_5_5_messaging_slo_2":
   Guarantees 95.55% over 7d window as measured by "messaging_slo" with: {
@@ -103,6 +106,7 @@
     notifications_slo_param_4: 11.08,
     notifications_slo_param_5: 68.03
   }
+  Escalates to "@slack-backend_13_5-oncall"
 
 "backend_13_5_payments_slo_0":
   Guarantees 98.86% over 30d window as measured by "payments_slo" with: {
@@ -113,6 +117,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 6463
   }
+  Escalates to "@slack-backend_13_5-oncall", "@pagerduty-backend_13_5"
 
 "backend_13_5_payments_slo_1":
   Guarantees 98.82% over 7d window as measured by "payments_slo" with: {
@@ -162,6 +167,7 @@
     inventory_slo_param_7: 37.14,
     req_1_field_0: "hyyikgtfv"
   }
+  Escalates to "@slack-backend_21_5-oncall", "@pagerduty-backend_21_5"
 
 "backend_21_5_inventory_slo_3":
   Guarantees 98.47% over 30d window as measured by "inventory_slo" with: {

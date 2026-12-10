@@ -17,6 +17,7 @@
     catalog_slo_param_4: 83.99,
     catalog_slo_param_5: 64.95
   }
+  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
 
 "frontend_0_6_catalog_slo_2":
   Guarantees 95.71% over 30d window as measured by "catalog_slo" with: {
@@ -53,6 +54,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "ldqonu"
   }
+  Escalates to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_checkout_slo_0":
   Guarantees 97.13% over 30d window as measured by "checkout_slo" with: {

@@ -27,6 +27,7 @@
     billing_slo_param_4: 35.47,
     billing_slo_param_5: 97.23
   }
+  Escalates to "@slack-networking_5_19-oncall"
 
 "networking_5_19_billing_slo_3":
   Guarantees 99.96% over 30d window as measured by "billing_slo" with: {
@@ -130,6 +131,7 @@
     checkout_slo_param_3: 51.72,
     req_2_field_0: "teoomzmbjkcc"
   }
+  Escalates to "@slack-networking_13_19-oncall"
 
 "networking_13_19_checkout_slo_3":
   Guarantees 99.74% over 7d window as measured by "checkout_slo" with: {
@@ -148,6 +150,7 @@
     auth_slo_param_3: { key_0: 3769, key_1: 1213 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-networking_13_19-oncall"
 
 "networking_13_19_auth_slo_1":
   Guarantees 95.89% over 30d window as measured by "auth_slo" with: {
@@ -210,6 +213,7 @@
     monitoring_slo_param_5: 50.24,
     monitoring_slo_param_6: 44.61
   }
+  Escalates to "@slack-networking_13_19-oncall", "@pagerduty-networking_13_19"
 
 "networking_13_19_monitoring_slo_4":
   Guarantees 97.91% over 7d window as measured by "monitoring_slo" with: {
@@ -231,6 +235,7 @@
     catalog_slo_param_4: 34.42,
     catalog_slo_param_5: 98.83
   }
+  Escalates to "@slack-networking_13_19-oncall"
 
 "networking_13_19_billing_slo_0":
   Guarantees 99.89% over 30d window as measured by "billing_slo" with: {
@@ -241,6 +246,7 @@
     billing_slo_param_4: 59.92,
     billing_slo_param_5: 90.17
   }
+  Escalates to "@slack-networking_13_19-oncall"
 
 "networking_13_19_billing_slo_1":
   Guarantees 97.11% over 7d window as measured by "billing_slo" with: {
@@ -251,6 +257,7 @@
     billing_slo_param_4: 46.96,
     billing_slo_param_5: 3.47
   }
+  Escalates to "@slack-networking_13_19-oncall"
 
 "networking_21_19_recommendations_slo_0":
   Guarantees 99.13% over 30d window as measured by "recommendations_slo" with: {
@@ -295,6 +302,7 @@
     notifications_slo_param_4: 24.83,
     notifications_slo_param_5: 10.4
   }
+  Escalates to "@slack-networking_21_19-oncall"
 
 "networking_21_19_notifications_slo_1":
   Guarantees 98.83% over 90d window as measured by "notifications_slo" with: {
@@ -315,6 +323,7 @@
     notifications_slo_param_4: 73.93,
     notifications_slo_param_5: 4.28
   }
+  Escalates to "@slack-networking_21_19-oncall"
 
 "networking_21_19_notifications_slo_3":
   Guarantees 97.01% over 30d window as measured by "notifications_slo" with: {
@@ -361,6 +370,7 @@
     auth_slo_param_3: { key_0: 6952 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-networking_21_19-oncall", "@pagerduty-networking_21_19"
 
 "networking_21_19_auth_slo_4":
   Guarantees 96.62% over 30d window as measured by "auth_slo" with: {
@@ -370,6 +380,7 @@
     auth_slo_param_3: { key_0: 1675, key_1: 4279 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-networking_21_19-oncall"
 
 "networking_21_19_users_slo_0":
   Guarantees 97.81% over 90d window as measured by "users_slo" with: {
@@ -388,6 +399,7 @@
     users_slo_param_3: ["xsfyg", "fmekhb", "wcpzqadyc"],
     users_slo_param_4: 97.1
   }
+  Escalates to "@slack-networking_21_19-oncall"
 
 "networking_21_19_users_slo_2":
   Guarantees 98.62% over 90d window as measured by "users_slo" with: {
@@ -397,6 +409,7 @@
     users_slo_param_3: ["uxilbyrregqsakx", "rhrrrfsejmyfocl"],
     users_slo_param_4: 87.99
   }
+  Escalates to "@slack-networking_21_19-oncall", "@pagerduty-networking_21_19"
 
 "networking_21_19_users_slo_3":
   Guarantees 99.27% over 90d window as measured by "users_slo" with: {

@@ -36,6 +36,7 @@
     req_3_field_1: 8673,
     req_3_field_2: 5942
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_billing_slo_3":
   Guarantees 97.17% over 90d window as measured by "billing_slo" with: {
@@ -75,6 +76,7 @@
     req_3_field_1: 2786,
     req_3_field_2: 3351
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_billing_slo_6":
   Guarantees 98.97% over 90d window as measured by "billing_slo" with: {
@@ -88,6 +90,7 @@
     req_3_field_1: 7936,
     req_3_field_2: 7058
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_billing_slo_7":
   Guarantees 97.21% over 90d window as measured by "billing_slo" with: {
@@ -101,6 +104,7 @@
     req_3_field_1: 4964,
     req_3_field_2: 7363
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_users_slo_0":
   Guarantees 95.88% over 7d window as measured by "users_slo" with: {
@@ -161,6 +165,7 @@
     users_slo_param_9: 1900,
     users_slo_param_10: { key_0: false }
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_users_slo_4":
   Guarantees 99.8% over 7d window as measured by "users_slo" with: {
@@ -191,6 +196,7 @@
     users_slo_param_9: 2152,
     users_slo_param_10: { key_0: true, key_1: true, key_2: true }
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_users_slo_6":
   Guarantees 99.29% over 7d window as measured by "users_slo" with: {
@@ -266,6 +272,7 @@
     profiles_slo_param_9: "active",
     profiles_slo_param_10: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_profiles_slo_3":
   Guarantees 98.26% over 7d window as measured by "profiles_slo" with: {
@@ -281,6 +288,7 @@
     profiles_slo_param_9: "active",
     profiles_slo_param_10: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_profiles_slo_4":
   Guarantees 96.68% over 7d window as measured by "profiles_slo" with: {
@@ -296,6 +304,7 @@
     profiles_slo_param_9: "active",
     profiles_slo_param_10: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_profiles_slo_5":
   Guarantees 95.02% over 7d window as measured by "profiles_slo" with: {
@@ -326,6 +335,7 @@
     profiles_slo_param_9: "active",
     profiles_slo_param_10: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_profiles_slo_7":
   Guarantees 97.29% over 7d window as measured by "profiles_slo" with: {

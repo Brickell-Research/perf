@@ -7,6 +7,7 @@
     catalog_slo_param_4: 82.98,
     catalog_slo_param_5: 21.68
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_catalog_slo_1":
   Guarantees 96.82% over 90d window as measured by "catalog_slo" with: {
@@ -27,6 +28,7 @@
     catalog_slo_param_4: 81.83,
     catalog_slo_param_5: 90.37
   }
+  Escalates to "@slack-security_0_8-oncall"
 
 "security_0_8_catalog_slo_3":
   Guarantees 99.52% over 90d window as measured by "catalog_slo" with: {
@@ -37,6 +39,7 @@
     catalog_slo_param_4: 69.78,
     catalog_slo_param_5: 49.18
   }
+  Escalates to "@slack-security_0_8-oncall"
 
 "security_0_8_catalog_slo_4":
   Guarantees 97.25% over 90d window as measured by "catalog_slo" with: {
@@ -80,6 +83,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "enumflhnyczgyv"
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_profiles_slo_3":
   Guarantees 98.86% over 30d window as measured by "profiles_slo" with: {
@@ -132,6 +136,7 @@
     req_0_field_1: true,
     req_0_field_2: 68.75
   }
+  Escalates to "@slack-security_0_8-oncall"
 
 "security_0_8_logging_slo_2":
   Guarantees 96.84% over 7d window as measured by "logging_slo" with: {
@@ -173,6 +178,7 @@
     monitoring_slo_param_5: 64.88,
     monitoring_slo_param_6: 49.92
   }
+  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
 
 "security_0_8_monitoring_slo_1":
   Guarantees 96.77% over 90d window as measured by "monitoring_slo" with: {

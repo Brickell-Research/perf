@@ -18,6 +18,7 @@
     req_0_field_1: true,
     req_0_field_2: 57.95
   }
+  Escalates to "@slack-frontend_6_6-oncall", "@pagerduty-frontend_6_6"
 
 "frontend_6_6_messaging_slo_1":
   Guarantees 96.81% over 90d window as measured by "messaging_slo" with: {
@@ -38,6 +39,7 @@
     orders_slo_param_2: 192,
     orders_slo_param_3: "udklpzrdw"
   }
+  Escalates to "@slack-frontend_6_6-oncall"
 
 "frontend_6_6_orders_slo_1":
   Guarantees 99.78% over 90d window as measured by "orders_slo" with: {
@@ -62,6 +64,7 @@
     orders_slo_param_2: 133,
     orders_slo_param_3: "qgiesrcafbwgxm"
   }
+  Escalates to "@slack-frontend_6_6-oncall", "@pagerduty-frontend_6_6"
 
 "frontend_6_6_orders_slo_4":
   Guarantees 98.81% over 7d window as measured by "orders_slo" with: {

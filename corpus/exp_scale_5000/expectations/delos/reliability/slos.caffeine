@@ -22,6 +22,7 @@
     req_0_field_1: true,
     req_0_field_2: 88.17
   }
+  Escalates to "@slack-reliability_14_9-oncall", "@pagerduty-reliability_14_9"
 
 "reliability_14_9_logging_slo_1":
   Guarantees 97.95% over 90d window as measured by "logging_slo" with: {
@@ -52,6 +53,7 @@
     req_0_field_1: true,
     req_0_field_2: 74.13
   }
+  Escalates to "@slack-reliability_14_9-oncall", "@pagerduty-reliability_14_9"
 
 "reliability_14_9_logging_slo_3":
   Guarantees 98.38% over 90d window as measured by "logging_slo" with: {
@@ -67,6 +69,7 @@
     req_0_field_1: true,
     req_0_field_2: 2.28
   }
+  Escalates to "@slack-reliability_14_9-oncall", "@pagerduty-reliability_14_9"
 
 "reliability_14_9_catalog_slo_0":
   Guarantees 98.44% over 30d window as measured by "catalog_slo" with: {
@@ -87,6 +90,7 @@
     catalog_slo_param_4: 29.95,
     catalog_slo_param_5: 25.13
   }
+  Escalates to "@slack-reliability_14_9-oncall"
 
 "reliability_14_9_catalog_slo_2":
   Guarantees 98.47% over 30d window as measured by "catalog_slo" with: {
@@ -117,6 +121,7 @@
     analytics_slo_param_4: 66.46,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-reliability_22_9-oncall", "@pagerduty-reliability_22_9"
 
 "reliability_22_9_analytics_slo_2":
   Guarantees 97.32% over 90d window as measured by "analytics_slo" with: {

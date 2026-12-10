@@ -102,6 +102,7 @@
     backup_service_slo_param_9: 44.91,
     backup_service_slo_param_10: 50.51
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_backup_service_slo_7":
   Guarantees 96.31% over 7d window as measured by "backup_service_slo" with: {
@@ -192,6 +193,7 @@
     backup_service_slo_param_9: 49.56,
     backup_service_slo_param_10: 80.36
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_backup_service_slo_13":
   Guarantees 96.67% over 7d window as measured by "backup_service_slo" with: {
@@ -237,6 +239,7 @@
     backup_service_slo_param_9: 39.54,
     backup_service_slo_param_10: 90.07
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_16":
   Guarantees 99.64% over 30d window as measured by "backup_service_slo" with: {
@@ -252,6 +255,7 @@
     backup_service_slo_param_9: 59.19,
     backup_service_slo_param_10: 21.96
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_17":
   Guarantees 96.86% over 30d window as measured by "backup_service_slo" with: {
@@ -267,6 +271,7 @@
     backup_service_slo_param_9: 92.1,
     backup_service_slo_param_10: 86.42
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_18":
   Guarantees 99.36% over 90d window as measured by "backup_service_slo" with: {
@@ -312,6 +317,7 @@
     backup_service_slo_param_9: 67.28,
     backup_service_slo_param_10: 43.26
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_21":
   Guarantees 95.69% over 7d window as measured by "backup_service_slo" with: {
@@ -342,6 +348,7 @@
     backup_service_slo_param_9: 52.18,
     backup_service_slo_param_10: 38.87
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_backup_service_slo_23":
   Guarantees 99.24% over 90d window as measured by "backup_service_slo" with: {
@@ -357,6 +364,7 @@
     backup_service_slo_param_9: 89.1,
     backup_service_slo_param_10: 57.77
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_24":
   Guarantees 97.78% over 30d window as measured by "backup_service_slo" with: {

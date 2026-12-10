@@ -29,6 +29,7 @@
     storage_slo_param_10: 570,
     storage_slo_param_11: "qa"
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_storage_slo_2":
   Guarantees 99.18% over 90d window as measured by "storage_slo" with: {
@@ -61,6 +62,7 @@
     storage_slo_param_10: 7466,
     storage_slo_param_11: "qa"
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_storage_slo_4":
   Guarantees 98.83% over 90d window as measured by "storage_slo" with: {
@@ -109,6 +111,7 @@
     storage_slo_param_10: 9628,
     storage_slo_param_11: "perf"
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_storage_slo_7":
   Guarantees 99.9% over 90d window as measured by "storage_slo" with: {
@@ -125,6 +128,7 @@
     storage_slo_param_10: 6300,
     storage_slo_param_11: "qa"
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_cdn_slo_0":
   Guarantees 98.33% over 7d window as measured by "cdn_slo" with: {
@@ -139,6 +143,7 @@
     cdn_slo_param_8: "bvlhblrvknyxt",
     cdn_slo_param_9: 50
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_cdn_slo_1":
   Guarantees 98.82% over 30d window as measured by "cdn_slo" with: {
@@ -153,6 +158,7 @@
     cdn_slo_param_8: "rzlskygkudu",
     cdn_slo_param_9: 50
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_2":
   Guarantees 98.27% over 7d window as measured by "cdn_slo" with: {
@@ -167,6 +173,7 @@
     cdn_slo_param_8: "hlolvx",
     cdn_slo_param_9: 61
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_3":
   Guarantees 99.79% over 90d window as measured by "cdn_slo" with: {
@@ -185,6 +192,7 @@
     cdn_slo_param_8: "rtwuvfy",
     cdn_slo_param_9: 61
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_cdn_slo_4":
   Guarantees 95.49% over 30d window as measured by "cdn_slo" with: {
@@ -217,6 +225,7 @@
     cdn_slo_param_8: "edyxzvlid",
     cdn_slo_param_9: 35
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_cdn_slo_6":
   Guarantees 99.91% over 90d window as measured by "cdn_slo" with: {
@@ -231,6 +240,7 @@
     cdn_slo_param_8: "kxushktd",
     cdn_slo_param_9: 61
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_cdn_slo_7":
   Guarantees 96.63% over 7d window as measured by "cdn_slo" with: {
@@ -264,6 +274,7 @@
     ml_inference_slo_param_9: 12.22,
     req_2_field_0: false
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_ml_inference_slo_1":
   Guarantees 95.69% over 90d window as measured by "ml_inference_slo" with: {
@@ -324,6 +335,7 @@
     ml_inference_slo_param_9: 72.3,
     req_2_field_0: false
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_ml_inference_slo_5":
   Guarantees 99.19% over 90d window as measured by "ml_inference_slo" with: {

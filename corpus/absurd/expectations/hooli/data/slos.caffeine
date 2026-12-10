@@ -12,6 +12,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_scheduler_slo_1":
   Guarantees 95.49% over 30d window as measured by "scheduler_slo" with: {
@@ -57,6 +58,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_scheduler_slo_4":
   Guarantees 96.08% over 7d window as measured by "scheduler_slo" with: {
@@ -87,6 +89,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_scheduler_slo_6":
   Guarantees 95.03% over 30d window as measured by "scheduler_slo" with: {
@@ -132,6 +135,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_scheduler_slo_9":
   Guarantees 95.5% over 30d window as measured by "scheduler_slo" with: {
@@ -162,6 +166,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_scheduler_slo_11":
   Guarantees 99.71% over 7d window as measured by "scheduler_slo" with: {
@@ -207,6 +212,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_scheduler_slo_14":
   Guarantees 97.63% over 7d window as measured by "scheduler_slo" with: {
@@ -312,6 +318,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-data-oncall"
 
 "data_scheduler_slo_21":
   Guarantees 99.18% over 90d window as measured by "scheduler_slo" with: {
@@ -342,6 +349,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_scheduler_slo_23":
   Guarantees 97.02% over 7d window as measured by "scheduler_slo" with: {
@@ -372,3 +380,4 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"

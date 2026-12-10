@@ -8,6 +8,7 @@
     event_bus_slo_param_5: [true, true, false],
     event_bus_slo_param_6: 10.63
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_1":
   Guarantees 99.92% over 30d window as measured by "event_bus_slo" with: {
@@ -19,6 +20,7 @@
     event_bus_slo_param_5: [false, false],
     event_bus_slo_param_6: 27.42
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_2":
   Guarantees 99.41% over 7d window as measured by "event_bus_slo" with: {
@@ -30,6 +32,7 @@
     event_bus_slo_param_5: [false, true],
     event_bus_slo_param_6: 15.1
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_3":
   Guarantees 99.13% over 30d window as measured by "event_bus_slo" with: {
@@ -63,6 +66,7 @@
     event_bus_slo_param_5: [false, false, true, true],
     event_bus_slo_param_6: 80.58
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_6":
   Guarantees 97.71% over 30d window as measured by "event_bus_slo" with: {
@@ -96,6 +100,7 @@
     event_bus_slo_param_5: [true, true, false],
     event_bus_slo_param_6: 60.35
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_9":
   Guarantees 98.41% over 7d window as measured by "event_bus_slo" with: {
@@ -140,6 +145,7 @@
     event_bus_slo_param_5: [false, false, false],
     event_bus_slo_param_6: 33.78
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_13":
   Guarantees 95.14% over 7d window as measured by "event_bus_slo" with: {
@@ -162,6 +168,7 @@
     event_bus_slo_param_5: [true, false, true],
     event_bus_slo_param_6: 90.61
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_15":
   Guarantees 95.62% over 30d window as measured by "event_bus_slo" with: {
@@ -184,6 +191,7 @@
     event_bus_slo_param_5: [true],
     event_bus_slo_param_6: 97.16
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_17":
   Guarantees 98.87% over 30d window as measured by "event_bus_slo" with: {
@@ -217,6 +225,7 @@
     event_bus_slo_param_5: [true, false],
     event_bus_slo_param_6: 74.62
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_event_bus_slo_20":
   Guarantees 96.11% over 30d window as measured by "event_bus_slo" with: {

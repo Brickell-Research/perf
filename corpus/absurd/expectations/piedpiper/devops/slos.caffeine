@@ -33,6 +33,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_feature_flags_slo_2":
   Guarantees 99.04% over 7d window as measured by "feature_flags_slo" with: {
@@ -87,6 +88,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_feature_flags_slo_5":
   Guarantees 95.87% over 7d window as measured by "feature_flags_slo" with: {
@@ -159,6 +161,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_feature_flags_slo_9":
   Guarantees 95.27% over 90d window as measured by "feature_flags_slo" with: {
@@ -231,6 +234,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_feature_flags_slo_13":
   Guarantees 95.87% over 30d window as measured by "feature_flags_slo" with: {
@@ -267,6 +271,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_feature_flags_slo_15":
   Guarantees 96.8% over 7d window as measured by "feature_flags_slo" with: {
@@ -339,6 +344,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_feature_flags_slo_19":
   Guarantees 97.37% over 30d window as measured by "feature_flags_slo" with: {
@@ -429,6 +435,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_feature_flags_slo_24":
   Guarantees 99.49% over 30d window as measured by "feature_flags_slo" with: {
@@ -447,3 +454,4 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"

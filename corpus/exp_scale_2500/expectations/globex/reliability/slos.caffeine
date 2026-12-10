@@ -49,6 +49,7 @@
     inventory_slo_param_7: 62.51,
     req_1_field_0: "qqovib"
   }
+  Escalates to "@slack-reliability_1_9-oncall"
 
 "reliability_1_9_inventory_slo_4":
   Guarantees 96.19% over 30d window as measured by "inventory_slo" with: {
@@ -152,6 +153,7 @@
     catalog_slo_param_4: 47.05,
     catalog_slo_param_5: 99.73
   }
+  Escalates to "@slack-reliability_9_9-oncall"
 
 "reliability_9_9_catalog_slo_4":
   Guarantees 95.95% over 7d window as measured by "catalog_slo" with: {
@@ -217,6 +219,7 @@
     req_0_field_1: false,
     req_0_field_2: 38.31
   }
+  Escalates to "@slack-reliability_9_9-oncall", "@pagerduty-reliability_9_9"
 
 "reliability_9_9_scheduler_slo_3":
   Guarantees 97.52% over 30d window as measured by "scheduler_slo" with: {
@@ -228,6 +231,7 @@
     req_0_field_1: false,
     req_0_field_2: 32.6
   }
+  Escalates to "@slack-reliability_9_9-oncall"
 
 "reliability_9_9_scheduler_slo_4":
   Guarantees 95.14% over 30d window as measured by "scheduler_slo" with: {
@@ -259,6 +263,7 @@
     billing_slo_param_4: 55.35,
     billing_slo_param_5: 91.84
   }
+  Escalates to "@slack-reliability_9_9-oncall", "@pagerduty-reliability_9_9"
 
 "reliability_9_9_billing_slo_2":
   Guarantees 99.82% over 7d window as measured by "billing_slo" with: {
@@ -289,6 +294,7 @@
     billing_slo_param_4: 53.13,
     billing_slo_param_5: 90.13
   }
+  Escalates to "@slack-reliability_9_9-oncall"
 
 "reliability_9_9_notifications_slo_0":
   Guarantees 96.5% over 90d window as measured by "notifications_slo" with: {
@@ -329,6 +335,7 @@
     notifications_slo_param_4: 67.6,
     notifications_slo_param_5: 99.58
   }
+  Escalates to "@slack-reliability_9_9-oncall"
 
 "reliability_9_9_notifications_slo_4":
   Guarantees 96.2% over 30d window as measured by "notifications_slo" with: {

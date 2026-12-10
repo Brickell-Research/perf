@@ -52,6 +52,7 @@
     logging_slo_param_5: 40.89,
     logging_slo_param_6: 8.19
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_logging_slo_5":
   Guarantees 96.88% over 30d window as measured by "logging_slo" with: {
@@ -113,6 +114,7 @@
     cache_slo_param_8: 31.77,
     cache_slo_param_9: "development"
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_cache_slo_2":
   Guarantees 98.57% over 90d window as measured by "cache_slo" with: {
@@ -183,6 +185,7 @@
     cache_slo_param_8: 23.34,
     cache_slo_param_9: "perf"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_cache_slo_7":
   Guarantees 97.65% over 90d window as measured by "cache_slo" with: {
@@ -197,6 +200,7 @@
     cache_slo_param_8: 83.62,
     cache_slo_param_9: "perf"
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_storage_slo_0":
   Guarantees 99.77% over 90d window as measured by "storage_slo" with: {
@@ -213,6 +217,7 @@
     storage_slo_param_10: 8552,
     storage_slo_param_11: "production"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_storage_slo_1":
   Guarantees 95.43% over 7d window as measured by "storage_slo" with: {
@@ -261,6 +266,7 @@
     storage_slo_param_10: 9109,
     storage_slo_param_11: "production"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_storage_slo_4":
   Guarantees 99.81% over 30d window as measured by "storage_slo" with: {
@@ -277,6 +283,7 @@
     storage_slo_param_10: 7695,
     storage_slo_param_11: "canary"
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_storage_slo_5":
   Guarantees 97.16% over 90d window as measured by "storage_slo" with: {
@@ -293,6 +300,7 @@
     storage_slo_param_10: 8448,
     storage_slo_param_11: "perf"
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_storage_slo_6":
   Guarantees 96.53% over 30d window as measured by "storage_slo" with: {

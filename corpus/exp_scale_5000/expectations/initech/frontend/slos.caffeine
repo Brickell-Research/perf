@@ -21,6 +21,7 @@
     req_0_field_1: false,
     req_0_field_2: 37.38
   }
+  Escalates to "@slack-frontend_2_6-oncall", "@pagerduty-frontend_2_6"
 
 "frontend_2_6_messaging_slo_2":
   Guarantees 99.66% over 7d window as measured by "messaging_slo" with: {
@@ -77,6 +78,7 @@
     billing_slo_param_4: 23.15,
     billing_slo_param_5: 32.47
   }
+  Escalates to "@slack-frontend_2_6-oncall", "@pagerduty-frontend_2_6"
 
 "frontend_2_6_billing_slo_2":
   Guarantees 99.31% over 90d window as measured by "billing_slo" with: {
@@ -96,6 +98,7 @@
     checkout_slo_param_3: 59.26,
     req_2_field_0: "ktyhsrypbidoxlw"
   }
+  Escalates to "@slack-frontend_2_6-oncall"
 
 "frontend_10_6_gateway_slo_0":
   Guarantees 97.3% over 7d window as measured by "gateway_slo" with: {
@@ -144,6 +147,7 @@
     gateway_slo_param_6: 67.61,
     req_1_field_0: "lciklcmv"
   }
+  Escalates to "@slack-frontend_10_6-oncall", "@pagerduty-frontend_10_6"
 
 "frontend_10_6_logging_slo_0":
   Guarantees 98.8% over 7d window as measured by "logging_slo" with: {
@@ -159,6 +163,7 @@
     req_0_field_1: true,
     req_0_field_2: 76.37
   }
+  Escalates to "@slack-frontend_10_6-oncall"
 
 "frontend_10_6_logging_slo_1":
   Guarantees 97.59% over 90d window as measured by "logging_slo" with: {
@@ -189,6 +194,7 @@
     req_0_field_1: false,
     req_0_field_2: 79.01
   }
+  Escalates to "@slack-frontend_10_6-oncall", "@pagerduty-frontend_10_6"
 
 "frontend_10_6_logging_slo_3":
   Guarantees 99.52% over 90d window as measured by "logging_slo" with: {
@@ -329,6 +335,7 @@
     analytics_slo_param_4: 44.92,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-frontend_26_6-oncall"
 
 "frontend_26_6_analytics_slo_1":
   Guarantees 98.82% over 30d window as measured by "analytics_slo" with: {
@@ -339,6 +346,7 @@
     analytics_slo_param_4: 81.48,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-frontend_26_6-oncall"
 
 "frontend_26_6_analytics_slo_2":
   Guarantees 97.74% over 7d window as measured by "analytics_slo" with: {

@@ -15,6 +15,7 @@
     auth_slo_param_3: { key_0: 8512, key_1: 2556, key_2: 4318 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
 
 "security_1_8_catalog_slo_0":
   Guarantees 98.57% over 90d window as measured by "catalog_slo" with: {
@@ -93,6 +94,7 @@
     req_0_field_1: false,
     req_0_field_2: 40.51
   }
+  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
 
 "security_1_8_profiles_slo_0":
   Guarantees 98.27% over 7d window as measured by "profiles_slo" with: {

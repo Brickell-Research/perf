@@ -9,6 +9,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "jtzjpcb"
   }
+  Escalates to "@slack-payments_1_1-oncall", "@pagerduty-payments_1_1"
 
 "payments_1_1_shipping_slo_1":
   Guarantees 98.53% over 7d window as measured by "shipping_slo" with: {
@@ -33,6 +34,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "uyjaflwotcxxiab"
   }
+  Escalates to "@slack-payments_1_1-oncall", "@pagerduty-payments_1_1"
 
 "payments_1_1_shipping_slo_3":
   Guarantees 96.95% over 90d window as measured by "shipping_slo" with: {
@@ -45,6 +47,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "ypilrbmoirfzbye"
   }
+  Escalates to "@slack-payments_1_1-oncall", "@pagerduty-payments_1_1"
 
 "payments_1_1_shipping_slo_4":
   Guarantees 99.91% over 30d window as measured by "shipping_slo" with: {
@@ -93,6 +96,7 @@
     req_0_field_1: true,
     req_0_field_2: 66.81
   }
+  Escalates to "@slack-payments_1_1-oncall"
 
 "payments_1_1_notifications_slo_0":
   Guarantees 95.24% over 7d window as measured by "notifications_slo" with: {
@@ -123,6 +127,7 @@
     notifications_slo_param_4: 88.93,
     notifications_slo_param_5: 75.09
   }
+  Escalates to "@slack-payments_1_1-oncall", "@pagerduty-payments_1_1"
 
 "payments_1_1_notifications_slo_3":
   Guarantees 99.17% over 90d window as measured by "notifications_slo" with: {
@@ -155,6 +160,7 @@
     monitoring_slo_param_5: 39.41,
     monitoring_slo_param_6: 60.39
   }
+  Escalates to "@slack-payments_1_1-oncall", "@pagerduty-payments_1_1"
 
 "payments_1_1_monitoring_slo_2":
   Guarantees 98.61% over 30d window as measured by "monitoring_slo" with: {
@@ -177,6 +183,7 @@
     monitoring_slo_param_5: 36.77,
     monitoring_slo_param_6: 65.41
   }
+  Escalates to "@slack-payments_1_1-oncall", "@pagerduty-payments_1_1"
 
 "payments_1_1_monitoring_slo_4":
   Guarantees 96.03% over 90d window as measured by "monitoring_slo" with: {
@@ -188,6 +195,7 @@
     monitoring_slo_param_5: 56.62,
     monitoring_slo_param_6: 22.76
   }
+  Escalates to "@slack-payments_1_1-oncall", "@pagerduty-payments_1_1"
 
 "payments_1_1_recommendations_slo_0":
   Guarantees 98.2% over 7d window as measured by "recommendations_slo" with: {
@@ -300,6 +308,7 @@
     inventory_slo_param_7: 81.38,
     req_1_field_0: "sqjvuqhlubbg"
   }
+  Escalates to "@slack-payments_9_1-oncall"
 
 "payments_9_1_catalog_slo_0":
   Guarantees 99.02% over 90d window as measured by "catalog_slo" with: {
@@ -310,6 +319,7 @@
     catalog_slo_param_4: 22.17,
     catalog_slo_param_5: 65.74
   }
+  Escalates to "@slack-payments_9_1-oncall", "@pagerduty-payments_9_1"
 
 "payments_9_1_catalog_slo_1":
   Guarantees 97.43% over 7d window as measured by "catalog_slo" with: {
@@ -320,6 +330,7 @@
     catalog_slo_param_4: 20.78,
     catalog_slo_param_5: 92.58
   }
+  Escalates to "@slack-payments_9_1-oncall", "@pagerduty-payments_9_1"
 
 "payments_9_1_catalog_slo_2":
   Guarantees 97.06% over 7d window as measured by "catalog_slo" with: {
@@ -366,6 +377,7 @@
     gateway_slo_param_6: 89.54,
     req_1_field_0: "qrvyvxovbqf"
   }
+  Escalates to "@slack-payments_9_1-oncall"
 
 "payments_9_1_gateway_slo_2":
   Guarantees 98.9% over 7d window as measured by "gateway_slo" with: {
@@ -378,6 +390,7 @@
     gateway_slo_param_6: 35.21,
     req_1_field_0: "irzub"
   }
+  Escalates to "@slack-payments_9_1-oncall"
 
 "payments_17_1_checkout_slo_0":
   Guarantees 99.87% over 90d window as measured by "checkout_slo" with: {
@@ -387,6 +400,7 @@
     checkout_slo_param_3: 20.27,
     req_2_field_0: "ykfosh"
   }
+  Escalates to "@slack-payments_17_1-oncall"
 
 "payments_17_1_checkout_slo_1":
   Guarantees 98.18% over 7d window as measured by "checkout_slo" with: {
@@ -433,6 +447,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "ywapttnpiz"
   }
+  Escalates to "@slack-payments_17_1-oncall", "@pagerduty-payments_17_1"
 
 "payments_17_1_profiles_slo_3":
   Guarantees 98.47% over 30d window as measured by "profiles_slo" with: {
@@ -444,6 +459,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "jrltshvyiv"
   }
+  Escalates to "@slack-payments_17_1-oncall", "@pagerduty-payments_17_1"
 
 "payments_25_1_payments_slo_0":
   Guarantees 96.96% over 30d window as measured by "payments_slo" with: {
@@ -474,6 +490,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 4727
   }
+  Escalates to "@slack-payments_25_1-oncall"
 
 "payments_25_1_payments_slo_3":
   Guarantees 99.31% over 90d window as measured by "payments_slo" with: {
@@ -484,6 +501,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 1109
   }
+  Escalates to "@slack-payments_25_1-oncall", "@pagerduty-payments_25_1"
 
 "payments_25_1_logging_slo_0":
   Guarantees 98.74% over 7d window as measured by "logging_slo" with: {
@@ -524,3 +542,4 @@
     search_slo_param_4: "active",
     req_1_field_0: "mbkcmgbjde"
   }
+  Escalates to "@slack-payments_25_1-oncall"

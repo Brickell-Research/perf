@@ -145,6 +145,7 @@
     analytics_slo_param_4: 15.04,
     analytics_slo_param_5: 50.41
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_analytics_slo_2":
   Guarantees 96.01% over 90d window as measured by "analytics_slo" with: {
@@ -155,6 +156,7 @@
     analytics_slo_param_4: 56.12,
     analytics_slo_param_5: 66.79
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_analytics_slo_3":
   Guarantees 95.0% over 7d window as measured by "analytics_slo" with: {
@@ -185,6 +187,7 @@
     analytics_slo_param_4: 19.5,
     analytics_slo_param_5: 65.21
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_analytics_slo_6":
   Guarantees 98.23% over 90d window as measured by "analytics_slo" with: {
@@ -195,6 +198,7 @@
     analytics_slo_param_4: 17.39,
     analytics_slo_param_5: 69.87
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_analytics_slo_7":
   Guarantees 96.66% over 90d window as measured by "analytics_slo" with: {
@@ -205,6 +209,7 @@
     analytics_slo_param_4: 65.51,
     analytics_slo_param_5: 69.52
   }
+  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
 
 "growth_search_slo_0":
   Guarantees 98.73% over 90d window as measured by "search_slo" with: {

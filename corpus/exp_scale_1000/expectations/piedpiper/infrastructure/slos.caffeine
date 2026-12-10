@@ -15,6 +15,7 @@
     auth_slo_param_3: { key_0: 1717, key_1: 7019, key_2: 1472 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-infrastructure_4_3-oncall"
 
 "infrastructure_4_3_auth_slo_2":
   Guarantees 96.37% over 7d window as measured by "auth_slo" with: {

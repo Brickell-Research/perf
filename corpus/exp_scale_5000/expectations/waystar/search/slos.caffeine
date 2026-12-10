@@ -17,6 +17,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 2297
   }
+  Escalates to "@slack-search_5_13-oncall"
 
 "search_5_13_payments_slo_1":
   Guarantees 99.46% over 90d window as measured by "payments_slo" with: {
@@ -37,6 +38,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 1767
   }
+  Escalates to "@slack-search_5_13-oncall", "@pagerduty-search_5_13"
 
 "search_5_13_payments_slo_3":
   Guarantees 98.53% over 90d window as measured by "payments_slo" with: {
@@ -104,6 +106,7 @@
     cart_slo_param_4: 63.68,
     cart_slo_param_5: 404
   }
+  Escalates to "@slack-search_13_13-oncall", "@pagerduty-search_13_13"
 
 "search_13_13_cart_slo_3":
   Guarantees 95.97% over 30d window as measured by "cart_slo" with: {
@@ -124,6 +127,7 @@
     catalog_slo_param_4: 21.23,
     catalog_slo_param_5: 35.27
   }
+  Escalates to "@slack-search_13_13-oncall", "@pagerduty-search_13_13"
 
 "search_13_13_catalog_slo_1":
   Guarantees 96.78% over 7d window as measured by "catalog_slo" with: {
@@ -164,6 +168,7 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 2555
   }
+  Escalates to "@slack-search_13_13-oncall", "@pagerduty-search_13_13"
 
 "search_13_13_payments_slo_1":
   Guarantees 97.28% over 90d window as measured by "payments_slo" with: {
@@ -174,6 +179,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 48
   }
+  Escalates to "@slack-search_13_13-oncall", "@pagerduty-search_13_13"
 
 "search_13_13_payments_slo_2":
   Guarantees 97.57% over 90d window as measured by "payments_slo" with: {
@@ -214,6 +220,7 @@
     billing_slo_param_4: 46.19,
     billing_slo_param_5: 85.21
   }
+  Escalates to "@slack-search_21_13-oncall", "@pagerduty-search_21_13"
 
 "search_21_13_billing_slo_2":
   Guarantees 97.84% over 7d window as measured by "billing_slo" with: {
@@ -248,6 +255,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "oyxprflhyddxezs"
   }
+  Escalates to "@slack-search_21_13-oncall", "@pagerduty-search_21_13"
 
 "search_21_13_shipping_slo_2":
   Guarantees 98.62% over 30d window as measured by "shipping_slo" with: {

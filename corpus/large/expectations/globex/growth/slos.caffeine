@@ -17,6 +17,7 @@
     profiles_slo_param_4: 1144,
     profiles_slo_param_5: 84.28
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_profiles_slo_2":
   Guarantees 97.41% over 30d window as measured by "profiles_slo" with: {
@@ -71,6 +72,7 @@
     catalog_slo_param_2: 37.99,
     catalog_slo_param_3: 312
   }
+  Escalates to "@slack-growth-oncall"
 
 "growth_catalog_slo_3":
   Guarantees 98.89% over 30d window as measured by "catalog_slo" with: {

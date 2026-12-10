@@ -7,6 +7,7 @@
     catalog_slo_param_4: 40.14,
     catalog_slo_param_5: 74.55
   }
+  Escalates to "@slack-growth_1_2-oncall"
 
 "growth_1_2_users_slo_0":
   Guarantees 97.86% over 30d window as measured by "users_slo" with: {
@@ -16,6 +17,7 @@
     users_slo_param_3: ["fnxqihgpwz", "ytfmdckzqa"],
     users_slo_param_4: 52.87
   }
+  Escalates to "@slack-growth_1_2-oncall", "@pagerduty-growth_1_2"
 
 "growth_1_2_users_slo_1":
   Guarantees 96.99% over 30d window as measured by "users_slo" with: {
@@ -79,3 +81,4 @@
     checkout_slo_param_3: 66.31,
     req_2_field_0: "jqdksec"
   }
+  Escalates to "@slack-growth_1_2-oncall"

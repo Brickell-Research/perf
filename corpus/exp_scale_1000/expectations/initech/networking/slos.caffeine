@@ -7,6 +7,7 @@
     analytics_slo_param_4: 90.91,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-networking_2_19-oncall", "@pagerduty-networking_2_19"
 
 "networking_2_19_analytics_slo_1":
   Guarantees 98.15% over 90d window as measured by "analytics_slo" with: {
@@ -59,3 +60,4 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "ymyma"
   }
+  Escalates to "@slack-networking_2_19-oncall"

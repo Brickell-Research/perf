@@ -12,6 +12,7 @@
     recommendations_slo_param_9: 7884,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_recommendations_slo_1":
   Guarantees 99.22% over 90d window as measured by "recommendations_slo" with: {
@@ -72,6 +73,7 @@
     recommendations_slo_param_9: 4607,
     recommendations_slo_param_10: false
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_recommendations_slo_5":
   Guarantees 96.54% over 90d window as measured by "recommendations_slo" with: {
@@ -87,6 +89,7 @@
     recommendations_slo_param_9: 5828,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_recommendations_slo_6":
   Guarantees 99.51% over 30d window as measured by "recommendations_slo" with: {
@@ -102,6 +105,7 @@
     recommendations_slo_param_9: 2826,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_recommendations_slo_7":
   Guarantees 95.13% over 90d window as measured by "recommendations_slo" with: {
@@ -132,6 +136,7 @@
     recommendations_slo_param_9: 4588,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_recommendations_slo_9":
   Guarantees 95.42% over 7d window as measured by "recommendations_slo" with: {
@@ -207,6 +212,7 @@
     recommendations_slo_param_9: 3146,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_recommendations_slo_14":
   Guarantees 99.0% over 30d window as measured by "recommendations_slo" with: {
@@ -267,6 +273,7 @@
     recommendations_slo_param_9: 9462,
     recommendations_slo_param_10: true
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_recommendations_slo_18":
   Guarantees 99.64% over 30d window as measured by "recommendations_slo" with: {
@@ -282,6 +289,7 @@
     recommendations_slo_param_9: 11,
     recommendations_slo_param_10: false
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_recommendations_slo_19":
   Guarantees 97.92% over 30d window as measured by "recommendations_slo" with: {
@@ -297,6 +305,7 @@
     recommendations_slo_param_9: 9113,
     recommendations_slo_param_10: false
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_recommendations_slo_20":
   Guarantees 96.01% over 7d window as measured by "recommendations_slo" with: {

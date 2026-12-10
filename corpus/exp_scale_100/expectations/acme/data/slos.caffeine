@@ -6,6 +6,7 @@
     auth_slo_param_3: { key_0: 3945, key_1: 4752, key_2: 5315 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
 
 "data_0_7_auth_slo_1":
   Guarantees 97.78% over 7d window as measured by "auth_slo" with: {
@@ -15,6 +16,7 @@
     auth_slo_param_3: { key_0: 1586, key_1: 8338 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-data_0_7-oncall"
 
 "data_0_7_auth_slo_2":
   Guarantees 97.55% over 7d window as measured by "auth_slo" with: {
@@ -24,6 +26,7 @@
     auth_slo_param_3: { key_0: 9298, key_1: 1992, key_2: 2082 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
 
 "data_0_7_orders_slo_0":
   Guarantees 95.64% over 30d window as measured by "orders_slo" with: {
@@ -56,6 +59,7 @@
     orders_slo_param_2: 77,
     orders_slo_param_3: "jhrxudgfatf"
   }
+  Escalates to "@slack-data_0_7-oncall"
 
 "data_0_7_notifications_slo_0":
   Guarantees 98.92% over 30d window as measured by "notifications_slo" with: {
@@ -106,3 +110,4 @@
     billing_slo_param_4: 34.82,
     billing_slo_param_5: 66.73
   }
+  Escalates to "@slack-data_0_7-oncall"

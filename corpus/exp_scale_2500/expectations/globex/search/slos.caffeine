@@ -17,6 +17,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "mokcazmvlrosmk"
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_1_13_analytics_slo_0":
   Guarantees 97.82% over 90d window as measured by "analytics_slo" with: {
@@ -37,6 +38,7 @@
     analytics_slo_param_4: 42.65,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_1_13_analytics_slo_2":
   Guarantees 98.96% over 7d window as measured by "analytics_slo" with: {
@@ -81,6 +83,7 @@
     cart_slo_param_4: 22.9,
     cart_slo_param_5: 688
   }
+  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
 
 "search_1_13_cart_slo_1":
   Guarantees 97.87% over 7d window as measured by "cart_slo" with: {
@@ -91,6 +94,7 @@
     cart_slo_param_4: 28.64,
     cart_slo_param_5: 47
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_1_13_cart_slo_2":
   Guarantees 95.83% over 90d window as measured by "cart_slo" with: {
@@ -111,6 +115,7 @@
     cart_slo_param_4: 19.62,
     cart_slo_param_5: 740
   }
+  Escalates to "@slack-search_1_13-oncall"
 
 "search_1_13_shipping_slo_0":
   Guarantees 96.46% over 30d window as measured by "shipping_slo" with: {
@@ -145,6 +150,7 @@
     notifications_slo_param_4: 0.1,
     notifications_slo_param_5: 85.98
   }
+  Escalates to "@slack-search_9_13-oncall", "@pagerduty-search_9_13"
 
 "search_9_13_notifications_slo_1":
   Guarantees 96.92% over 90d window as measured by "notifications_slo" with: {
@@ -165,3 +171,4 @@
     notifications_slo_param_4: 95.71,
     notifications_slo_param_5: 61.28
   }
+  Escalates to "@slack-search_9_13-oncall", "@pagerduty-search_9_13"

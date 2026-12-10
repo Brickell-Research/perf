@@ -48,6 +48,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_payments_slo_3":
   Guarantees 97.09% over 7d window as measured by "payments_slo" with: {
@@ -116,6 +117,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_payments_slo_7":
   Guarantees 96.65% over 7d window as measured by "payments_slo" with: {
@@ -133,6 +135,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_payments_slo_8":
   Guarantees 99.1% over 90d window as measured by "payments_slo" with: {
@@ -201,6 +204,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_payments_slo_12":
   Guarantees 96.23% over 90d window as measured by "payments_slo" with: {
@@ -218,6 +222,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_payments_slo_13":
   Guarantees 95.86% over 90d window as measured by "payments_slo" with: {
@@ -252,6 +257,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_payments_slo_15":
   Guarantees 95.96% over 90d window as measured by "payments_slo" with: {
@@ -303,6 +309,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_payments_slo_18":
   Guarantees 98.1% over 90d window as measured by "payments_slo" with: {
@@ -320,6 +327,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_payments_slo_19":
   Guarantees 96.19% over 90d window as measured by "payments_slo" with: {
@@ -388,6 +396,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_payments_slo_23":
   Guarantees 96.06% over 90d window as measured by "payments_slo" with: {
@@ -405,6 +414,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_payments_slo_24":
   Guarantees 96.61% over 90d window as measured by "payments_slo" with: {

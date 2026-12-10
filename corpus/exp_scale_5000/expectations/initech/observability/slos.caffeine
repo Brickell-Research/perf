@@ -52,6 +52,7 @@
     billing_slo_param_4: 46.91,
     billing_slo_param_5: 53.14
   }
+  Escalates to "@slack-observability_2_18-oncall", "@pagerduty-observability_2_18"
 
 "observability_2_18_billing_slo_1":
   Guarantees 97.27% over 30d window as measured by "billing_slo" with: {
@@ -115,6 +116,7 @@
     req_0_field_1: false,
     req_0_field_2: 93.59
   }
+  Escalates to "@slack-observability_2_18-oncall", "@pagerduty-observability_2_18"
 
 "observability_2_18_scheduler_slo_1":
   Guarantees 98.34% over 7d window as measured by "scheduler_slo" with: {
@@ -126,6 +128,7 @@
     req_0_field_1: true,
     req_0_field_2: 84.34
   }
+  Escalates to "@slack-observability_2_18-oncall", "@pagerduty-observability_2_18"
 
 "observability_10_18_inventory_slo_0":
   Guarantees 98.79% over 90d window as measured by "inventory_slo" with: {
@@ -139,6 +142,7 @@
     inventory_slo_param_7: 59.89,
     req_1_field_0: "wfaxulzugi"
   }
+  Escalates to "@slack-observability_10_18-oncall", "@pagerduty-observability_10_18"
 
 "observability_10_18_inventory_slo_1":
   Guarantees 97.84% over 30d window as measured by "inventory_slo" with: {
@@ -152,6 +156,7 @@
     inventory_slo_param_7: 55.68,
     req_1_field_0: "niniirkaytxlg"
   }
+  Escalates to "@slack-observability_10_18-oncall", "@pagerduty-observability_10_18"
 
 "observability_10_18_inventory_slo_2":
   Guarantees 97.05% over 30d window as measured by "inventory_slo" with: {
@@ -214,6 +219,7 @@
     gateway_slo_param_6: 66.61,
     req_1_field_0: "efewttnivjbdb"
   }
+  Escalates to "@slack-observability_10_18-oncall", "@pagerduty-observability_10_18"
 
 "observability_10_18_gateway_slo_2":
   Guarantees 96.83% over 90d window as measured by "gateway_slo" with: {
@@ -249,6 +255,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "rdbxxaif"
   }
+  Escalates to "@slack-observability_10_18-oncall"
 
 "observability_10_18_profiles_slo_1":
   Guarantees 95.1% over 90d window as measured by "profiles_slo" with: {
@@ -271,6 +278,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "byixqgosuudgkz"
   }
+  Escalates to "@slack-observability_10_18-oncall"
 
 "observability_18_18_gateway_slo_0":
   Guarantees 95.47% over 90d window as measured by "gateway_slo" with: {
@@ -295,6 +303,7 @@
     gateway_slo_param_6: 83.39,
     req_1_field_0: "qqnremflpkamxb"
   }
+  Escalates to "@slack-observability_18_18-oncall"
 
 "observability_18_18_recommendations_slo_0":
   Guarantees 96.99% over 30d window as measured by "recommendations_slo" with: {
@@ -305,6 +314,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 42.03
   }
+  Escalates to "@slack-observability_18_18-oncall", "@pagerduty-observability_18_18"
 
 "observability_18_18_auth_slo_0":
   Guarantees 95.23% over 7d window as measured by "auth_slo" with: {
@@ -387,6 +397,7 @@
     req_0_field_1: false,
     req_0_field_2: 63.22
   }
+  Escalates to "@slack-observability_26_18-oncall", "@pagerduty-observability_26_18"
 
 "observability_26_18_scheduler_slo_1":
   Guarantees 95.19% over 7d window as measured by "scheduler_slo" with: {
@@ -462,3 +473,4 @@
     monitoring_slo_param_5: 39.98,
     monitoring_slo_param_6: 21.69
   }
+  Escalates to "@slack-observability_26_18-oncall"

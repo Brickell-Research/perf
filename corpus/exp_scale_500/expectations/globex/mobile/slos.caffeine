@@ -7,6 +7,7 @@
     catalog_slo_param_4: 23.59,
     catalog_slo_param_5: 62.56
   }
+  Escalates to "@slack-mobile_1_4-oncall", "@pagerduty-mobile_1_4"
 
 "mobile_1_4_catalog_slo_1":
   Guarantees 95.39% over 30d window as measured by "catalog_slo" with: {
@@ -28,3 +29,4 @@
     req_0_field_1: false,
     req_0_field_2: 31.36
   }
+  Escalates to "@slack-mobile_1_4-oncall"

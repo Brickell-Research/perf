@@ -42,6 +42,7 @@
     req_0_field_1: true,
     req_0_field_2: 34.14
   }
+  Escalates to "@slack-mobile_6_4-oncall"
 
 "mobile_6_4_notifications_slo_0":
   Guarantees 98.77% over 30d window as measured by "notifications_slo" with: {
@@ -137,6 +138,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 40.39
   }
+  Escalates to "@slack-mobile_6_4-oncall", "@pagerduty-mobile_6_4"
 
 "mobile_6_4_recommendations_slo_1":
   Guarantees 97.61% over 7d window as measured by "recommendations_slo" with: {

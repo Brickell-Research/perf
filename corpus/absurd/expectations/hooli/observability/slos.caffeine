@@ -37,6 +37,7 @@
     circuit_breaker_slo_param_4: 70.9,
     circuit_breaker_slo_param_5: "demo"
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_circuit_breaker_slo_4":
   Guarantees 97.78% over 7d window as measured by "circuit_breaker_slo" with: {
@@ -77,6 +78,7 @@
     circuit_breaker_slo_param_4: 66.61,
     circuit_breaker_slo_param_5: "perf"
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_circuit_breaker_slo_8":
   Guarantees 97.65% over 30d window as measured by "circuit_breaker_slo" with: {
@@ -127,6 +129,7 @@
     circuit_breaker_slo_param_4: 75.46,
     circuit_breaker_slo_param_5: "staging"
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_circuit_breaker_slo_13":
   Guarantees 99.28% over 90d window as measured by "circuit_breaker_slo" with: {
@@ -137,6 +140,7 @@
     circuit_breaker_slo_param_4: 52.32,
     circuit_breaker_slo_param_5: "perf"
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_circuit_breaker_slo_14":
   Guarantees 96.07% over 30d window as measured by "circuit_breaker_slo" with: {
@@ -147,6 +151,7 @@
     circuit_breaker_slo_param_4: 60.17,
     circuit_breaker_slo_param_5: "staging"
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_circuit_breaker_slo_15":
   Guarantees 99.05% over 7d window as measured by "circuit_breaker_slo" with: {
@@ -157,6 +162,7 @@
     circuit_breaker_slo_param_4: 70.2,
     circuit_breaker_slo_param_5: "staging"
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_circuit_breaker_slo_16":
   Guarantees 98.7% over 30d window as measured by "circuit_breaker_slo" with: {
@@ -207,6 +213,7 @@
     circuit_breaker_slo_param_4: 94.83,
     circuit_breaker_slo_param_5: "demo"
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_circuit_breaker_slo_21":
   Guarantees 95.99% over 7d window as measured by "circuit_breaker_slo" with: {

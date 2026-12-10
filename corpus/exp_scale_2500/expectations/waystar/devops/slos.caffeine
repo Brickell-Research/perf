@@ -37,6 +37,7 @@
     notifications_slo_param_4: 48.21,
     notifications_slo_param_5: 68.53
   }
+  Escalates to "@slack-devops_5_10-oncall", "@pagerduty-devops_5_10"
 
 "devops_5_10_notifications_slo_2":
   Guarantees 98.79% over 7d window as measured by "notifications_slo" with: {
@@ -47,6 +48,7 @@
     notifications_slo_param_4: 43.07,
     notifications_slo_param_5: 2.83
   }
+  Escalates to "@slack-devops_5_10-oncall"
 
 "devops_5_10_notifications_slo_3":
   Guarantees 96.08% over 90d window as measured by "notifications_slo" with: {
@@ -57,6 +59,7 @@
     notifications_slo_param_4: 6.26,
     notifications_slo_param_5: 66.93
   }
+  Escalates to "@slack-devops_5_10-oncall"
 
 "devops_5_10_notifications_slo_4":
   Guarantees 97.18% over 7d window as measured by "notifications_slo" with: {
@@ -67,6 +70,7 @@
     notifications_slo_param_4: 42.27,
     notifications_slo_param_5: 75.56
   }
+  Escalates to "@slack-devops_5_10-oncall"
 
 "devops_5_10_users_slo_0":
   Guarantees 96.56% over 90d window as measured by "users_slo" with: {
@@ -76,6 +80,7 @@
     users_slo_param_3: ["njyjfaftqufyscd"],
     users_slo_param_4: 33.01
   }
+  Escalates to "@slack-devops_5_10-oncall"
 
 "devops_5_10_checkout_slo_0":
   Guarantees 97.7% over 30d window as measured by "checkout_slo" with: {
@@ -85,6 +90,7 @@
     checkout_slo_param_3: 33.26,
     req_2_field_0: "nuvznwwojtgd"
   }
+  Escalates to "@slack-devops_5_10-oncall"
 
 "devops_5_10_checkout_slo_1":
   Guarantees 96.73% over 7d window as measured by "checkout_slo" with: {
@@ -103,6 +109,7 @@
     checkout_slo_param_3: 16.47,
     req_2_field_0: "vwlizyyizv"
   }
+  Escalates to "@slack-devops_5_10-oncall"
 
 "devops_5_10_search_slo_0":
   Guarantees 95.72% over 7d window as measured by "search_slo" with: {

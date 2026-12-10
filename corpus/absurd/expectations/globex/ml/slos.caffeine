@@ -33,6 +33,7 @@
     token_service_slo_param_6: { key_0: 77.45, key_1: 30.38, key_2: 2.77 },
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_token_service_slo_3":
   Guarantees 99.39% over 90d window as measured by "token_service_slo" with: {
@@ -249,6 +250,7 @@
     token_service_slo_param_6: { key_0: 2.23, key_1: 85.41, key_2: 46.03 },
     req_1_field_0: false
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_token_service_slo_21":
   Guarantees 99.12% over 7d window as measured by "token_service_slo" with: {

@@ -27,6 +27,7 @@
     cart_slo_param_4: 37.28,
     cart_slo_param_5: 748
   }
+  Escalates to "@slack-search_0_13-oncall", "@pagerduty-search_0_13"
 
 "search_0_13_cart_slo_3":
   Guarantees 97.67% over 30d window as measured by "cart_slo" with: {
@@ -37,6 +38,7 @@
     cart_slo_param_4: 47.85,
     cart_slo_param_5: 673
   }
+  Escalates to "@slack-search_0_13-oncall", "@pagerduty-search_0_13"
 
 "search_0_13_orders_slo_0":
   Guarantees 99.98% over 7d window as measured by "orders_slo" with: {
@@ -45,6 +47,7 @@
     orders_slo_param_2: 41,
     orders_slo_param_3: "vjzsqzaykqfmzi"
   }
+  Escalates to "@slack-search_0_13-oncall"
 
 "search_0_13_gateway_slo_0":
   Guarantees 96.91% over 90d window as measured by "gateway_slo" with: {
@@ -69,6 +72,7 @@
     gateway_slo_param_6: 61.23,
     req_1_field_0: "syfsfl"
   }
+  Escalates to "@slack-search_0_13-oncall"
 
 "search_0_13_gateway_slo_2":
   Guarantees 99.44% over 7d window as measured by "gateway_slo" with: {
@@ -113,3 +117,4 @@
     search_slo_param_4: "archived",
     req_1_field_0: "eksen"
   }
+  Escalates to "@slack-search_0_13-oncall"

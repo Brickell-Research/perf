@@ -12,6 +12,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_1":
   Guarantees 95.92% over 7d window as measured by "ml_inference_slo" with: {
@@ -57,6 +58,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_4":
   Guarantees 98.81% over 7d window as measured by "ml_inference_slo" with: {
@@ -87,6 +89,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_6":
   Guarantees 99.6% over 7d window as measured by "ml_inference_slo" with: {
@@ -102,6 +105,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_7":
   Guarantees 98.41% over 90d window as measured by "ml_inference_slo" with: {
@@ -117,6 +121,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_8":
   Guarantees 99.66% over 30d window as measured by "ml_inference_slo" with: {
@@ -132,6 +137,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_ml_inference_slo_9":
   Guarantees 98.97% over 90d window as measured by "ml_inference_slo" with: {
@@ -147,6 +153,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_10":
   Guarantees 95.26% over 90d window as measured by "ml_inference_slo" with: {
@@ -192,6 +199,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_13":
   Guarantees 99.53% over 90d window as measured by "ml_inference_slo" with: {
@@ -207,6 +215,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_14":
   Guarantees 95.82% over 30d window as measured by "ml_inference_slo" with: {
@@ -237,6 +246,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_ml_inference_slo_16":
   Guarantees 99.26% over 7d window as measured by "ml_inference_slo" with: {
@@ -252,6 +262,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_17":
   Guarantees 96.65% over 7d window as measured by "ml_inference_slo" with: {
@@ -267,6 +278,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_18":
   Guarantees 99.37% over 30d window as measured by "ml_inference_slo" with: {
@@ -297,6 +309,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_20":
   Guarantees 99.38% over 7d window as measured by "ml_inference_slo" with: {
@@ -312,6 +325,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_ml_inference_slo_21":
   Guarantees 98.71% over 90d window as measured by "ml_inference_slo" with: {
@@ -327,6 +341,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_ml_inference_slo_22":
   Guarantees 95.51% over 90d window as measured by "ml_inference_slo" with: {

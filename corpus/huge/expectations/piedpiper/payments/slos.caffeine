@@ -81,6 +81,7 @@
     req_1_field_0: 5.72,
     req_1_field_1: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_catalog_slo_7":
   Guarantees 98.76% over 7d window as measured by "catalog_slo" with: {
@@ -117,6 +118,7 @@
     req_4_field_0: 89.09,
     req_4_field_1: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_cart_slo_2":
   Guarantees 95.11% over 30d window as measured by "cart_slo" with: {
@@ -165,6 +167,7 @@
     req_4_field_0: 93.33,
     req_4_field_1: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_cart_slo_6":
   Guarantees 96.68% over 30d window as measured by "cart_slo" with: {
@@ -177,6 +180,7 @@
     req_4_field_0: 66.14,
     req_4_field_1: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_cart_slo_7":
   Guarantees 96.85% over 90d window as measured by "cart_slo" with: {
@@ -189,6 +193,7 @@
     req_4_field_0: 27.16,
     req_4_field_1: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_gateway_slo_0":
   Guarantees 95.66% over 90d window as measured by "gateway_slo" with: {
@@ -211,6 +216,7 @@
     gateway_slo_param_5: false,
     gateway_slo_param_6: true
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_gateway_slo_2":
   Guarantees 97.54% over 90d window as measured by "gateway_slo" with: {
@@ -222,6 +228,7 @@
     gateway_slo_param_5: false,
     gateway_slo_param_6: false
   }
+  Escalates to "@slack-payments-oncall"
 
 "payments_gateway_slo_3":
   Guarantees 98.22% over 7d window as measured by "gateway_slo" with: {
@@ -233,6 +240,7 @@
     gateway_slo_param_5: true,
     gateway_slo_param_6: false
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
 
 "payments_gateway_slo_4":
   Guarantees 99.54% over 90d window as measured by "gateway_slo" with: {
@@ -277,3 +285,4 @@
     gateway_slo_param_5: true,
     gateway_slo_param_6: true
   }
+  Escalates to "@slack-payments-oncall", "@pagerduty-payments"

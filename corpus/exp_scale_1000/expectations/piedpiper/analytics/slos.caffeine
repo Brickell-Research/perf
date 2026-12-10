@@ -44,6 +44,7 @@
     users_slo_param_3: ["glcfwd", "annlcqox"],
     users_slo_param_4: 28.28
   }
+  Escalates to "@slack-analytics_4_17-oncall", "@pagerduty-analytics_4_17"
 
 "analytics_4_17_users_slo_1":
   Guarantees 96.56% over 30d window as measured by "users_slo" with: {

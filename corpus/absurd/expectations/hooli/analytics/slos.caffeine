@@ -8,6 +8,7 @@
     rate_limiter_slo_param_5: "test",
     rate_limiter_slo_param_6: 394
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_rate_limiter_slo_1":
   Guarantees 96.21% over 7d window as measured by "rate_limiter_slo" with: {
@@ -19,6 +20,7 @@
     rate_limiter_slo_param_5: "test",
     rate_limiter_slo_param_6: 391
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_rate_limiter_slo_2":
   Guarantees 96.03% over 90d window as measured by "rate_limiter_slo" with: {
@@ -74,6 +76,7 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 128
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_rate_limiter_slo_7":
   Guarantees 97.03% over 30d window as measured by "rate_limiter_slo" with: {
@@ -96,6 +99,7 @@
     rate_limiter_slo_param_5: "test",
     rate_limiter_slo_param_6: 207
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_rate_limiter_slo_9":
   Guarantees 95.19% over 90d window as measured by "rate_limiter_slo" with: {
@@ -118,6 +122,7 @@
     rate_limiter_slo_param_5: "test",
     rate_limiter_slo_param_6: 369
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_rate_limiter_slo_11":
   Guarantees 99.66% over 30d window as measured by "rate_limiter_slo" with: {
@@ -195,6 +200,7 @@
     rate_limiter_slo_param_5: "development",
     rate_limiter_slo_param_6: 98
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_rate_limiter_slo_18":
   Guarantees 98.92% over 7d window as measured by "rate_limiter_slo" with: {
@@ -217,6 +223,7 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 124
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_rate_limiter_slo_20":
   Guarantees 99.8% over 90d window as measured by "rate_limiter_slo" with: {
@@ -228,6 +235,7 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 96
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_rate_limiter_slo_21":
   Guarantees 95.19% over 30d window as measured by "rate_limiter_slo" with: {
@@ -261,6 +269,7 @@
     rate_limiter_slo_param_5: "development",
     rate_limiter_slo_param_6: 214
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_rate_limiter_slo_24":
   Guarantees 99.09% over 90d window as measured by "rate_limiter_slo" with: {

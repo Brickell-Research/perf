@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 51.96
   }
+  Escalates to "@slack-data_1_7-oncall"
 
 "data_1_7_recommendations_slo_1":
   Guarantees 98.16% over 30d window as measured by "recommendations_slo" with: {
@@ -17,6 +18,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 43.02
   }
+  Escalates to "@slack-data_1_7-oncall", "@pagerduty-data_1_7"
 
 "data_1_7_recommendations_slo_2":
   Guarantees 99.82% over 30d window as measured by "recommendations_slo" with: {
@@ -57,6 +59,7 @@
     catalog_slo_param_4: 84.31,
     catalog_slo_param_5: 98.18
   }
+  Escalates to "@slack-data_1_7-oncall"
 
 "data_1_7_catalog_slo_2":
   Guarantees 97.38% over 90d window as measured by "catalog_slo" with: {
@@ -77,6 +80,7 @@
     catalog_slo_param_4: 68.51,
     catalog_slo_param_5: 56.91
   }
+  Escalates to "@slack-data_1_7-oncall"
 
 "data_1_7_logging_slo_0":
   Guarantees 99.51% over 90d window as measured by "logging_slo" with: {
@@ -107,6 +111,7 @@
     req_0_field_1: true,
     req_0_field_2: 51.88
   }
+  Escalates to "@slack-data_1_7-oncall"
 
 "data_1_7_logging_slo_2":
   Guarantees 95.54% over 7d window as measured by "logging_slo" with: {
@@ -159,6 +164,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "opiiqogepqgcig"
   }
+  Escalates to "@slack-data_1_7-oncall", "@pagerduty-data_1_7"
 
 "data_1_7_profiles_slo_2":
   Guarantees 95.16% over 7d window as measured by "profiles_slo" with: {

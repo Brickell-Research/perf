@@ -57,6 +57,7 @@
     req_2_field_0: false,
     req_2_field_1: "zeeizgy"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_ml_inference_slo_4":
   Guarantees 95.72% over 7d window as measured by "ml_inference_slo" with: {
@@ -121,6 +122,7 @@
     req_2_field_0: true,
     req_2_field_1: "drncqbvhlmq"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_ml_inference_slo_8":
   Guarantees 95.63% over 30d window as measured by "ml_inference_slo" with: {
@@ -166,6 +168,7 @@
     req_2_field_0: false,
     req_2_field_1: "gbqexmrclv"
   }
+  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
 
 "infrastructure_ml_inference_slo_11":
   Guarantees 99.93% over 30d window as measured by "ml_inference_slo" with: {

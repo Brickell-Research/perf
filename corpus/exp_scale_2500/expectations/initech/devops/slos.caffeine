@@ -26,6 +26,7 @@
     catalog_slo_param_4: 90.42,
     catalog_slo_param_5: 83.15
   }
+  Escalates to "@slack-devops_2_10-oncall"
 
 "devops_2_10_catalog_slo_2":
   Guarantees 96.92% over 30d window as measured by "catalog_slo" with: {
@@ -72,6 +73,7 @@
     orders_slo_param_2: 206,
     orders_slo_param_3: "svmdm"
   }
+  Escalates to "@slack-devops_2_10-oncall"
 
 "devops_2_10_orders_slo_2":
   Guarantees 98.89% over 90d window as measured by "orders_slo" with: {
@@ -88,6 +90,7 @@
     orders_slo_param_2: 186,
     orders_slo_param_3: "cfdbtteje"
   }
+  Escalates to "@slack-devops_2_10-oncall", "@pagerduty-devops_2_10"
 
 "devops_2_10_orders_slo_4":
   Guarantees 96.03% over 30d window as measured by "orders_slo" with: {
@@ -96,6 +99,7 @@
     orders_slo_param_2: 165,
     orders_slo_param_3: "bevjefjziv"
   }
+  Escalates to "@slack-devops_2_10-oncall", "@pagerduty-devops_2_10"
 
 "devops_2_10_notifications_slo_0":
   Guarantees 97.38% over 30d window as measured by "notifications_slo" with: {
@@ -146,6 +150,7 @@
     cart_slo_param_4: 18.91,
     cart_slo_param_5: 876
   }
+  Escalates to "@slack-devops_2_10-oncall", "@pagerduty-devops_2_10"
 
 "devops_2_10_cart_slo_1":
   Guarantees 97.2% over 90d window as measured by "cart_slo" with: {
@@ -156,6 +161,7 @@
     cart_slo_param_4: 62.34,
     cart_slo_param_5: 412
   }
+  Escalates to "@slack-devops_2_10-oncall"
 
 "devops_2_10_cart_slo_2":
   Guarantees 98.66% over 30d window as measured by "cart_slo" with: {
@@ -166,6 +172,7 @@
     cart_slo_param_4: 31.72,
     cart_slo_param_5: 558
   }
+  Escalates to "@slack-devops_2_10-oncall"
 
 "devops_10_10_shipping_slo_0":
   Guarantees 99.6% over 90d window as measured by "shipping_slo" with: {
@@ -214,6 +221,7 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "nvjikjakxeta"
   }
+  Escalates to "@slack-devops_10_10-oncall", "@pagerduty-devops_10_10"
 
 "devops_10_10_shipping_slo_4":
   Guarantees 95.18% over 7d window as measured by "shipping_slo" with: {
@@ -244,6 +252,7 @@
     auth_slo_param_3: { key_0: 8568, key_1: 1395, key_2: 4325 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-devops_10_10-oncall"
 
 "devops_10_10_auth_slo_2":
   Guarantees 99.86% over 7d window as measured by "auth_slo" with: {
@@ -253,6 +262,7 @@
     auth_slo_param_3: { key_0: 7142 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-devops_10_10-oncall"
 
 "devops_10_10_auth_slo_3":
   Guarantees 98.82% over 90d window as measured by "auth_slo" with: {

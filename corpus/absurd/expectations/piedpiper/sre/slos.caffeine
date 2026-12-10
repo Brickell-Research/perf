@@ -36,6 +36,7 @@
     ab_testing_slo_param_7: 20.87,
     ab_testing_slo_param_8: 53.34
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_ab_testing_slo_3":
   Guarantees 96.07% over 90d window as measured by "ab_testing_slo" with: {
@@ -62,6 +63,7 @@
     ab_testing_slo_param_7: 88.47,
     ab_testing_slo_param_8: 56.5
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_5":
   Guarantees 95.9% over 7d window as measured by "ab_testing_slo" with: {
@@ -88,6 +90,7 @@
     ab_testing_slo_param_7: 43.42,
     ab_testing_slo_param_8: 61.06
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_ab_testing_slo_7":
   Guarantees 96.89% over 90d window as measured by "ab_testing_slo" with: {
@@ -101,6 +104,7 @@
     ab_testing_slo_param_7: 46.04,
     ab_testing_slo_param_8: 48.98
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_8":
   Guarantees 96.3% over 30d window as measured by "ab_testing_slo" with: {
@@ -114,6 +118,7 @@
     ab_testing_slo_param_7: 81.5,
     ab_testing_slo_param_8: 52.13
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_ab_testing_slo_9":
   Guarantees 98.88% over 90d window as measured by "ab_testing_slo" with: {
@@ -127,6 +132,7 @@
     ab_testing_slo_param_7: 5.25,
     ab_testing_slo_param_8: 50.62
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_ab_testing_slo_10":
   Guarantees 96.8% over 90d window as measured by "ab_testing_slo" with: {
@@ -231,6 +237,7 @@
     ab_testing_slo_param_7: 48.97,
     ab_testing_slo_param_8: 48.02
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_18":
   Guarantees 98.67% over 30d window as measured by "ab_testing_slo" with: {
@@ -257,6 +264,7 @@
     ab_testing_slo_param_7: 23.03,
     ab_testing_slo_param_8: 53.49
   }
+  Escalates to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_20":
   Guarantees 99.48% over 90d window as measured by "ab_testing_slo" with: {
@@ -283,6 +291,7 @@
     ab_testing_slo_param_7: 11.29,
     ab_testing_slo_param_8: 56.28
   }
+  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
 
 "sre_ab_testing_slo_22":
   Guarantees 99.31% over 90d window as measured by "ab_testing_slo" with: {

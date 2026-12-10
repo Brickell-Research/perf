@@ -57,6 +57,7 @@
     checkout_slo_param_9: 9808,
     checkout_slo_param_10: ["oscal", "myhwvkl"]
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_checkout_slo_4":
   Guarantees 96.32% over 90d window as measured by "checkout_slo" with: {
@@ -147,6 +148,7 @@
     checkout_slo_param_9: 9252,
     checkout_slo_param_10: ["ncvyrvdbsmcs", "ascdkaz", "aimdorxbevpki"]
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_checkout_slo_10":
   Guarantees 95.67% over 90d window as measured by "checkout_slo" with: {
@@ -192,6 +194,7 @@
     checkout_slo_param_9: 8579,
     checkout_slo_param_10: ["ryhelaekpa"]
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_checkout_slo_13":
   Guarantees 99.13% over 7d window as measured by "checkout_slo" with: {
@@ -207,6 +210,7 @@
     checkout_slo_param_9: 2193,
     checkout_slo_param_10: ["wozqrsxzgozmngx", "tikygfwtihuqgvi"]
   }
+  Escalates to "@slack-devops-oncall"
 
 "devops_checkout_slo_14":
   Guarantees 95.03% over 90d window as measured by "checkout_slo" with: {
@@ -252,6 +256,7 @@
     checkout_slo_param_9: 3203,
     checkout_slo_param_10: ["pvyjwfkfu"]
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_checkout_slo_17":
   Guarantees 99.83% over 90d window as measured by "checkout_slo" with: {
@@ -327,6 +332,7 @@
     checkout_slo_param_9: 2238,
     checkout_slo_param_10: ["boahvsxgue", "jjhdybchedsi", "tjijuhyx", "quyruntschnedh"]
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
 
 "devops_checkout_slo_22":
   Guarantees 95.97% over 7d window as measured by "checkout_slo" with: {
@@ -372,3 +378,4 @@
     checkout_slo_param_9: 3555,
     checkout_slo_param_10: ["kbjffwnvaocve", "gytaesryhholvp"]
   }
+  Escalates to "@slack-devops-oncall", "@pagerduty-devops"

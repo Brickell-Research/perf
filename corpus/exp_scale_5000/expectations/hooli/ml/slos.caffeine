@@ -7,6 +7,7 @@
     billing_slo_param_4: 34.97,
     billing_slo_param_5: 23.43
   }
+  Escalates to "@slack-ml_3_12-oncall", "@pagerduty-ml_3_12"
 
 "ml_3_12_billing_slo_1":
   Guarantees 99.13% over 90d window as measured by "billing_slo" with: {
@@ -53,6 +54,7 @@
     req_0_field_1: true,
     req_0_field_2: 57.22
   }
+  Escalates to "@slack-ml_3_12-oncall", "@pagerduty-ml_3_12"
 
 "ml_3_12_gateway_slo_0":
   Guarantees 99.47% over 30d window as measured by "gateway_slo" with: {
@@ -77,6 +79,7 @@
     gateway_slo_param_6: 35.45,
     req_1_field_0: "jhadpxiwacqk"
   }
+  Escalates to "@slack-ml_3_12-oncall", "@pagerduty-ml_3_12"
 
 "ml_3_12_gateway_slo_2":
   Guarantees 96.25% over 30d window as measured by "gateway_slo" with: {
@@ -89,6 +92,7 @@
     gateway_slo_param_6: 23.93,
     req_1_field_0: "vjbebwa"
   }
+  Escalates to "@slack-ml_3_12-oncall"
 
 "ml_3_12_auth_slo_0":
   Guarantees 97.31% over 7d window as measured by "auth_slo" with: {
@@ -107,6 +111,7 @@
     auth_slo_param_3: { key_0: 4664, key_1: 7813, key_2: 52 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-ml_3_12-oncall"
 
 "ml_3_12_auth_slo_2":
   Guarantees 95.57% over 90d window as measured by "auth_slo" with: {
@@ -187,6 +192,7 @@
     cart_slo_param_4: 18.97,
     cart_slo_param_5: 704
   }
+  Escalates to "@slack-ml_11_12-oncall", "@pagerduty-ml_11_12"
 
 "ml_19_12_messaging_slo_0":
   Guarantees 95.34% over 7d window as measured by "messaging_slo" with: {
@@ -211,6 +217,7 @@
     req_0_field_1: true,
     req_0_field_2: 7.93
   }
+  Escalates to "@slack-ml_19_12-oncall"
 
 "ml_19_12_messaging_slo_2":
   Guarantees 96.5% over 7d window as measured by "messaging_slo" with: {
@@ -223,6 +230,7 @@
     req_0_field_1: true,
     req_0_field_2: 25.46
   }
+  Escalates to "@slack-ml_19_12-oncall", "@pagerduty-ml_19_12"
 
 "ml_19_12_messaging_slo_3":
   Guarantees 95.39% over 30d window as measured by "messaging_slo" with: {
@@ -247,6 +255,7 @@
     req_0_field_1: true,
     req_0_field_2: 16.63
   }
+  Escalates to "@slack-ml_19_12-oncall", "@pagerduty-ml_19_12"
 
 "ml_19_12_catalog_slo_0":
   Guarantees 95.46% over 30d window as measured by "catalog_slo" with: {
@@ -277,3 +286,4 @@
     cart_slo_param_4: 35.15,
     cart_slo_param_5: 107
   }
+  Escalates to "@slack-ml_19_12-oncall", "@pagerduty-ml_19_12"

@@ -39,6 +39,7 @@
     req_0_field_1: false,
     req_0_field_2: 28.39
   }
+  Escalates to "@slack-messaging_4_14-oncall"
 
 "messaging_4_14_scheduler_slo_2":
   Guarantees 97.16% over 30d window as measured by "scheduler_slo" with: {
@@ -62,6 +63,7 @@
     gateway_slo_param_6: 54.83,
     req_1_field_0: "hjafikcfbgoafwt"
   }
+  Escalates to "@slack-messaging_12_14-oncall", "@pagerduty-messaging_12_14"
 
 "messaging_12_14_gateway_slo_1":
   Guarantees 95.6% over 7d window as measured by "gateway_slo" with: {
@@ -106,6 +108,7 @@
     analytics_slo_param_4: 9.57,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-messaging_12_14-oncall"
 
 "messaging_12_14_analytics_slo_2":
   Guarantees 96.59% over 30d window as measured by "analytics_slo" with: {
@@ -136,6 +139,7 @@
     cart_slo_param_4: 44.04,
     cart_slo_param_5: 163
   }
+  Escalates to "@slack-messaging_12_14-oncall"
 
 "messaging_12_14_cart_slo_2":
   Guarantees 97.94% over 90d window as measured by "cart_slo" with: {

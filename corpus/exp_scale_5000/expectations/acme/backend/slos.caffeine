@@ -7,6 +7,7 @@
     analytics_slo_param_4: 42.83,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-backend_0_5-oncall", "@pagerduty-backend_0_5"
 
 "backend_0_5_analytics_slo_1":
   Guarantees 98.06% over 30d window as measured by "analytics_slo" with: {
@@ -17,6 +18,7 @@
     analytics_slo_param_4: 52.04,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-backend_0_5-oncall", "@pagerduty-backend_0_5"
 
 "backend_0_5_analytics_slo_2":
   Guarantees 98.31% over 90d window as measured by "analytics_slo" with: {
@@ -27,6 +29,7 @@
     analytics_slo_param_4: 26.47,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-backend_0_5-oncall", "@pagerduty-backend_0_5"
 
 "backend_0_5_analytics_slo_3":
   Guarantees 95.79% over 90d window as measured by "analytics_slo" with: {
@@ -60,6 +63,7 @@
     gateway_slo_param_6: 36.49,
     req_1_field_0: "rkebdurfkyrbsz"
   }
+  Escalates to "@slack-backend_0_5-oncall"
 
 "backend_0_5_gateway_slo_1":
   Guarantees 97.13% over 90d window as measured by "gateway_slo" with: {
@@ -72,6 +76,7 @@
     gateway_slo_param_6: 52.56,
     req_1_field_0: "iobvrikg"
   }
+  Escalates to "@slack-backend_0_5-oncall", "@pagerduty-backend_0_5"
 
 "backend_0_5_gateway_slo_2":
   Guarantees 96.39% over 7d window as measured by "gateway_slo" with: {
@@ -94,6 +99,7 @@
     catalog_slo_param_4: 68.14,
     catalog_slo_param_5: 82.55
   }
+  Escalates to "@slack-backend_0_5-oncall", "@pagerduty-backend_0_5"
 
 "backend_0_5_catalog_slo_1":
   Guarantees 98.38% over 90d window as measured by "catalog_slo" with: {
@@ -104,6 +110,7 @@
     catalog_slo_param_4: 32.6,
     catalog_slo_param_5: 28.8
   }
+  Escalates to "@slack-backend_0_5-oncall", "@pagerduty-backend_0_5"
 
 "backend_0_5_catalog_slo_2":
   Guarantees 96.09% over 90d window as measured by "catalog_slo" with: {
@@ -160,6 +167,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 30.22
   }
+  Escalates to "@slack-backend_8_5-oncall", "@pagerduty-backend_8_5"
 
 "backend_8_5_recommendations_slo_1":
   Guarantees 99.21% over 30d window as measured by "recommendations_slo" with: {
@@ -170,6 +178,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 58.58
   }
+  Escalates to "@slack-backend_8_5-oncall"
 
 "backend_8_5_recommendations_slo_2":
   Guarantees 97.05% over 90d window as measured by "recommendations_slo" with: {
@@ -180,6 +189,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 23.67
   }
+  Escalates to "@slack-backend_8_5-oncall"
 
 "backend_8_5_recommendations_slo_3":
   Guarantees 96.47% over 7d window as measured by "recommendations_slo" with: {
@@ -190,6 +200,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 33.48
   }
+  Escalates to "@slack-backend_8_5-oncall", "@pagerduty-backend_8_5"
 
 "backend_8_5_recommendations_slo_4":
   Guarantees 95.61% over 90d window as measured by "recommendations_slo" with: {
@@ -222,6 +233,7 @@
     req_0_field_1: true,
     req_0_field_2: 16.59
   }
+  Escalates to "@slack-backend_8_5-oncall"
 
 "backend_8_5_scheduler_slo_2":
   Guarantees 99.3% over 30d window as measured by "scheduler_slo" with: {
@@ -273,6 +285,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "fftpcpzmtos"
   }
+  Escalates to "@slack-backend_8_5-oncall", "@pagerduty-backend_8_5"
 
 "backend_8_5_search_slo_4":
   Guarantees 99.59% over 7d window as measured by "search_slo" with: {
@@ -319,6 +332,7 @@
     auth_slo_param_3: { key_0: 5985, key_1: 3318 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-backend_16_5-oncall"
 
 "backend_16_5_auth_slo_2":
   Guarantees 95.87% over 7d window as measured by "auth_slo" with: {
@@ -340,6 +354,7 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "fxemykjszlotk"
   }
+  Escalates to "@slack-backend_16_5-oncall"
 
 "backend_16_5_shipping_slo_1":
   Guarantees 95.29% over 7d window as measured by "shipping_slo" with: {
@@ -452,6 +467,7 @@
     req_0_field_1: true,
     req_0_field_2: 28.73
   }
+  Escalates to "@slack-backend_24_5-oncall", "@pagerduty-backend_24_5"
 
 "backend_24_5_logging_slo_0":
   Guarantees 95.82% over 90d window as measured by "logging_slo" with: {

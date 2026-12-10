@@ -21,6 +21,7 @@
     req_0_field_1: true,
     req_0_field_2: 3.64
   }
+  Escalates to "@slack-platform_5_0-oncall", "@pagerduty-platform_5_0"
 
 "platform_5_0_messaging_slo_2":
   Guarantees 99.83% over 30d window as measured by "messaging_slo" with: {
@@ -91,6 +92,7 @@
     auth_slo_param_3: { key_0: 6780, key_1: 6772 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-platform_5_0-oncall"
 
 "platform_5_0_auth_slo_2":
   Guarantees 99.4% over 90d window as measured by "auth_slo" with: {
@@ -109,6 +111,7 @@
     auth_slo_param_3: { key_0: 509, key_1: 8279, key_2: 3895 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-platform_5_0-oncall", "@pagerduty-platform_5_0"
 
 "platform_5_0_auth_slo_4":
   Guarantees 95.47% over 7d window as measured by "auth_slo" with: {
@@ -222,6 +225,7 @@
     req_0_field_1: false,
     req_0_field_2: 77.27
   }
+  Escalates to "@slack-platform_13_0-oncall"
 
 "platform_13_0_recommendations_slo_0":
   Guarantees 95.59% over 90d window as measured by "recommendations_slo" with: {
@@ -262,6 +266,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 16.35
   }
+  Escalates to "@slack-platform_13_0-oncall"
 
 "platform_13_0_gateway_slo_0":
   Guarantees 99.02% over 30d window as measured by "gateway_slo" with: {
@@ -320,6 +325,7 @@
     billing_slo_param_4: 24.41,
     billing_slo_param_5: 65.7
   }
+  Escalates to "@slack-platform_13_0-oncall", "@pagerduty-platform_13_0"
 
 "platform_13_0_billing_slo_1":
   Guarantees 98.81% over 30d window as measured by "billing_slo" with: {
@@ -330,6 +336,7 @@
     billing_slo_param_4: 62.71,
     billing_slo_param_5: 10.45
   }
+  Escalates to "@slack-platform_13_0-oncall"
 
 "platform_13_0_billing_slo_2":
   Guarantees 99.03% over 7d window as measured by "billing_slo" with: {
@@ -360,6 +367,7 @@
     billing_slo_param_4: 63.02,
     billing_slo_param_5: 45.93
   }
+  Escalates to "@slack-platform_13_0-oncall"
 
 "platform_21_0_users_slo_0":
   Guarantees 95.2% over 30d window as measured by "users_slo" with: {
@@ -405,3 +413,4 @@
     users_slo_param_3: ["ugtjlfnwke", "lsccywx"],
     users_slo_param_4: 74.66
   }
+  Escalates to "@slack-platform_21_0-oncall", "@pagerduty-platform_21_0"

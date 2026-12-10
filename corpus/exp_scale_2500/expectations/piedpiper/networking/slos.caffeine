@@ -17,6 +17,7 @@
     billing_slo_param_4: 58.21,
     billing_slo_param_5: 97.8
   }
+  Escalates to "@slack-networking_4_19-oncall", "@pagerduty-networking_4_19"
 
 "networking_4_19_billing_slo_2":
   Guarantees 99.28% over 7d window as measured by "billing_slo" with: {
@@ -47,6 +48,7 @@
     billing_slo_param_4: 44.89,
     billing_slo_param_5: 87.32
   }
+  Escalates to "@slack-networking_4_19-oncall"
 
 "networking_4_19_catalog_slo_0":
   Guarantees 98.84% over 30d window as measured by "catalog_slo" with: {
@@ -57,6 +59,7 @@
     catalog_slo_param_4: 84.46,
     catalog_slo_param_5: 47.9
   }
+  Escalates to "@slack-networking_4_19-oncall"
 
 "networking_4_19_catalog_slo_1":
   Guarantees 99.69% over 30d window as measured by "catalog_slo" with: {
@@ -117,6 +120,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "yfmtc"
   }
+  Escalates to "@slack-networking_4_19-oncall", "@pagerduty-networking_4_19"
 
 "networking_4_19_search_slo_2":
   Guarantees 97.74% over 90d window as measured by "search_slo" with: {
@@ -127,6 +131,7 @@
     search_slo_param_4: "active",
     req_1_field_0: "rugjylxlew"
   }
+  Escalates to "@slack-networking_4_19-oncall"
 
 "networking_4_19_search_slo_3":
   Guarantees 96.87% over 30d window as measured by "search_slo" with: {
@@ -167,6 +172,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "felkvjbiizul"
   }
+  Escalates to "@slack-networking_4_19-oncall", "@pagerduty-networking_4_19"
 
 "networking_4_19_profiles_slo_1":
   Guarantees 98.7% over 7d window as measured by "profiles_slo" with: {
@@ -212,6 +218,7 @@
     req_0_field_1: false,
     req_0_field_2: 40.95
   }
+  Escalates to "@slack-networking_12_19-oncall"
 
 "networking_12_19_messaging_slo_1":
   Guarantees 97.48% over 7d window as measured by "messaging_slo" with: {
@@ -258,6 +265,7 @@
     cart_slo_param_4: 49.38,
     cart_slo_param_5: 375
   }
+  Escalates to "@slack-networking_12_19-oncall", "@pagerduty-networking_12_19"
 
 "networking_12_19_cart_slo_1":
   Guarantees 95.99% over 30d window as measured by "cart_slo" with: {
@@ -278,6 +286,7 @@
     cart_slo_param_4: 47.25,
     cart_slo_param_5: 254
   }
+  Escalates to "@slack-networking_12_19-oncall", "@pagerduty-networking_12_19"
 
 "networking_12_19_cart_slo_3":
   Guarantees 99.61% over 7d window as measured by "cart_slo" with: {
@@ -288,6 +297,7 @@
     cart_slo_param_4: 38.7,
     cart_slo_param_5: 398
   }
+  Escalates to "@slack-networking_12_19-oncall"
 
 "networking_12_19_cart_slo_4":
   Guarantees 98.76% over 30d window as measured by "cart_slo" with: {

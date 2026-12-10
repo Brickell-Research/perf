@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 25.58
   }
+  Escalates to "@slack-identity_3_15-oncall"
 
 "identity_11_15_cart_slo_0":
   Guarantees 97.8% over 30d window as measured by "cart_slo" with: {
@@ -104,6 +105,7 @@
     users_slo_param_3: ["pkyczoem"],
     users_slo_param_4: 99.71
   }
+  Escalates to "@slack-identity_11_15-oncall"
 
 "identity_11_15_users_slo_2":
   Guarantees 95.12% over 90d window as measured by "users_slo" with: {

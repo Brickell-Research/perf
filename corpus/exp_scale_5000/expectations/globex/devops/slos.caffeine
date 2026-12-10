@@ -79,6 +79,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "uwhlutiziibvy"
   }
+  Escalates to "@slack-devops_17_10-oncall", "@pagerduty-devops_17_10"
 
 "devops_17_10_profiles_slo_1":
   Guarantees 98.8% over 7d window as measured by "profiles_slo" with: {
@@ -116,6 +117,7 @@
     req_0_field_1: true,
     req_0_field_2: 84.03
   }
+  Escalates to "@slack-devops_17_10-oncall"
 
 "devops_17_10_logging_slo_1":
   Guarantees 97.87% over 7d window as measured by "logging_slo" with: {
@@ -155,6 +157,7 @@
     auth_slo_param_3: { key_0: 5674 },
     auth_slo_param_4: "published"
   }
+  Escalates to "@slack-devops_17_10-oncall", "@pagerduty-devops_17_10"
 
 "devops_25_10_notifications_slo_0":
   Guarantees 99.83% over 90d window as measured by "notifications_slo" with: {
@@ -165,6 +168,7 @@
     notifications_slo_param_4: 25.5,
     notifications_slo_param_5: 77.14
   }
+  Escalates to "@slack-devops_25_10-oncall"
 
 "devops_25_10_notifications_slo_1":
   Guarantees 99.87% over 7d window as measured by "notifications_slo" with: {
@@ -195,6 +199,7 @@
     notifications_slo_param_4: 38.28,
     notifications_slo_param_5: 24.01
   }
+  Escalates to "@slack-devops_25_10-oncall"
 
 "devops_25_10_notifications_slo_4":
   Guarantees 95.76% over 90d window as measured by "notifications_slo" with: {

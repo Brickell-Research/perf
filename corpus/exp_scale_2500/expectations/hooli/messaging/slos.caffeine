@@ -14,6 +14,7 @@
     orders_slo_param_2: 261,
     orders_slo_param_3: "zorunwawzshp"
   }
+  Escalates to "@slack-messaging_3_14-oncall"
 
 "messaging_3_14_orders_slo_1":
   Guarantees 95.31% over 30d window as measured by "orders_slo" with: {

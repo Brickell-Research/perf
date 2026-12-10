@@ -25,6 +25,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_2":
   Guarantees 98.58% over 7d window as measured by "sms_gateway_slo" with: {
@@ -39,6 +40,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_3":
   Guarantees 96.7% over 30d window as measured by "sms_gateway_slo" with: {
@@ -53,6 +55,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_4":
   Guarantees 96.27% over 7d window as measured by "sms_gateway_slo" with: {
@@ -81,6 +84,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_6":
   Guarantees 99.72% over 30d window as measured by "sms_gateway_slo" with: {
@@ -95,6 +99,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_7":
   Guarantees 99.93% over 30d window as measured by "sms_gateway_slo" with: {
@@ -179,6 +184,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_13":
   Guarantees 99.53% over 90d window as measured by "sms_gateway_slo" with: {
@@ -193,6 +199,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall"
 
 "observability_sms_gateway_slo_14":
   Guarantees 95.27% over 90d window as measured by "sms_gateway_slo" with: {
@@ -305,6 +312,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_22":
   Guarantees 95.19% over 90d window as measured by "sms_gateway_slo" with: {
@@ -333,6 +341,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
 
 "observability_sms_gateway_slo_24":
   Guarantees 96.75% over 30d window as measured by "sms_gateway_slo" with: {

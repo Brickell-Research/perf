@@ -142,6 +142,7 @@
     notifications_slo_param_4: 92.55,
     notifications_slo_param_5: 40.16
   }
+  Escalates to "@slack-identity_4_15-oncall"
 
 "identity_12_15_monitoring_slo_0":
   Guarantees 99.72% over 7d window as measured by "monitoring_slo" with: {
@@ -153,6 +154,7 @@
     monitoring_slo_param_5: 40.07,
     monitoring_slo_param_6: 27.54
   }
+  Escalates to "@slack-identity_12_15-oncall", "@pagerduty-identity_12_15"
 
 "identity_12_15_cart_slo_0":
   Guarantees 95.53% over 7d window as measured by "cart_slo" with: {
@@ -184,6 +186,7 @@
     monitoring_slo_param_5: 44.26,
     monitoring_slo_param_6: 40.35
   }
+  Escalates to "@slack-identity_20_15-oncall", "@pagerduty-identity_20_15"
 
 "identity_20_15_monitoring_slo_1":
   Guarantees 99.24% over 30d window as measured by "monitoring_slo" with: {
@@ -195,6 +198,7 @@
     monitoring_slo_param_5: 22.2,
     monitoring_slo_param_6: 64.45
   }
+  Escalates to "@slack-identity_20_15-oncall"
 
 "identity_20_15_monitoring_slo_2":
   Guarantees 96.01% over 7d window as measured by "monitoring_slo" with: {
@@ -206,6 +210,7 @@
     monitoring_slo_param_5: 30.69,
     monitoring_slo_param_6: 49.74
   }
+  Escalates to "@slack-identity_20_15-oncall", "@pagerduty-identity_20_15"
 
 "identity_20_15_orders_slo_0":
   Guarantees 99.37% over 90d window as measured by "orders_slo" with: {

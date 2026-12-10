@@ -23,6 +23,7 @@
     media_processor_slo_param_7: 60.41,
     req_0_field_0: false
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_media_processor_slo_2":
   Guarantees 98.31% over 30d window as measured by "media_processor_slo" with: {
@@ -101,6 +102,7 @@
     media_processor_slo_param_7: 51.75,
     req_0_field_0: true
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_media_processor_slo_8":
   Guarantees 98.77% over 30d window as measured by "media_processor_slo" with: {
@@ -127,6 +129,7 @@
     media_processor_slo_param_7: 58.36,
     req_0_field_0: false
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_media_processor_slo_10":
   Guarantees 97.89% over 7d window as measured by "media_processor_slo" with: {
@@ -231,6 +234,7 @@
     media_processor_slo_param_7: 49.15,
     req_0_field_0: false
   }
+  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
 
 "identity_media_processor_slo_18":
   Guarantees 97.58% over 7d window as measured by "media_processor_slo" with: {
@@ -257,6 +261,7 @@
     media_processor_slo_param_7: 60.91,
     req_0_field_0: true
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_media_processor_slo_20":
   Guarantees 97.49% over 90d window as measured by "media_processor_slo" with: {
@@ -270,6 +275,7 @@
     media_processor_slo_param_7: 58.08,
     req_0_field_0: true
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_media_processor_slo_21":
   Guarantees 96.7% over 7d window as measured by "media_processor_slo" with: {
@@ -283,6 +289,7 @@
     media_processor_slo_param_7: 57.59,
     req_0_field_0: true
   }
+  Escalates to "@slack-identity-oncall"
 
 "identity_media_processor_slo_22":
   Guarantees 98.44% over 90d window as measured by "media_processor_slo" with: {

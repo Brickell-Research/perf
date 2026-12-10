@@ -21,6 +21,7 @@
     users_slo_param_3: ["ouszuurcqrp"],
     users_slo_param_4: 79.9
   }
+  Escalates to "@slack-platform_7_0-oncall"
 
 "platform_7_0_users_slo_1":
   Guarantees 99.89% over 30d window as measured by "users_slo" with: {
@@ -30,6 +31,7 @@
     users_slo_param_3: ["jpegnkzqi"],
     users_slo_param_4: 60.6
   }
+  Escalates to "@slack-platform_7_0-oncall"
 
 "platform_7_0_orders_slo_0":
   Guarantees 96.8% over 7d window as measured by "orders_slo" with: {
@@ -54,6 +56,7 @@
     orders_slo_param_2: 148,
     orders_slo_param_3: "ybhqotsez"
   }
+  Escalates to "@slack-platform_7_0-oncall"
 
 "platform_7_0_orders_slo_3":
   Guarantees 95.61% over 90d window as measured by "orders_slo" with: {

@@ -7,6 +7,7 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 37.98
   }
+  Escalates to "@slack-payments_0_1-oncall"
 
 "payments_0_1_recommendations_slo_1":
   Guarantees 95.8% over 7d window as measured by "recommendations_slo" with: {
@@ -37,6 +38,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 50.63
   }
+  Escalates to "@slack-payments_0_1-oncall"
 
 "payments_0_1_recommendations_slo_4":
   Guarantees 98.76% over 90d window as measured by "recommendations_slo" with: {
@@ -56,6 +58,7 @@
     auth_slo_param_3: { key_0: 7136, key_1: 7940, key_2: 5755 },
     auth_slo_param_4: "inactive"
   }
+  Escalates to "@slack-payments_0_1-oncall"
 
 "payments_0_1_auth_slo_1":
   Guarantees 98.33% over 30d window as measured by "auth_slo" with: {
@@ -77,6 +80,7 @@
     req_0_field_1: false,
     req_0_field_2: 29.65
   }
+  Escalates to "@slack-payments_0_1-oncall", "@pagerduty-payments_0_1"
 
 "payments_0_1_messaging_slo_1":
   Guarantees 95.88% over 90d window as measured by "messaging_slo" with: {
@@ -100,6 +104,7 @@
     monitoring_slo_param_5: 58.69,
     monitoring_slo_param_6: 19.44
   }
+  Escalates to "@slack-payments_0_1-oncall", "@pagerduty-payments_0_1"
 
 "payments_0_1_monitoring_slo_1":
   Guarantees 99.33% over 90d window as measured by "monitoring_slo" with: {
@@ -156,6 +161,7 @@
     gateway_slo_param_6: 79.04,
     req_1_field_0: "sywrdz"
   }
+  Escalates to "@slack-payments_0_1-oncall"
 
 "payments_0_1_gateway_slo_1":
   Guarantees 95.61% over 30d window as measured by "gateway_slo" with: {

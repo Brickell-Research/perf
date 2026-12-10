@@ -41,6 +41,7 @@
     gateway_slo_param_6: 28.74,
     req_1_field_0: "kqcao"
   }
+  Escalates to "@slack-security_5_8-oncall"
 
 "security_5_8_gateway_slo_1":
   Guarantees 99.62% over 90d window as measured by "gateway_slo" with: {
@@ -77,6 +78,7 @@
     gateway_slo_param_6: 63.37,
     req_1_field_0: "fdaoiikzbqxo"
   }
+  Escalates to "@slack-security_5_8-oncall"
 
 "security_5_8_gateway_slo_4":
   Guarantees 98.7% over 90d window as measured by "gateway_slo" with: {
@@ -89,6 +91,7 @@
     gateway_slo_param_6: 25.51,
     req_1_field_0: "qpfnnmd"
   }
+  Escalates to "@slack-security_5_8-oncall"
 
 "security_13_8_logging_slo_0":
   Guarantees 98.06% over 90d window as measured by "logging_slo" with: {
@@ -144,6 +147,7 @@
     notifications_slo_param_4: 20.66,
     notifications_slo_param_5: 72.64
   }
+  Escalates to "@slack-security_21_8-oncall"
 
 "security_21_8_notifications_slo_1":
   Guarantees 97.76% over 30d window as measured by "notifications_slo" with: {
@@ -265,3 +269,4 @@
     gateway_slo_param_6: 73.46,
     req_1_field_0: "dnvrttebvyai"
   }
+  Escalates to "@slack-security_21_8-oncall", "@pagerduty-security_21_8"

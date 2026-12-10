@@ -17,6 +17,7 @@
     notifications_slo_param_4: 98.98,
     notifications_slo_param_5: 93.07
   }
+  Escalates to "@slack-backend_3_5-oncall"
 
 "backend_3_5_notifications_slo_2":
   Guarantees 96.97% over 90d window as measured by "notifications_slo" with: {
@@ -37,6 +38,7 @@
     cart_slo_param_4: 55.69,
     cart_slo_param_5: 705
   }
+  Escalates to "@slack-backend_3_5-oncall"
 
 "backend_3_5_cart_slo_1":
   Guarantees 98.52% over 7d window as measured by "cart_slo" with: {
@@ -116,6 +118,7 @@
     checkout_slo_param_3: 25.78,
     req_2_field_0: "etegl"
   }
+  Escalates to "@slack-backend_3_5-oncall", "@pagerduty-backend_3_5"
 
 "backend_3_5_checkout_slo_1":
   Guarantees 96.37% over 30d window as measured by "checkout_slo" with: {
@@ -125,6 +128,7 @@
     checkout_slo_param_3: 60.3,
     req_2_field_0: "zhtkz"
   }
+  Escalates to "@slack-backend_3_5-oncall"
 
 "backend_3_5_checkout_slo_2":
   Guarantees 96.62% over 30d window as measured by "checkout_slo" with: {
@@ -134,6 +138,7 @@
     checkout_slo_param_3: 70.55,
     req_2_field_0: "ubxbd"
   }
+  Escalates to "@slack-backend_3_5-oncall", "@pagerduty-backend_3_5"
 
 "backend_3_5_checkout_slo_3":
   Guarantees 98.84% over 90d window as measured by "checkout_slo" with: {
@@ -143,6 +148,7 @@
     checkout_slo_param_3: 45.96,
     req_2_field_0: "fzneqrego"
   }
+  Escalates to "@slack-backend_3_5-oncall", "@pagerduty-backend_3_5"
 
 "backend_3_5_checkout_slo_4":
   Guarantees 96.61% over 7d window as measured by "checkout_slo" with: {
@@ -183,6 +189,7 @@
     auth_slo_param_3: { key_0: 4518 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-backend_11_5-oncall"
 
 "backend_11_5_search_slo_0":
   Guarantees 97.36% over 7d window as measured by "search_slo" with: {
@@ -203,6 +210,7 @@
     analytics_slo_param_4: 43.67,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-backend_11_5-oncall"
 
 "backend_11_5_analytics_slo_1":
   Guarantees 99.03% over 7d window as measured by "analytics_slo" with: {
@@ -213,6 +221,7 @@
     analytics_slo_param_4: 94.92,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-backend_11_5-oncall", "@pagerduty-backend_11_5"
 
 "backend_11_5_analytics_slo_2":
   Guarantees 96.45% over 90d window as measured by "analytics_slo" with: {
@@ -223,6 +232,7 @@
     analytics_slo_param_4: 77.43,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-backend_11_5-oncall", "@pagerduty-backend_11_5"
 
 "backend_11_5_analytics_slo_3":
   Guarantees 97.75% over 30d window as measured by "analytics_slo" with: {

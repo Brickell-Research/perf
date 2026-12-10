@@ -61,6 +61,7 @@
     req_3_field_0: 79.88,
     req_3_field_1: "fjgns"
   }
+  Escalates to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_4":
   Guarantees 97.31% over 30d window as measured by "backup_service_slo" with: {
@@ -173,6 +174,7 @@
     req_3_field_0: 73.95,
     req_3_field_1: "owyqsocewer"
   }
+  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
 
 "reliability_backup_service_slo_11":
   Guarantees 95.71% over 30d window as measured by "backup_service_slo" with: {

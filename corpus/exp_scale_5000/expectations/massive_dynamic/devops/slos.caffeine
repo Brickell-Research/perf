@@ -29,6 +29,7 @@
     req_0_field_1: true,
     req_0_field_2: 85.56
   }
+  Escalates to "@slack-devops_7_10-oncall"
 
 "devops_7_10_messaging_slo_1":
   Guarantees 95.73% over 30d window as measured by "messaging_slo" with: {
@@ -65,6 +66,7 @@
     req_0_field_1: false,
     req_0_field_2: 98.68
   }
+  Escalates to "@slack-devops_15_10-oncall"
 
 "devops_15_10_messaging_slo_2":
   Guarantees 98.55% over 7d window as measured by "messaging_slo" with: {
@@ -77,6 +79,7 @@
     req_0_field_1: false,
     req_0_field_2: 70.47
   }
+  Escalates to "@slack-devops_15_10-oncall", "@pagerduty-devops_15_10"
 
 "devops_15_10_messaging_slo_3":
   Guarantees 99.16% over 90d window as measured by "messaging_slo" with: {

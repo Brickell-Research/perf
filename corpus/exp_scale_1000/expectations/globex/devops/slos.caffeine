@@ -137,6 +137,7 @@
     req_0_field_1: false,
     req_0_field_2: 77.15
   }
+  Escalates to "@slack-devops_1_10-oncall", "@pagerduty-devops_1_10"
 
 "devops_1_10_logging_slo_3":
   Guarantees 98.08% over 7d window as measured by "logging_slo" with: {
@@ -152,3 +153,4 @@
     req_0_field_1: true,
     req_0_field_2: 90.92
   }
+  Escalates to "@slack-devops_1_10-oncall"

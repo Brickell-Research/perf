@@ -45,6 +45,7 @@
     req_0_field_1: false,
     req_0_field_2: 53.47
   }
+  Escalates to "@slack-data_7_7-oncall"
 
 "data_7_7_orders_slo_0":
   Guarantees 97.69% over 7d window as measured by "orders_slo" with: {
@@ -80,6 +81,7 @@
     monitoring_slo_param_5: 14.96,
     monitoring_slo_param_6: 28.64
   }
+  Escalates to "@slack-data_15_7-oncall", "@pagerduty-data_15_7"
 
 "data_15_7_monitoring_slo_1":
   Guarantees 98.71% over 90d window as measured by "monitoring_slo" with: {
@@ -102,6 +104,7 @@
     monitoring_slo_param_5: 21.63,
     monitoring_slo_param_6: 31.1
   }
+  Escalates to "@slack-data_15_7-oncall", "@pagerduty-data_15_7"
 
 "data_23_7_auth_slo_0":
   Guarantees 99.22% over 90d window as measured by "auth_slo" with: {
@@ -111,6 +114,7 @@
     auth_slo_param_3: { key_0: 9157, key_1: 7080, key_2: 3116 },
     auth_slo_param_4: "pending"
   }
+  Escalates to "@slack-data_23_7-oncall"
 
 "data_23_7_auth_slo_1":
   Guarantees 96.65% over 90d window as measured by "auth_slo" with: {
@@ -175,6 +179,7 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "xmhwktqeniqrriv"
   }
+  Escalates to "@slack-data_23_7-oncall"
 
 "data_23_7_profiles_slo_1":
   Guarantees 95.02% over 7d window as measured by "profiles_slo" with: {

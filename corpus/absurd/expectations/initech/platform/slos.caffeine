@@ -51,6 +51,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_3":
   Guarantees 97.07% over 30d window as measured by "feature_flags_slo" with: {
@@ -69,6 +70,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_feature_flags_slo_4":
   Guarantees 99.73% over 30d window as measured by "feature_flags_slo" with: {
@@ -87,6 +89,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_feature_flags_slo_5":
   Guarantees 95.17% over 30d window as measured by "feature_flags_slo" with: {
@@ -141,6 +144,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_8":
   Guarantees 95.8% over 7d window as measured by "feature_flags_slo" with: {
@@ -177,6 +181,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_10":
   Guarantees 95.04% over 30d window as measured by "feature_flags_slo" with: {
@@ -213,6 +218,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_12":
   Guarantees 96.54% over 90d window as measured by "feature_flags_slo" with: {
@@ -267,6 +273,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_feature_flags_slo_15":
   Guarantees 95.8% over 90d window as measured by "feature_flags_slo" with: {
@@ -357,6 +364,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_20":
   Guarantees 98.68% over 30d window as measured by "feature_flags_slo" with: {
@@ -411,6 +419,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_23":
   Guarantees 97.0% over 90d window as measured by "feature_flags_slo" with: {

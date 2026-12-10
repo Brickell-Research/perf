@@ -38,6 +38,7 @@
     auth_slo_param_1: "nroycwgxtehfirw",
     auth_slo_param_2: ["xvclhauqg", "olabwxovpddi", "xfgcu", "ztygeuekeyu"]
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_auth_slo_2":
   Guarantees 99.16% over 30d window as measured by "auth_slo" with: {
@@ -45,3 +46,4 @@
     auth_slo_param_1: "vwfrkhbuj",
     auth_slo_param_2: ["znyczezgclsipnk", "eblnurytflyxqr", "shikkh", "erjteok"]
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"

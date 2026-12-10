@@ -37,6 +37,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 5447
   }
+  Escalates to "@slack-messaging_1_14-oncall", "@pagerduty-messaging_1_14"
 
 "messaging_1_14_billing_slo_0":
   Guarantees 97.73% over 7d window as measured by "billing_slo" with: {
@@ -47,6 +48,7 @@
     billing_slo_param_4: 36.69,
     billing_slo_param_5: 35.12
   }
+  Escalates to "@slack-messaging_1_14-oncall"
 
 "messaging_1_14_billing_slo_1":
   Guarantees 98.61% over 90d window as measured by "billing_slo" with: {
@@ -89,6 +91,7 @@
     monitoring_slo_param_5: 53.93,
     monitoring_slo_param_6: 40.74
   }
+  Escalates to "@slack-messaging_1_14-oncall"
 
 "messaging_1_14_monitoring_slo_2":
   Guarantees 99.14% over 90d window as measured by "monitoring_slo" with: {
@@ -100,6 +103,7 @@
     monitoring_slo_param_5: 64.86,
     monitoring_slo_param_6: 45.71
   }
+  Escalates to "@slack-messaging_1_14-oncall", "@pagerduty-messaging_1_14"
 
 "messaging_1_14_profiles_slo_0":
   Guarantees 99.28% over 90d window as measured by "profiles_slo" with: {
@@ -150,6 +154,7 @@
     cart_slo_param_4: 44.77,
     cart_slo_param_5: 339
   }
+  Escalates to "@slack-messaging_9_14-oncall"
 
 "messaging_9_14_cart_slo_1":
   Guarantees 99.21% over 30d window as measured by "cart_slo" with: {
@@ -178,6 +183,7 @@
     checkout_slo_param_3: 31.13,
     req_2_field_0: "rhahmvxlb"
   }
+  Escalates to "@slack-messaging_17_14-oncall", "@pagerduty-messaging_17_14"
 
 "messaging_17_14_checkout_slo_2":
   Guarantees 95.96% over 30d window as measured by "checkout_slo" with: {
@@ -217,6 +223,7 @@
     catalog_slo_param_4: 24.17,
     catalog_slo_param_5: 1.82
   }
+  Escalates to "@slack-messaging_17_14-oncall", "@pagerduty-messaging_17_14"
 
 "messaging_17_14_payments_slo_0":
   Guarantees 98.26% over 7d window as measured by "payments_slo" with: {
@@ -227,6 +234,7 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 900
   }
+  Escalates to "@slack-messaging_17_14-oncall"
 
 "messaging_25_14_profiles_slo_0":
   Guarantees 98.04% over 90d window as measured by "profiles_slo" with: {

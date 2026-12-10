@@ -15,6 +15,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_feature_flags_slo_1":
   Guarantees 99.4% over 7d window as measured by "feature_flags_slo" with: {
@@ -177,6 +178,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_10":
   Guarantees 96.49% over 7d window as measured by "feature_flags_slo" with: {
@@ -303,6 +305,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_17":
   Guarantees 96.58% over 90d window as measured by "feature_flags_slo" with: {
@@ -339,6 +342,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_19":
   Guarantees 98.34% over 30d window as measured by "feature_flags_slo" with: {
@@ -357,6 +361,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_20":
   Guarantees 98.41% over 30d window as measured by "feature_flags_slo" with: {
@@ -429,6 +434,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_24":
   Guarantees 95.28% over 7d window as measured by "feature_flags_slo" with: {

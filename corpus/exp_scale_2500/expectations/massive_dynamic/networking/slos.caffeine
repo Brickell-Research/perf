@@ -7,6 +7,7 @@
     analytics_slo_param_4: 97.19,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-networking_7_19-oncall", "@pagerduty-networking_7_19"
 
 "networking_7_19_analytics_slo_1":
   Guarantees 99.62% over 30d window as measured by "analytics_slo" with: {
@@ -17,6 +18,7 @@
     analytics_slo_param_4: 42.28,
     analytics_slo_param_5: 78
   }
+  Escalates to "@slack-networking_7_19-oncall"
 
 "networking_7_19_scheduler_slo_0":
   Guarantees 98.99% over 30d window as measured by "scheduler_slo" with: {
@@ -28,6 +30,7 @@
     req_0_field_1: true,
     req_0_field_2: 56.29
   }
+  Escalates to "@slack-networking_7_19-oncall"
 
 "networking_7_19_scheduler_slo_1":
   Guarantees 97.17% over 7d window as measured by "scheduler_slo" with: {
@@ -39,6 +42,7 @@
     req_0_field_1: true,
     req_0_field_2: 25.99
   }
+  Escalates to "@slack-networking_7_19-oncall", "@pagerduty-networking_7_19"
 
 "networking_7_19_scheduler_slo_2":
   Guarantees 96.41% over 30d window as measured by "scheduler_slo" with: {
@@ -70,6 +74,7 @@
     catalog_slo_param_4: 61.51,
     catalog_slo_param_5: 14.38
   }
+  Escalates to "@slack-networking_7_19-oncall"
 
 "networking_7_19_catalog_slo_2":
   Guarantees 99.56% over 7d window as measured by "catalog_slo" with: {
@@ -145,6 +150,7 @@
     req_0_field_1: false,
     req_0_field_2: 30.5
   }
+  Escalates to "@slack-networking_7_19-oncall"
 
 "networking_7_19_logging_slo_3":
   Guarantees 96.03% over 30d window as measured by "logging_slo" with: {

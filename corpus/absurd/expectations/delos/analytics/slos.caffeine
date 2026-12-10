@@ -49,6 +49,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_email_sender_slo_4":
   Guarantees 96.9% over 30d window as measured by "email_sender_slo" with: {
@@ -75,6 +76,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_email_sender_slo_6":
   Guarantees 98.57% over 30d window as measured by "email_sender_slo" with: {
@@ -153,6 +155,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_email_sender_slo_12":
   Guarantees 96.07% over 7d window as measured by "email_sender_slo" with: {
@@ -192,6 +195,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_email_sender_slo_15":
   Guarantees 95.07% over 90d window as measured by "email_sender_slo" with: {
@@ -244,6 +248,7 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_email_sender_slo_19":
   Guarantees 98.49% over 7d window as measured by "email_sender_slo" with: {
@@ -270,6 +275,7 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_email_sender_slo_21":
   Guarantees 96.12% over 90d window as measured by "email_sender_slo" with: {
@@ -296,6 +302,7 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
+  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
 
 "analytics_email_sender_slo_23":
   Guarantees 98.9% over 90d window as measured by "email_sender_slo" with: {
@@ -309,6 +316,7 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
+  Escalates to "@slack-analytics-oncall"
 
 "analytics_email_sender_slo_24":
   Guarantees 96.12% over 30d window as measured by "email_sender_slo" with: {

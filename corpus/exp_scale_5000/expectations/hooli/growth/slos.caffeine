@@ -27,6 +27,7 @@
     req_0_field_1: true,
     req_0_field_2: 79.73
   }
+  Escalates to "@slack-growth_3_2-oncall"
 
 "growth_3_2_logging_slo_2":
   Guarantees 95.12% over 30d window as measured by "logging_slo" with: {
@@ -72,6 +73,7 @@
     req_0_field_1: false,
     req_0_field_2: 37.39
   }
+  Escalates to "@slack-growth_3_2-oncall", "@pagerduty-growth_3_2"
 
 "growth_3_2_profiles_slo_0":
   Guarantees 97.12% over 30d window as measured by "profiles_slo" with: {
@@ -116,6 +118,7 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "tuuggavyt"
   }
+  Escalates to "@slack-growth_3_2-oncall"
 
 "growth_3_2_recommendations_slo_0":
   Guarantees 97.84% over 7d window as measured by "recommendations_slo" with: {
@@ -136,6 +139,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 19.61
   }
+  Escalates to "@slack-growth_3_2-oncall"
 
 "growth_3_2_recommendations_slo_2":
   Guarantees 99.27% over 30d window as measured by "recommendations_slo" with: {
@@ -257,6 +261,7 @@
     users_slo_param_3: ["rghbcpmgaxywxhl", "ugycghkjxb", "ntwfdbajeazcogx", "hhdkhmmsqxr"],
     users_slo_param_4: 8.72
   }
+  Escalates to "@slack-growth_19_2-oncall"
 
 "growth_19_2_users_slo_1":
   Guarantees 97.29% over 30d window as measured by "users_slo" with: {
@@ -320,6 +325,7 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "wkxwlrhkl"
   }
+  Escalates to "@slack-growth_19_2-oncall"
 
 "growth_19_2_shipping_slo_3":
   Guarantees 95.04% over 90d window as measured by "shipping_slo" with: {
@@ -354,6 +360,7 @@
     req_0_field_1: true,
     req_0_field_2: 15.09
   }
+  Escalates to "@slack-growth_27_2-oncall", "@pagerduty-growth_27_2"
 
 "growth_27_2_scheduler_slo_2":
   Guarantees 97.01% over 30d window as measured by "scheduler_slo" with: {
@@ -405,6 +412,7 @@
     catalog_slo_param_4: 88.05,
     catalog_slo_param_5: 97.17
   }
+  Escalates to "@slack-growth_27_2-oncall", "@pagerduty-growth_27_2"
 
 "growth_27_2_catalog_slo_4":
   Guarantees 96.78% over 7d window as measured by "catalog_slo" with: {
@@ -430,6 +438,7 @@
     req_0_field_1: false,
     req_0_field_2: 19.82
   }
+  Escalates to "@slack-growth_27_2-oncall"
 
 "growth_27_2_logging_slo_1":
   Guarantees 96.29% over 7d window as measured by "logging_slo" with: {
@@ -454,3 +463,4 @@
     checkout_slo_param_3: 53.88,
     req_2_field_0: "quwabeobheuryl"
   }
+  Escalates to "@slack-growth_27_2-oncall", "@pagerduty-growth_27_2"

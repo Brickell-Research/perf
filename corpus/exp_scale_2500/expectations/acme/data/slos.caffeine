@@ -7,6 +7,7 @@
     cart_slo_param_4: 51.56,
     cart_slo_param_5: 804
   }
+  Escalates to "@slack-data_0_7-oncall"
 
 "data_0_7_cart_slo_1":
   Guarantees 99.65% over 7d window as measured by "cart_slo" with: {
@@ -47,6 +48,7 @@
     billing_slo_param_4: 65.34,
     billing_slo_param_5: 68.08
   }
+  Escalates to "@slack-data_0_7-oncall"
 
 "data_0_7_billing_slo_2":
   Guarantees 96.75% over 7d window as measured by "billing_slo" with: {
@@ -141,6 +143,7 @@
     analytics_slo_param_4: 40.47,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
 
 "data_0_7_analytics_slo_3":
   Guarantees 96.5% over 30d window as measured by "analytics_slo" with: {
@@ -151,6 +154,7 @@
     analytics_slo_param_4: 28.66,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
 
 "data_0_7_notifications_slo_0":
   Guarantees 97.9% over 30d window as measured by "notifications_slo" with: {
@@ -169,6 +173,7 @@
     orders_slo_param_2: 54,
     orders_slo_param_3: "efwmmdtoqnwrf"
   }
+  Escalates to "@slack-data_8_7-oncall"
 
 "data_8_7_messaging_slo_0":
   Guarantees 95.51% over 30d window as measured by "messaging_slo" with: {

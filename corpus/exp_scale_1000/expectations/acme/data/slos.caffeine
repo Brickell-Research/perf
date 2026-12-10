@@ -15,6 +15,7 @@
     checkout_slo_param_3: 63.51,
     req_2_field_0: "eypidniixzwa"
   }
+  Escalates to "@slack-data_0_7-oncall"
 
 "data_0_7_auth_slo_0":
   Guarantees 96.03% over 7d window as measured by "auth_slo" with: {
@@ -42,6 +43,7 @@
     auth_slo_param_3: { key_0: 1866 },
     auth_slo_param_4: "active"
   }
+  Escalates to "@slack-data_0_7-oncall"
 
 "data_0_7_auth_slo_3":
   Guarantees 99.0% over 30d window as measured by "auth_slo" with: {
@@ -61,6 +63,7 @@
     search_slo_param_4: "archived",
     req_1_field_0: "dxxtri"
   }
+  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
 
 "data_0_7_search_slo_1":
   Guarantees 98.12% over 30d window as measured by "search_slo" with: {
@@ -101,3 +104,4 @@
     search_slo_param_4: "archived",
     req_1_field_0: "vglcahrva"
   }
+  Escalates to "@slack-data_0_7-oncall"

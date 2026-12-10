@@ -30,6 +30,7 @@
     rate_limiter_slo_param_5: "development",
     rate_limiter_slo_param_6: 373
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_rate_limiter_slo_3":
   Guarantees 95.64% over 7d window as measured by "rate_limiter_slo" with: {
@@ -63,6 +64,7 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 364
   }
+  Escalates to "@slack-data-oncall", "@pagerduty-data"
 
 "data_rate_limiter_slo_6":
   Guarantees 99.83% over 30d window as measured by "rate_limiter_slo" with: {
@@ -74,6 +76,7 @@
     rate_limiter_slo_param_5: "test",
     rate_limiter_slo_param_6: 83
   }
+  Escalates to "@slack-data-oncall"
 
 "data_rate_limiter_slo_7":
   Guarantees 96.4% over 30d window as measured by "rate_limiter_slo" with: {
@@ -151,6 +154,7 @@
     rate_limiter_slo_param_5: "test",
     rate_limiter_slo_param_6: 107
   }
+  Escalates to "@slack-data-oncall"
 
 "data_rate_limiter_slo_14":
   Guarantees 96.11% over 30d window as measured by "rate_limiter_slo" with: {
@@ -217,6 +221,7 @@
     rate_limiter_slo_param_5: "development",
     rate_limiter_slo_param_6: 111
   }
+  Escalates to "@slack-data-oncall"
 
 "data_rate_limiter_slo_20":
   Guarantees 98.87% over 7d window as measured by "rate_limiter_slo" with: {
@@ -272,3 +277,4 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 218
   }
+  Escalates to "@slack-data-oncall"

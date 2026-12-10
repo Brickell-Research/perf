@@ -33,6 +33,7 @@
     req_0_field_1: true,
     req_0_field_2: 37.23
   }
+  Escalates to "@slack-reliability_4_9-oncall"
 
 "reliability_12_9_scheduler_slo_0":
   Guarantees 99.28% over 30d window as measured by "scheduler_slo" with: {
@@ -82,6 +83,7 @@
     req_0_field_1: true,
     req_0_field_2: 91.0
   }
+  Escalates to "@slack-reliability_20_9-oncall", "@pagerduty-reliability_20_9"
 
 "reliability_20_9_logging_slo_1":
   Guarantees 97.07% over 90d window as measured by "logging_slo" with: {
@@ -97,6 +99,7 @@
     req_0_field_1: true,
     req_0_field_2: 37.53
   }
+  Escalates to "@slack-reliability_20_9-oncall"
 
 "reliability_20_9_inventory_slo_0":
   Guarantees 98.96% over 7d window as measured by "inventory_slo" with: {
@@ -123,6 +126,7 @@
     inventory_slo_param_7: 23.48,
     req_1_field_0: "bmjabeubgk"
   }
+  Escalates to "@slack-reliability_20_9-oncall"
 
 "reliability_20_9_scheduler_slo_0":
   Guarantees 96.14% over 30d window as measured by "scheduler_slo" with: {
@@ -167,3 +171,4 @@
     req_0_field_1: true,
     req_0_field_2: 58.7
   }
+  Escalates to "@slack-reliability_20_9-oncall", "@pagerduty-reliability_20_9"

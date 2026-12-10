@@ -10,6 +10,7 @@
     inventory_slo_param_7: 59.0,
     req_1_field_0: "zdakhijzwqdmtvt"
   }
+  Escalates to "@slack-networking_3_19-oncall", "@pagerduty-networking_3_19"
 
 "networking_3_19_inventory_slo_1":
   Guarantees 98.82% over 7d window as measured by "inventory_slo" with: {
@@ -46,6 +47,7 @@
     notifications_slo_param_4: 97.89,
     notifications_slo_param_5: 15.17
   }
+  Escalates to "@slack-networking_3_19-oncall"
 
 "networking_3_19_notifications_slo_1":
   Guarantees 99.22% over 90d window as measured by "notifications_slo" with: {
@@ -86,6 +88,7 @@
     notifications_slo_param_4: 94.58,
     notifications_slo_param_5: 15.49
   }
+  Escalates to "@slack-networking_3_19-oncall"
 
 "networking_3_19_logging_slo_0":
   Guarantees 99.29% over 90d window as measured by "logging_slo" with: {
@@ -101,6 +104,7 @@
     req_0_field_1: false,
     req_0_field_2: 51.08
   }
+  Escalates to "@slack-networking_3_19-oncall", "@pagerduty-networking_3_19"
 
 "networking_3_19_logging_slo_1":
   Guarantees 99.17% over 7d window as measured by "logging_slo" with: {
@@ -131,6 +135,7 @@
     req_0_field_1: false,
     req_0_field_2: 42.7
   }
+  Escalates to "@slack-networking_3_19-oncall"
 
 "networking_3_19_logging_slo_3":
   Guarantees 99.63% over 7d window as measured by "logging_slo" with: {

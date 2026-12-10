@@ -23,6 +23,7 @@
     messaging_slo_param_7: 60.27,
     messaging_slo_param_8: "svhrkjjknhyyh"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_2":
   Guarantees 98.97% over 30d window as measured by "messaging_slo" with: {
@@ -36,6 +37,7 @@
     messaging_slo_param_7: 51.39,
     messaging_slo_param_8: "jamfdticaghb"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_3":
   Guarantees 96.15% over 30d window as measured by "messaging_slo" with: {
@@ -49,6 +51,7 @@
     messaging_slo_param_7: 99.07,
     messaging_slo_param_8: "geftewr"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_4":
   Guarantees 95.62% over 7d window as measured by "messaging_slo" with: {
@@ -75,6 +78,7 @@
     messaging_slo_param_7: 18.68,
     messaging_slo_param_8: "nrphwoncjavvk"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_6":
   Guarantees 95.75% over 30d window as measured by "messaging_slo" with: {
@@ -101,6 +105,7 @@
     messaging_slo_param_7: 92.1,
     messaging_slo_param_8: "rmmqtaczadqjz"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_messaging_slo_8":
   Guarantees 98.21% over 7d window as measured by "messaging_slo" with: {
@@ -127,6 +132,7 @@
     messaging_slo_param_7: 11.59,
     messaging_slo_param_8: "xawilhdxau"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_messaging_slo_10":
   Guarantees 98.13% over 90d window as measured by "messaging_slo" with: {
@@ -179,6 +185,7 @@
     messaging_slo_param_7: 35.8,
     messaging_slo_param_8: "vkgvpyymipey"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_messaging_slo_14":
   Guarantees 97.3% over 30d window as measured by "messaging_slo" with: {
@@ -205,6 +212,7 @@
     messaging_slo_param_7: 88.09,
     messaging_slo_param_8: "zwimgzjqts"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_messaging_slo_16":
   Guarantees 97.67% over 90d window as measured by "messaging_slo" with: {
@@ -218,6 +226,7 @@
     messaging_slo_param_7: 78.83,
     messaging_slo_param_8: "tywbnzxxbmax"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_messaging_slo_17":
   Guarantees 96.45% over 30d window as measured by "messaging_slo" with: {
@@ -231,6 +240,7 @@
     messaging_slo_param_7: 83.78,
     messaging_slo_param_8: "bjleevqnrkmsu"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_18":
   Guarantees 98.85% over 30d window as measured by "messaging_slo" with: {
@@ -283,6 +293,7 @@
     messaging_slo_param_7: 27.78,
     messaging_slo_param_8: "rbzbrfw"
   }
+  Escalates to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_22":
   Guarantees 99.14% over 7d window as measured by "messaging_slo" with: {
@@ -309,6 +320,7 @@
     messaging_slo_param_7: 75.21,
     messaging_slo_param_8: "kklvdwcy"
   }
+  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
 
 "frontend_messaging_slo_24":
   Guarantees 96.41% over 30d window as measured by "messaging_slo" with: {

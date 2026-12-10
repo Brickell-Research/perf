@@ -9,6 +9,7 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "lkksw"
   }
+  Escalates to "@slack-backend_3_5-oncall", "@pagerduty-backend_3_5"
 
 "backend_3_5_shipping_slo_1":
   Guarantees 98.11% over 7d window as measured by "shipping_slo" with: {
@@ -65,6 +66,7 @@
     notifications_slo_param_4: 58.64,
     notifications_slo_param_5: 14.86
   }
+  Escalates to "@slack-backend_3_5-oncall"
 
 "backend_3_5_notifications_slo_1":
   Guarantees 97.64% over 90d window as measured by "notifications_slo" with: {
@@ -75,6 +77,7 @@
     notifications_slo_param_4: 47.18,
     notifications_slo_param_5: 3.55
   }
+  Escalates to "@slack-backend_3_5-oncall"
 
 "backend_3_5_inventory_slo_0":
   Guarantees 98.39% over 90d window as measured by "inventory_slo" with: {
@@ -88,6 +91,7 @@
     inventory_slo_param_7: 77.99,
     req_1_field_0: "rtnxxpw"
   }
+  Escalates to "@slack-backend_3_5-oncall", "@pagerduty-backend_3_5"
 
 "backend_3_5_inventory_slo_1":
   Guarantees 96.19% over 90d window as measured by "inventory_slo" with: {
@@ -101,6 +105,7 @@
     inventory_slo_param_7: 87.1,
     req_1_field_0: "rtzsnw"
   }
+  Escalates to "@slack-backend_3_5-oncall"
 
 "backend_3_5_inventory_slo_2":
   Guarantees 99.94% over 7d window as measured by "inventory_slo" with: {
@@ -114,6 +119,7 @@
     inventory_slo_param_7: 70.2,
     req_1_field_0: "jvsbiuj"
   }
+  Escalates to "@slack-backend_3_5-oncall"
 
 "backend_3_5_inventory_slo_3":
   Guarantees 98.73% over 7d window as measured by "inventory_slo" with: {

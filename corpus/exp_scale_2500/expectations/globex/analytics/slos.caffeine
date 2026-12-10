@@ -17,6 +17,7 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 27.98
   }
+  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
 
 "analytics_1_17_recommendations_slo_2":
   Guarantees 95.19% over 90d window as measured by "recommendations_slo" with: {
@@ -47,6 +48,7 @@
     notifications_slo_param_4: 58.05,
     notifications_slo_param_5: 19.73
   }
+  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
 
 "analytics_1_17_notifications_slo_1":
   Guarantees 96.18% over 30d window as measured by "notifications_slo" with: {
@@ -83,6 +85,7 @@
     inventory_slo_param_7: 25.34,
     req_1_field_0: "xpjjqx"
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_profiles_slo_0":
   Guarantees 97.76% over 7d window as measured by "profiles_slo" with: {
@@ -109,6 +112,7 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "xszhyhmxplsai"
   }
+  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
 
 "analytics_1_17_gateway_slo_0":
   Guarantees 96.62% over 7d window as measured by "gateway_slo" with: {
@@ -121,6 +125,7 @@
     gateway_slo_param_6: 71.06,
     req_1_field_0: "dlhjmllrbr"
   }
+  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
 
 "analytics_1_17_gateway_slo_1":
   Guarantees 98.46% over 30d window as measured by "gateway_slo" with: {
@@ -133,6 +138,7 @@
     gateway_slo_param_6: 53.19,
     req_1_field_0: "jzcwkw"
   }
+  Escalates to "@slack-analytics_1_17-oncall"
 
 "analytics_9_17_catalog_slo_0":
   Guarantees 97.78% over 30d window as measured by "catalog_slo" with: {
@@ -163,6 +169,7 @@
     catalog_slo_param_4: 19.94,
     catalog_slo_param_5: 41.59
   }
+  Escalates to "@slack-analytics_9_17-oncall", "@pagerduty-analytics_9_17"
 
 "analytics_9_17_catalog_slo_3":
   Guarantees 98.93% over 7d window as measured by "catalog_slo" with: {
@@ -173,3 +180,4 @@
     catalog_slo_param_4: 69.86,
     catalog_slo_param_5: 2.39
   }
+  Escalates to "@slack-analytics_9_17-oncall", "@pagerduty-analytics_9_17"

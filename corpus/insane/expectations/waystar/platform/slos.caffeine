@@ -15,6 +15,7 @@
     req_2_field_0: false,
     req_2_field_1: "bgjgkysgbobpna"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_checkout_slo_1":
   Guarantees 97.9% over 30d window as measured by "checkout_slo" with: {
@@ -51,6 +52,7 @@
     req_2_field_0: true,
     req_2_field_1: "rkkcxw"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_checkout_slo_3":
   Guarantees 96.54% over 7d window as measured by "checkout_slo" with: {
@@ -105,6 +107,7 @@
     req_2_field_0: false,
     req_2_field_1: "pcozph"
   }
+  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
 
 "platform_checkout_slo_6":
   Guarantees 97.68% over 30d window as measured by "checkout_slo" with: {
@@ -195,6 +198,7 @@
     req_2_field_0: true,
     req_2_field_1: "sbrsqyvp"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_checkout_slo_11":
   Guarantees 97.62% over 7d window as measured by "checkout_slo" with: {
@@ -231,6 +235,7 @@
     req_2_field_0: true,
     req_2_field_1: "wyuunqobic"
   }
+  Escalates to "@slack-platform-oncall"
 
 "platform_checkout_slo_13":
   Guarantees 97.81% over 7d window as measured by "checkout_slo" with: {

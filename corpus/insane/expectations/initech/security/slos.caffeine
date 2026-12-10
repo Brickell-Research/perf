@@ -173,6 +173,7 @@
     circuit_breaker_slo_param_10: "wegwymyktsyhkn",
     circuit_breaker_slo_param_11: { key_0: false, key_1: true, key_2: false }
   }
+  Escalates to "@slack-security-oncall"
 
 "security_circuit_breaker_slo_11":
   Guarantees 96.67% over 90d window as measured by "circuit_breaker_slo" with: {

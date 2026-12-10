@@ -7,6 +7,7 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 7344
   }
+  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
 
 "search_1_13_search_slo_0":
   Guarantees 95.08% over 90d window as measured by "search_slo" with: {

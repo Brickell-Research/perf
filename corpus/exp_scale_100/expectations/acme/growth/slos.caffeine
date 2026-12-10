@@ -33,6 +33,7 @@
     orders_slo_param_2: 211,
     orders_slo_param_3: "jdhxe"
   }
+  Escalates to "@slack-growth_0_2-oncall"
 
 "growth_0_2_orders_slo_3":
   Guarantees 95.5% over 90d window as measured by "orders_slo" with: {

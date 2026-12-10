@@ -7,6 +7,7 @@
     search_slo_param_4: "draft",
     req_1_field_0: "tszseataqnij"
   }
+  Escalates to "@slack-infrastructure_1_3-oncall"
 
 "infrastructure_1_3_search_slo_1":
   Guarantees 97.79% over 30d window as measured by "search_slo" with: {
@@ -132,6 +133,7 @@
     notifications_slo_param_4: 15.89,
     notifications_slo_param_5: 44.57
   }
+  Escalates to "@slack-infrastructure_1_3-oncall", "@pagerduty-infrastructure_1_3"
 
 "infrastructure_1_3_notifications_slo_1":
   Guarantees 99.13% over 90d window as measured by "notifications_slo" with: {
@@ -162,6 +164,7 @@
     notifications_slo_param_4: 59.54,
     notifications_slo_param_5: 15.43
   }
+  Escalates to "@slack-infrastructure_1_3-oncall"
 
 "infrastructure_1_3_notifications_slo_4":
   Guarantees 95.03% over 30d window as measured by "notifications_slo" with: {

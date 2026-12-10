@@ -27,6 +27,7 @@
     backup_service_slo_param_9: 91.72,
     backup_service_slo_param_10: 29.53
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_backup_service_slo_2":
   Guarantees 96.08% over 30d window as measured by "backup_service_slo" with: {
@@ -117,6 +118,7 @@
     backup_service_slo_param_9: 74.08,
     backup_service_slo_param_10: 80.34
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_backup_service_slo_8":
   Guarantees 97.18% over 7d window as measured by "backup_service_slo" with: {
@@ -132,6 +134,7 @@
     backup_service_slo_param_9: 48.83,
     backup_service_slo_param_10: 57.2
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_backup_service_slo_9":
   Guarantees 99.09% over 30d window as measured by "backup_service_slo" with: {
@@ -162,6 +165,7 @@
     backup_service_slo_param_9: 64.97,
     backup_service_slo_param_10: 89.85
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_backup_service_slo_11":
   Guarantees 96.33% over 7d window as measured by "backup_service_slo" with: {
@@ -207,6 +211,7 @@
     backup_service_slo_param_9: 86.02,
     backup_service_slo_param_10: 87.7
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_backup_service_slo_14":
   Guarantees 98.72% over 90d window as measured by "backup_service_slo" with: {
@@ -222,6 +227,7 @@
     backup_service_slo_param_9: 85.56,
     backup_service_slo_param_10: 44.48
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_backup_service_slo_15":
   Guarantees 97.81% over 30d window as measured by "backup_service_slo" with: {
@@ -237,6 +243,7 @@
     backup_service_slo_param_9: 52.12,
     backup_service_slo_param_10: 93.4
   }
+  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
 
 "networking_backup_service_slo_16":
   Guarantees 98.2% over 90d window as measured by "backup_service_slo" with: {
@@ -252,6 +259,7 @@
     backup_service_slo_param_9: 55.43,
     backup_service_slo_param_10: 84.15
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_backup_service_slo_17":
   Guarantees 96.69% over 7d window as measured by "backup_service_slo" with: {
@@ -312,6 +320,7 @@
     backup_service_slo_param_9: 44.96,
     backup_service_slo_param_10: 36.2
   }
+  Escalates to "@slack-networking-oncall"
 
 "networking_backup_service_slo_21":
   Guarantees 99.64% over 30d window as measured by "backup_service_slo" with: {

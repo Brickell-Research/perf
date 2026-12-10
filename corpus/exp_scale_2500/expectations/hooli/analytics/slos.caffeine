@@ -37,6 +37,7 @@
     notifications_slo_param_4: 17.26,
     notifications_slo_param_5: 2.82
   }
+  Escalates to "@slack-analytics_3_17-oncall", "@pagerduty-analytics_3_17"
 
 "analytics_3_17_notifications_slo_1":
   Guarantees 99.95% over 90d window as measured by "notifications_slo" with: {
@@ -77,6 +78,7 @@
     notifications_slo_param_4: 73.48,
     notifications_slo_param_5: 54.24
   }
+  Escalates to "@slack-analytics_3_17-oncall", "@pagerduty-analytics_3_17"
 
 "analytics_3_17_cart_slo_0":
   Guarantees 98.07% over 30d window as measured by "cart_slo" with: {
@@ -207,6 +209,7 @@
     req_0_field_1: true,
     req_0_field_2: 56.13
   }
+  Escalates to "@slack-analytics_11_17-oncall"
 
 "analytics_11_17_profiles_slo_0":
   Guarantees 95.21% over 90d window as measured by "profiles_slo" with: {

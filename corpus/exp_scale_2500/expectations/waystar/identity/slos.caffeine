@@ -7,6 +7,7 @@
     analytics_slo_param_4: 62.23,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-identity_5_15-oncall", "@pagerduty-identity_5_15"
 
 "identity_5_15_analytics_slo_1":
   Guarantees 97.21% over 7d window as measured by "analytics_slo" with: {
@@ -47,3 +48,4 @@
     analytics_slo_param_4: 99.46,
     analytics_slo_param_5: 10
   }
+  Escalates to "@slack-identity_5_15-oncall", "@pagerduty-identity_5_15"

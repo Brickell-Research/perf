@@ -19,6 +19,7 @@
     event_bus_slo_param_5: [true],
     event_bus_slo_param_6: 55.27
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_event_bus_slo_2":
   Guarantees 97.61% over 7d window as measured by "event_bus_slo" with: {
@@ -41,6 +42,7 @@
     event_bus_slo_param_5: [false, true],
     event_bus_slo_param_6: 50.8
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_4":
   Guarantees 95.13% over 7d window as measured by "event_bus_slo" with: {
@@ -63,6 +65,7 @@
     event_bus_slo_param_5: [true],
     event_bus_slo_param_6: 3.09
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_6":
   Guarantees 95.58% over 30d window as measured by "event_bus_slo" with: {
@@ -107,6 +110,7 @@
     event_bus_slo_param_5: [true, false],
     event_bus_slo_param_6: 28.89
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_10":
   Guarantees 96.05% over 7d window as measured by "event_bus_slo" with: {
@@ -118,6 +122,7 @@
     event_bus_slo_param_5: [false, true, false],
     event_bus_slo_param_6: 93.93
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_11":
   Guarantees 97.15% over 90d window as measured by "event_bus_slo" with: {
@@ -151,6 +156,7 @@
     event_bus_slo_param_5: [true, false, false, false],
     event_bus_slo_param_6: 83.21
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_event_bus_slo_14":
   Guarantees 98.74% over 30d window as measured by "event_bus_slo" with: {
@@ -184,6 +190,7 @@
     event_bus_slo_param_5: [false, true, false],
     event_bus_slo_param_6: 43.18
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_event_bus_slo_17":
   Guarantees 96.46% over 7d window as measured by "event_bus_slo" with: {
@@ -206,6 +213,7 @@
     event_bus_slo_param_5: [false, false, false],
     event_bus_slo_param_6: 56.48
   }
+  Escalates to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_19":
   Guarantees 95.25% over 30d window as measured by "event_bus_slo" with: {
@@ -228,6 +236,7 @@
     event_bus_slo_param_5: [false, false],
     event_bus_slo_param_6: 35.12
   }
+  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
 
 "commerce_event_bus_slo_21":
   Guarantees 99.72% over 7d window as measured by "event_bus_slo" with: {

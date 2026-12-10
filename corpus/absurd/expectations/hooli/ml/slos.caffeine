@@ -23,6 +23,7 @@
     cdn_slo_param_7: 56.0,
     cdn_slo_param_8: 71.39
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_cdn_slo_2":
   Guarantees 97.15% over 7d window as measured by "cdn_slo" with: {
@@ -114,6 +115,7 @@
     cdn_slo_param_7: 60.56,
     cdn_slo_param_8: 66.48
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_cdn_slo_9":
   Guarantees 99.41% over 90d window as measured by "cdn_slo" with: {
@@ -153,6 +155,7 @@
     cdn_slo_param_7: 51.75,
     cdn_slo_param_8: 57.28
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_cdn_slo_12":
   Guarantees 99.51% over 90d window as measured by "cdn_slo" with: {
@@ -166,6 +169,7 @@
     cdn_slo_param_7: 49.39,
     cdn_slo_param_8: 73.62
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_cdn_slo_13":
   Guarantees 99.1% over 30d window as measured by "cdn_slo" with: {
@@ -179,6 +183,7 @@
     cdn_slo_param_7: 53.96,
     cdn_slo_param_8: 44.21
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_cdn_slo_14":
   Guarantees 97.31% over 7d window as measured by "cdn_slo" with: {
@@ -205,6 +210,7 @@
     cdn_slo_param_7: 55.08,
     cdn_slo_param_8: 81.76
   }
+  Escalates to "@slack-ml-oncall"
 
 "ml_cdn_slo_16":
   Guarantees 99.19% over 90d window as measured by "cdn_slo" with: {
@@ -283,6 +289,7 @@
     cdn_slo_param_7: 55.91,
     cdn_slo_param_8: 11.27
   }
+  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
 
 "ml_cdn_slo_22":
   Guarantees 96.87% over 30d window as measured by "cdn_slo" with: {

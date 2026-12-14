@@ -49,7 +49,9 @@
     cdn_slo_param_7: 51.75,
     cdn_slo_param_8: 93.98
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_cdn_slo_4":
   Guarantees 99.14% over 7d window as measured by "cdn_slo" with: {
@@ -263,7 +265,9 @@
     cdn_slo_param_7: 58.85,
     cdn_slo_param_8: 61.14
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_cdn_slo_20":
   Guarantees 95.17% over 90d window as measured by "cdn_slo" with: {
@@ -330,4 +334,6 @@
     cdn_slo_param_7: 49.06,
     cdn_slo_param_8: 88.69
   }
-  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-growth"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"

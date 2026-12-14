@@ -93,7 +93,9 @@
     checkout_slo_param_3: 18.93,
     req_2_field_0: "epyjovilakbion"
   }
-  Escalates to "@slack-analytics_5_17-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-analytics_5_17-oncall"
+  Escalates burn when above 6x for 6h to "@slack-analytics_5_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_5_17-oncall"
 
 "analytics_5_17_checkout_slo_1":
   Guarantees 95.06% over 7d window as measured by "checkout_slo" with: {

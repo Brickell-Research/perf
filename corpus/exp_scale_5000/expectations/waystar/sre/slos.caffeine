@@ -17,7 +17,9 @@
     search_slo_param_4: "active",
     req_1_field_0: "wohncumlnolyn"
   }
-  Escalates to "@slack-sre_5_11-oncall", "@pagerduty-sre_5_11"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-sre_5_11"
+  Escalates burn when above 10.8x for 6h to "@slack-sre_5_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_5_11-oncall"
 
 "sre_5_11_messaging_slo_0":
   Guarantees 96.46% over 90d window as measured by "messaging_slo" with: {
@@ -85,7 +87,9 @@
     billing_slo_param_4: 43.52,
     billing_slo_param_5: 60.22
   }
-  Escalates to "@slack-sre_5_11-oncall", "@pagerduty-sre_5_11"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-sre_5_11"
+  Escalates burn when above 10.8x for 6h to "@slack-sre_5_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_5_11-oncall"
 
 "sre_13_11_gateway_slo_0":
   Guarantees 95.85% over 90d window as measured by "gateway_slo" with: {
@@ -147,7 +151,9 @@
     gateway_slo_param_6: 82.37,
     req_1_field_0: "pxsgnntofcrcgr"
   }
-  Escalates to "@slack-sre_13_11-oncall", "@pagerduty-sre_13_11"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-sre_13_11"
+  Escalates burn when above 6x for 6h to "@slack-sre_13_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_13_11-oncall"
 
 "sre_13_11_payments_slo_0":
   Guarantees 98.83% over 30d window as measured by "payments_slo" with: {

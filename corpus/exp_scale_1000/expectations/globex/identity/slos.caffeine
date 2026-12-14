@@ -16,7 +16,9 @@
     checkout_slo_param_3: 69.01,
     req_2_field_0: "vwvcgbibarmf"
   }
-  Escalates to "@slack-identity_1_15-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-identity_1_15-oncall"
+  Escalates burn when above 6x for 6h to "@slack-identity_1_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_1_15-oncall"
 
 "identity_1_15_logging_slo_0":
   Guarantees 96.67% over 7d window as measured by "logging_slo" with: {
@@ -124,7 +126,9 @@
     billing_slo_param_4: 57.13,
     billing_slo_param_5: 8.5
   }
-  Escalates to "@slack-identity_1_15-oncall", "@pagerduty-identity_1_15"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-identity_1_15"
+  Escalates burn when above 10.8x for 6h to "@slack-identity_1_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_1_15-oncall"
 
 "identity_1_15_users_slo_0":
   Guarantees 96.94% over 30d window as measured by "users_slo" with: {

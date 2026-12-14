@@ -8,7 +8,9 @@
     checkout_slo_param_5: "draft",
     checkout_slo_param_6: "active"
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_1":
   Guarantees 97.68% over 30d window as measured by "checkout_slo" with: {
@@ -20,7 +22,9 @@
     checkout_slo_param_5: "draft",
     checkout_slo_param_6: "published"
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_2":
   Guarantees 96.24% over 90d window as measured by "checkout_slo" with: {
@@ -162,7 +166,9 @@
     auth_slo_param_6: [84.71, 97.99],
     req_2_field_0: false
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_auth_slo_6":
   Guarantees 99.9% over 30d window as measured by "auth_slo" with: {
@@ -323,4 +329,6 @@
     payments_slo_param_11: ["uwzudd", "sumbpyhczeki", "mzpqdyxjoom"],
     req_2_field_0: true
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"

@@ -27,7 +27,9 @@
     data_warehouse_slo_param_9: 58.86,
     data_warehouse_slo_param_10: 624
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity"
+  Escalates burn when above 6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_data_warehouse_slo_2":
   Guarantees 97.3% over 30d window as measured by "data_warehouse_slo" with: {
@@ -121,7 +123,9 @@
     data_warehouse_slo_param_9: 53.22,
     data_warehouse_slo_param_10: 1665
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity"
+  Escalates burn when above 6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_data_warehouse_slo_8":
   Guarantees 98.22% over 7d window as measured by "data_warehouse_slo" with: {
@@ -213,7 +217,9 @@
     data_warehouse_slo_param_9: 50.21,
     data_warehouse_slo_param_10: 1438
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity"
+  Escalates burn when above 6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_data_warehouse_slo_14":
   Guarantees 95.83% over 90d window as measured by "data_warehouse_slo" with: {
@@ -259,7 +265,9 @@
     data_warehouse_slo_param_9: 48.26,
     data_warehouse_slo_param_10: 7203
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity"
+  Escalates burn when above 6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_data_warehouse_slo_17":
   Guarantees 98.75% over 7d window as measured by "data_warehouse_slo" with: {
@@ -275,7 +283,9 @@
     data_warehouse_slo_param_9: 54.35,
     data_warehouse_slo_param_10: 2576
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-identity"
+  Escalates burn when above 5.6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_data_warehouse_slo_18":
   Guarantees 98.17% over 90d window as measured by "data_warehouse_slo" with: {

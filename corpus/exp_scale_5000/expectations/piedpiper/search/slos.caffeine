@@ -12,7 +12,9 @@
     req_0_field_1: false,
     req_0_field_2: 93.15
   }
-  Escalates to "@slack-search_4_13-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-search_4_13-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-search_4_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_4_13-oncall"
 
 "search_4_13_inventory_slo_0":
   Guarantees 98.11% over 30d window as measured by "inventory_slo" with: {
@@ -26,7 +28,9 @@
     inventory_slo_param_7: 82.94,
     req_1_field_0: "dmhakdkmszqar"
   }
-  Escalates to "@slack-search_4_13-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search_4_13-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search_4_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_4_13-oncall"
 
 "search_4_13_inventory_slo_1":
   Guarantees 97.55% over 90d window as measured by "inventory_slo" with: {
@@ -64,7 +68,9 @@
     analytics_slo_param_4: 27.01,
     analytics_slo_param_5: 10
   }
-  Escalates to "@slack-search_4_13-oncall", "@pagerduty-search_4_13"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-search_4_13"
+  Escalates burn when above 10.8x for 6h to "@slack-search_4_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_4_13-oncall"
 
 "search_4_13_analytics_slo_1":
   Guarantees 96.62% over 7d window as measured by "analytics_slo" with: {
@@ -95,7 +101,9 @@
     analytics_slo_param_4: 23.41,
     analytics_slo_param_5: 78
   }
-  Escalates to "@slack-search_4_13-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search_4_13-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search_4_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_4_13-oncall"
 
 "search_12_13_analytics_slo_0":
   Guarantees 96.69% over 90d window as measured by "analytics_slo" with: {
@@ -234,7 +242,9 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 197
   }
-  Escalates to "@slack-search_20_13-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search_20_13-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search_20_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_20_13-oncall"
 
 "search_20_13_payments_slo_1":
   Guarantees 95.92% over 90d window as measured by "payments_slo" with: {

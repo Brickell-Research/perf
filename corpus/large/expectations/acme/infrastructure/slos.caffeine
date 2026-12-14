@@ -30,7 +30,9 @@
     notifications_slo_param_5: 89.99,
     req_1_field_0: 49.48
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_notifications_slo_3":
   Guarantees 97.14% over 7d window as measured by "notifications_slo" with: {

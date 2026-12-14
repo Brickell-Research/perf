@@ -114,7 +114,9 @@
     auth_slo_param_3: { key_0: 747, key_1: 5525 },
     auth_slo_param_4: "published"
   }
-  Escalates to "@slack-networking_0_19-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-networking_0_19-oncall"
+  Escalates burn when above 6x for 6h to "@slack-networking_0_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_0_19-oncall"
 
 "networking_0_19_auth_slo_1":
   Guarantees 99.52% over 90d window as measured by "auth_slo" with: {

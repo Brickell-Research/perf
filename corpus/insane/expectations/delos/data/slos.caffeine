@@ -97,7 +97,9 @@
     scheduler_slo_param_5: true,
     scheduler_slo_param_6: 46.02
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_scheduler_slo_9":
   Guarantees 98.69% over 7d window as measured by "scheduler_slo" with: {
@@ -109,7 +111,9 @@
     scheduler_slo_param_5: false,
     scheduler_slo_param_6: 54.76
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-data-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_scheduler_slo_10":
   Guarantees 96.04% over 7d window as measured by "scheduler_slo" with: {
@@ -143,7 +147,9 @@
     scheduler_slo_param_5: false,
     scheduler_slo_param_6: 34.3
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_scheduler_slo_13":
   Guarantees 99.64% over 7d window as measured by "scheduler_slo" with: {

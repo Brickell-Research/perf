@@ -72,7 +72,9 @@
     users_slo_param_3: ["fodyctomo", "kvjvcfcdyoi", "wxvxfv", "sbaeesoq"],
     users_slo_param_4: 36.94
   }
-  Escalates to "@slack-observability_4_18-oncall", "@pagerduty-observability_4_18"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-observability_4_18"
+  Escalates burn when above 5.6x for 6h to "@slack-observability_4_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_4_18-oncall"
 
 "observability_4_18_analytics_slo_0":
   Guarantees 99.32% over 90d window as measured by "analytics_slo" with: {
@@ -142,7 +144,9 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "fypmnk"
   }
-  Escalates to "@slack-observability_12_18-oncall", "@pagerduty-observability_12_18"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-observability_12_18"
+  Escalates burn when above 5.6x for 6h to "@slack-observability_12_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_12_18-oncall"
 
 "observability_12_18_messaging_slo_0":
   Guarantees 98.56% over 90d window as measured by "messaging_slo" with: {
@@ -167,7 +171,9 @@
     req_0_field_1: false,
     req_0_field_2: 60.02
   }
-  Escalates to "@slack-observability_12_18-oncall", "@pagerduty-observability_12_18"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-observability_12_18"
+  Escalates burn when above 10.8x for 6h to "@slack-observability_12_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_12_18-oncall"
 
 "observability_12_18_messaging_slo_2":
   Guarantees 95.75% over 7d window as measured by "messaging_slo" with: {

@@ -14,7 +14,9 @@
     audit_log_slo_param_11: "evwuqmjlfurgjy",
     req_4_field_0: 48.25
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_1":
   Guarantees 98.9% over 30d window as measured by "audit_log_slo" with: {
@@ -100,7 +102,9 @@
     audit_log_slo_param_11: "ryjyqqrsmvcouxn",
     req_4_field_0: 8.85
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_6":
   Guarantees 99.96% over 7d window as measured by "audit_log_slo" with: {
@@ -118,7 +122,9 @@
     audit_log_slo_param_11: "egdzzgdcsvlasn",
     req_4_field_0: 99.96
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_7":
   Guarantees 96.91% over 7d window as measured by "audit_log_slo" with: {
@@ -205,7 +211,9 @@
     audit_log_slo_param_11: "zembo",
     req_4_field_0: 58.91
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_12":
   Guarantees 99.25% over 90d window as measured by "audit_log_slo" with: {
@@ -223,7 +231,9 @@
     audit_log_slo_param_11: "ocjlczllmzldx",
     req_4_field_0: 7.14
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_13":
   Guarantees 98.91% over 90d window as measured by "audit_log_slo" with: {
@@ -241,7 +251,9 @@
     audit_log_slo_param_11: "xkbfdv",
     req_4_field_0: 98.69
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_audit_log_slo_14":
   Guarantees 95.23% over 7d window as measured by "audit_log_slo" with: {

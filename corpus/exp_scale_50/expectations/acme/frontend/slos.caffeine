@@ -17,7 +17,9 @@
     catalog_slo_param_4: 83.99,
     catalog_slo_param_5: 64.95
   }
-  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend_0_6"
+  Escalates burn when above 6x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_catalog_slo_2":
   Guarantees 95.71% over 30d window as measured by "catalog_slo" with: {

@@ -8,7 +8,9 @@
     req_0_field_1: false,
     req_0_field_2: 21.45
   }
-  Escalates to "@slack-messaging_3_14-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging_3_14-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging_3_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_3_14-oncall"
 
 "messaging_3_14_scheduler_slo_1":
   Guarantees 99.85% over 90d window as measured by "scheduler_slo" with: {
@@ -41,7 +43,9 @@
     req_0_field_1: true,
     req_0_field_2: 7.84
   }
-  Escalates to "@slack-messaging_19_14-oncall", "@pagerduty-messaging_19_14"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-messaging_19_14"
+  Escalates burn when above 10.8x for 6h to "@slack-messaging_19_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_19_14-oncall"
 
 "messaging_19_14_scheduler_slo_1":
   Guarantees 98.14% over 30d window as measured by "scheduler_slo" with: {
@@ -74,7 +78,9 @@
     users_slo_param_3: ["quupgtwtnvn", "knthhbimlcgjw", "dgdssnpkj", "hubtkcqfxism"],
     users_slo_param_4: 75.76
   }
-  Escalates to "@slack-messaging_19_14-oncall", "@pagerduty-messaging_19_14"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-messaging_19_14"
+  Escalates burn when above 5.6x for 6h to "@slack-messaging_19_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_19_14-oncall"
 
 "messaging_19_14_users_slo_1":
   Guarantees 95.05% over 90d window as measured by "users_slo" with: {

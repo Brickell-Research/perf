@@ -5,4 +5,6 @@
     orders_slo_param_2: 80,
     orders_slo_param_3: "tytsdqgcddhfqya"
   }
-  Escalates to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"

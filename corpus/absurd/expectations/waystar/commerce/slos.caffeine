@@ -36,7 +36,9 @@
     messaging_slo_param_7: 64.25,
     messaging_slo_param_8: "dpdjaxfdkg"
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_messaging_slo_3":
   Guarantees 96.83% over 7d window as measured by "messaging_slo" with: {
@@ -78,7 +80,9 @@
     messaging_slo_param_7: 15.78,
     messaging_slo_param_8: "mqpnlryyo"
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_messaging_slo_6":
   Guarantees 96.27% over 30d window as measured by "messaging_slo" with: {
@@ -92,7 +96,9 @@
     messaging_slo_param_7: 89.78,
     messaging_slo_param_8: "wgualzuxnwnof"
   }
-  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-commerce"
+  Escalates burn when above 6x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_messaging_slo_7":
   Guarantees 95.06% over 30d window as measured by "messaging_slo" with: {

@@ -97,7 +97,9 @@
     orders_slo_param_2: 422,
     orders_slo_param_3: "dimcliuz"
   }
-  Escalates to "@slack-reliability_2_9-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-reliability_2_9-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability_2_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_2_9-oncall"
 
 "reliability_2_9_orders_slo_4":
   Guarantees 99.03% over 90d window as measured by "orders_slo" with: {
@@ -106,4 +108,6 @@
     orders_slo_param_2: 51,
     orders_slo_param_3: "fwedt"
   }
-  Escalates to "@slack-reliability_2_9-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-reliability_2_9-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability_2_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_2_9-oncall"

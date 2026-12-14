@@ -63,7 +63,9 @@
     ab_testing_slo_param_7: 63.96,
     ab_testing_slo_param_8: 47.13
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_ab_testing_slo_5":
   Guarantees 97.93% over 7d window as measured by "ab_testing_slo" with: {
@@ -155,7 +157,9 @@
     ab_testing_slo_param_7: 4.9,
     ab_testing_slo_param_8: 53.61
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-payments"
+  Escalates burn when above 5.6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_ab_testing_slo_12":
   Guarantees 99.55% over 7d window as measured by "ab_testing_slo" with: {
@@ -169,7 +173,9 @@
     ab_testing_slo_param_7: 29.65,
     ab_testing_slo_param_8: 55.2
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_ab_testing_slo_13":
   Guarantees 96.69% over 30d window as measured by "ab_testing_slo" with: {

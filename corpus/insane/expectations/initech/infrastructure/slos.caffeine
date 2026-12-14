@@ -12,7 +12,9 @@
     req_2_field_0: false,
     req_2_field_1: "jruuthiseqmqp"
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_1":
   Guarantees 98.08% over 90d window as measured by "ml_inference_slo" with: {
@@ -118,7 +120,9 @@
     req_2_field_0: true,
     req_2_field_1: "ydnslwkpocncnfy"
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_ml_inference_slo_7":
   Guarantees 98.71% over 7d window as measured by "ml_inference_slo" with: {

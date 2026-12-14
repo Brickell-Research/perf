@@ -21,7 +21,9 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "zyymhdnoroobx"
   }
-  Escalates to "@slack-analytics_3_17-oncall", "@pagerduty-analytics_3_17"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-analytics_3_17"
+  Escalates burn when above 6x for 6h to "@slack-analytics_3_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_3_17-oncall"
 
 "analytics_3_17_shipping_slo_2":
   Guarantees 96.73% over 90d window as measured by "shipping_slo" with: {
@@ -34,7 +36,9 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "iietbbqkgffozwk"
   }
-  Escalates to "@slack-analytics_3_17-oncall", "@pagerduty-analytics_3_17"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics_3_17"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics_3_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_3_17-oncall"
 
 "analytics_3_17_shipping_slo_3":
   Guarantees 95.9% over 90d window as measured by "shipping_slo" with: {

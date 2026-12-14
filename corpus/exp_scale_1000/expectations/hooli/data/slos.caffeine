@@ -6,7 +6,9 @@
     checkout_slo_param_3: 54.06,
     req_2_field_0: "vepqdc"
   }
-  Escalates to "@slack-data_3_7-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-data_3_7-oncall"
+  Escalates burn when above 6x for 6h to "@slack-data_3_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_3_7-oncall"
 
 "data_3_7_checkout_slo_1":
   Guarantees 99.43% over 30d window as measured by "checkout_slo" with: {
@@ -35,4 +37,6 @@
     checkout_slo_param_3: 15.96,
     req_2_field_0: "ucyvdser"
   }
-  Escalates to "@slack-data_3_7-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-data_3_7-oncall"
+  Escalates burn when above 6x for 6h to "@slack-data_3_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_3_7-oncall"

@@ -174,7 +174,9 @@
     catalog_slo_param_4: 87.73,
     catalog_slo_param_5: 40.69
   }
-  Escalates to "@slack-security_22_8-oncall", "@pagerduty-security_22_8"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security_22_8"
+  Escalates burn when above 10.8x for 6h to "@slack-security_22_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_22_8-oncall"
 
 "security_22_8_checkout_slo_0":
   Guarantees 97.73% over 30d window as measured by "checkout_slo" with: {
@@ -314,4 +316,6 @@
     notifications_slo_param_4: 45.77,
     notifications_slo_param_5: 60.58
   }
-  Escalates to "@slack-security_22_8-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-security_22_8-oncall"
+  Escalates burn when above 6x for 6h to "@slack-security_22_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_22_8-oncall"

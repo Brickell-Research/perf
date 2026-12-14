@@ -16,7 +16,9 @@
     auth_slo_param_3: { key_0: 7512, key_1: 3175, key_2: 1950 },
     auth_slo_param_4: "published"
   }
-  Escalates to "@slack-security_1_8-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-security_1_8-oncall"
+  Escalates burn when above 6x for 6h to "@slack-security_1_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_1_8-oncall"
 
 "security_1_8_auth_slo_1":
   Guarantees 97.6% over 30d window as measured by "auth_slo" with: {
@@ -72,7 +74,9 @@
     billing_slo_param_4: 42.67,
     billing_slo_param_5: 39.6
   }
-  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security_1_8"
+  Escalates burn when above 6x for 6h to "@slack-security_1_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_1_8-oncall"
 
 "security_1_8_billing_slo_1":
   Guarantees 96.67% over 30d window as measured by "billing_slo" with: {
@@ -83,7 +87,9 @@
     billing_slo_param_4: 64.86,
     billing_slo_param_5: 17.72
   }
-  Escalates to "@slack-security_1_8-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-security_1_8-oncall"
+  Escalates burn when above 6x for 6h to "@slack-security_1_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_1_8-oncall"
 
 "security_1_8_billing_slo_2":
   Guarantees 95.75% over 7d window as measured by "billing_slo" with: {

@@ -296,7 +296,9 @@
     intrusion_detection_slo_param_8: [false, false, true],
     intrusion_detection_slo_param_9: 20.59
   }
-  Escalates to "@slack-data-oncall", "@pagerduty-data"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-data"
+  Escalates burn when above 6x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_intrusion_detection_slo_21":
   Guarantees 98.85% over 7d window as measured by "intrusion_detection_slo" with: {

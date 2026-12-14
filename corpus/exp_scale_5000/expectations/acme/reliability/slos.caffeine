@@ -172,7 +172,9 @@
     catalog_slo_param_4: 85.77,
     catalog_slo_param_5: 54.14
   }
-  Escalates to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-reliability_24_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_24_9-oncall"
 
 "reliability_24_9_catalog_slo_2":
   Guarantees 96.8% over 30d window as measured by "catalog_slo" with: {
@@ -183,7 +185,9 @@
     catalog_slo_param_4: 75.57,
     catalog_slo_param_5: 23.29
   }
-  Escalates to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability_24_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_24_9-oncall"
 
 "reliability_24_9_catalog_slo_3":
   Guarantees 99.85% over 7d window as measured by "catalog_slo" with: {
@@ -194,7 +198,9 @@
     catalog_slo_param_4: 35.69,
     catalog_slo_param_5: 47.71
   }
-  Escalates to "@slack-reliability_24_9-oncall", "@pagerduty-reliability_24_9"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-reliability_24_9"
+  Escalates burn when above 5.6x for 6h to "@slack-reliability_24_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_24_9-oncall"
 
 "reliability_24_9_catalog_slo_4":
   Guarantees 95.14% over 7d window as measured by "catalog_slo" with: {
@@ -216,7 +222,9 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "zsimexsogwk"
   }
-  Escalates to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-reliability_24_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_24_9-oncall"
 
 "reliability_24_9_profiles_slo_1":
   Guarantees 97.4% over 90d window as measured by "profiles_slo" with: {
@@ -243,4 +251,6 @@
     req_0_field_1: false,
     req_0_field_2: 40.61
   }
-  Escalates to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-reliability_24_9-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-reliability_24_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_24_9-oncall"

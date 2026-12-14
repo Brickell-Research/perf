@@ -70,7 +70,9 @@
     req_0_field_1: true,
     req_0_field_2: 40.86
   }
-  Escalates to "@slack-mobile_3_4-oncall", "@pagerduty-mobile_3_4"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile_3_4"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_3_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_3_4-oncall"
 
 "mobile_3_4_logging_slo_1":
   Guarantees 95.16% over 30d window as measured by "logging_slo" with: {

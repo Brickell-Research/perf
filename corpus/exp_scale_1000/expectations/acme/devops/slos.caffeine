@@ -84,7 +84,9 @@
     users_slo_param_3: ["mogmvmyktm", "kxzamynzzf", "tiuztoucd"],
     users_slo_param_4: 36.01
   }
-  Escalates to "@slack-devops_0_10-oncall", "@pagerduty-devops_0_10"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-devops_0_10"
+  Escalates burn when above 6x for 6h to "@slack-devops_0_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_0_10-oncall"
 
 "devops_0_10_users_slo_4":
   Guarantees 98.72% over 90d window as measured by "users_slo" with: {

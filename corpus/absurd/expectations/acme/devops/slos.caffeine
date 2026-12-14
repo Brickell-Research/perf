@@ -132,7 +132,9 @@
     billing_slo_param_5: 9444,
     billing_slo_param_6: 67.54
   }
-  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-devops"
+  Escalates burn when above 6x for 6h to "@slack-devops-oncall"
+  Escalates silence when longer than 30m to "@slack-devops-oncall"
 
 "devops_billing_slo_12":
   Guarantees 96.54% over 7d window as measured by "billing_slo" with: {
@@ -155,7 +157,9 @@
     billing_slo_param_5: 7093,
     billing_slo_param_6: 50.83
   }
-  Escalates to "@slack-devops-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-devops-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-devops-oncall"
+  Escalates silence when longer than 30m to "@slack-devops-oncall"
 
 "devops_billing_slo_14":
   Guarantees 96.57% over 30d window as measured by "billing_slo" with: {

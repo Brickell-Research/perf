@@ -78,7 +78,9 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 40.76
   }
-  Escalates to "@slack-growth_5_2-oncall", "@pagerduty-growth_5_2"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-growth_5_2"
+  Escalates burn when above 5.6x for 6h to "@slack-growth_5_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_5_2-oncall"
 
 "growth_5_2_recommendations_slo_2":
   Guarantees 98.86% over 30d window as measured by "recommendations_slo" with: {
@@ -237,7 +239,9 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 981
   }
-  Escalates to "@slack-growth_13_2-oncall", "@pagerduty-growth_13_2"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-growth_13_2"
+  Escalates burn when above 10.8x for 6h to "@slack-growth_13_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_13_2-oncall"
 
 "growth_13_2_payments_slo_3":
   Guarantees 95.68% over 7d window as measured by "payments_slo" with: {
@@ -258,4 +262,6 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 4288
   }
-  Escalates to "@slack-growth_13_2-oncall", "@pagerduty-growth_13_2"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-growth_13_2"
+  Escalates burn when above 10.8x for 6h to "@slack-growth_13_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_13_2-oncall"

@@ -23,6 +23,11 @@ CORPUS_DIR = os.path.join(PERF_DIR, "corpus")
 random.seed(42)
 # Separate stream so adding escalations doesn't shift the main seeded corpus.
 _escalation_rng = random.Random(7)
+# Separate again so escalation kinds don't shift which expectations escalate.
+_escalation_kind_rng = random.Random(11)
+
+# Datadog's recommended fast/slow burn rates per SLO window.
+BURN_RATES = {7: (16.8, 5.6), 30: (14.4, 6), 90: (21.6, 10.8)}
 
 # --- Name pools ---
 SERVICES = [
@@ -454,7 +459,19 @@ def gen_expectation_file(measurement_name, fields, num_expectations, org, team):
             targets = [f'"@slack-{team}-oncall"']
             if _escalation_rng.random() < 0.5:
                 targets.append(f'"@pagerduty-{team}"')
-            lines.append(f"  Escalates to {', '.join(targets)}")
+            if _escalation_kind_rng.random() < 0.5:
+                lines.append(f"  Escalates to {', '.join(targets)}")
+            else:
+                fast, slow = BURN_RATES[window]
+                lines.append(
+                    f"  Escalates burn when above {fast}x for 1h to {targets[-1]}"
+                )
+                lines.append(
+                    f"  Escalates burn when above {slow}x for 6h to {targets[0]}"
+                )
+                lines.append(
+                    f"  Escalates silence when longer than 30m to {targets[0]}"
+                )
         # Blank line between items (formatter style)
         lines.append("")
 

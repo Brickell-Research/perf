@@ -13,7 +13,9 @@
     req_4_field_0: "ogbcknaliegzwcj",
     req_4_field_1: 89.25
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_1":
   Guarantees 98.36% over 90d window as measured by "etl_pipeline_slo" with: {
@@ -62,7 +64,9 @@
     req_4_field_0: "dsgxpnghzzjxzjm",
     req_4_field_1: 63.22
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_4":
   Guarantees 96.04% over 7d window as measured by "etl_pipeline_slo" with: {
@@ -352,7 +356,9 @@
     req_4_field_0: "lzeoarqimqr",
     req_4_field_1: 18.66
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_21":
   Guarantees 95.37% over 30d window as measured by "etl_pipeline_slo" with: {
@@ -385,7 +391,9 @@
     req_4_field_0: "kjkhmztdiz",
     req_4_field_1: 40.06
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_23":
   Guarantees 97.13% over 7d window as measured by "etl_pipeline_slo" with: {

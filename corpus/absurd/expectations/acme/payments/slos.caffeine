@@ -57,7 +57,9 @@
     auth_slo_param_6: true,
     auth_slo_param_7: false
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_auth_slo_5":
   Guarantees 96.62% over 7d window as measured by "auth_slo" with: {
@@ -131,7 +133,9 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_auth_slo_11":
   Guarantees 96.66% over 90d window as measured by "auth_slo" with: {
@@ -266,7 +270,9 @@
     auth_slo_param_6: true,
     auth_slo_param_7: true
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-payments"
+  Escalates burn when above 5.6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_auth_slo_22":
   Guarantees 97.68% over 30d window as measured by "auth_slo" with: {

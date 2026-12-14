@@ -48,7 +48,9 @@
     orders_slo_param_2: 424,
     orders_slo_param_3: "yxstinmdlshzkc"
   }
-  Escalates to "@slack-backend_9_5-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-backend_9_5-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-backend_9_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_9_5-oncall"
 
 "backend_17_5_payments_slo_0":
   Guarantees 99.68% over 7d window as measured by "payments_slo" with: {
@@ -59,7 +61,9 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 8704
   }
-  Escalates to "@slack-backend_17_5-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-backend_17_5-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-backend_17_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_17_5-oncall"
 
 "backend_17_5_orders_slo_0":
   Guarantees 99.43% over 30d window as measured by "orders_slo" with: {
@@ -85,7 +89,9 @@
     orders_slo_param_2: 283,
     orders_slo_param_3: "dlvflrhdbg"
   }
-  Escalates to "@slack-backend_17_5-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-backend_17_5-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-backend_17_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_17_5-oncall"
 
 "backend_17_5_orders_slo_3":
   Guarantees 97.54% over 30d window as measured by "orders_slo" with: {

@@ -9,7 +9,9 @@
     cache_slo_param_6: 5726,
     cache_slo_param_7: ["arugni"]
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-platform"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_cache_slo_1":
   Guarantees 98.31% over 90d window as measured by "cache_slo" with: {
@@ -170,7 +172,9 @@
     cache_slo_param_6: 597,
     cache_slo_param_7: ["mneagxzewgd", "wbwaozlsfhny", "xfnsvjkyikss"]
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-platform"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_cache_slo_14":
   Guarantees 96.69% over 30d window as measured by "cache_slo" with: {

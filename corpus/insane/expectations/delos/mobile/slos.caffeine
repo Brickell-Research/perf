@@ -70,7 +70,9 @@
     req_0_field_0: true,
     req_0_field_1: true
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_cart_slo_4":
   Guarantees 98.63% over 30d window as measured by "cart_slo" with: {
@@ -217,7 +219,9 @@
     req_0_field_0: true,
     req_0_field_1: false
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_cart_slo_12":
   Guarantees 99.53% over 7d window as measured by "cart_slo" with: {

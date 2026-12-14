@@ -48,7 +48,9 @@
     notifications_slo_param_4: 43.07,
     notifications_slo_param_5: 2.83
   }
-  Escalates to "@slack-devops_5_10-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-devops_5_10-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_5_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_5_10-oncall"
 
 "devops_5_10_notifications_slo_3":
   Guarantees 96.08% over 90d window as measured by "notifications_slo" with: {
@@ -80,7 +82,9 @@
     users_slo_param_3: ["njyjfaftqufyscd"],
     users_slo_param_4: 33.01
   }
-  Escalates to "@slack-devops_5_10-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-devops_5_10-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_5_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_5_10-oncall"
 
 "devops_5_10_checkout_slo_0":
   Guarantees 97.7% over 30d window as measured by "checkout_slo" with: {

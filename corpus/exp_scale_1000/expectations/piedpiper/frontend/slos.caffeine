@@ -27,7 +27,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "yuwynlvznhg"
   }
-  Escalates to "@slack-frontend_4_6-oncall", "@pagerduty-frontend_4_6"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-frontend_4_6"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend_4_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_search_slo_3":
   Guarantees 99.74% over 7d window as measured by "search_slo" with: {
@@ -60,7 +62,9 @@
     req_0_field_1: true,
     req_0_field_2: 3.93
   }
-  Escalates to "@slack-frontend_4_6-oncall", "@pagerduty-frontend_4_6"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend_4_6"
+  Escalates burn when above 6x for 6h to "@slack-frontend_4_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_messaging_slo_1":
   Guarantees 95.21% over 90d window as measured by "messaging_slo" with: {
@@ -159,7 +163,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 36.1
   }
-  Escalates to "@slack-frontend_4_6-oncall", "@pagerduty-frontend_4_6"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend_4_6"
+  Escalates burn when above 6x for 6h to "@slack-frontend_4_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_4_6-oncall"
 
 "frontend_4_6_analytics_slo_0":
   Guarantees 99.4% over 30d window as measured by "analytics_slo" with: {

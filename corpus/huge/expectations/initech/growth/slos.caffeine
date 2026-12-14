@@ -88,7 +88,9 @@
     pdf_generator_slo_param_7: [28.32, 9.32, 43.53],
     pdf_generator_slo_param_8: 54.91
   }
-  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-growth"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_pdf_generator_slo_7":
   Guarantees 99.22% over 90d window as measured by "pdf_generator_slo" with: {
@@ -102,7 +104,9 @@
     pdf_generator_slo_param_7: [10.02, 55.05, 1.99],
     pdf_generator_slo_param_8: 52.32
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_email_sender_slo_0":
   Guarantees 97.5% over 30d window as measured by "email_sender_slo" with: {
@@ -115,7 +119,9 @@
     email_sender_slo_param_6: 59.57,
     email_sender_slo_param_7: 3722
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_email_sender_slo_1":
   Guarantees 95.66% over 30d window as measured by "email_sender_slo" with: {
@@ -140,7 +146,9 @@
     email_sender_slo_param_6: 2.24,
     email_sender_slo_param_7: 6629
   }
-  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-growth"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_email_sender_slo_3":
   Guarantees 97.11% over 90d window as measured by "email_sender_slo" with: {
@@ -281,7 +289,9 @@
     sms_gateway_slo_param_5: 79.22,
     sms_gateway_slo_param_6: 81
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_sms_gateway_slo_7":
   Guarantees 98.24% over 30d window as measured by "sms_gateway_slo" with: {

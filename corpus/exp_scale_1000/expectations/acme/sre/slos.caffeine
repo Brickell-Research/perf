@@ -7,7 +7,9 @@
     notifications_slo_param_4: 62.81,
     notifications_slo_param_5: 30.81
   }
-  Escalates to "@slack-sre_0_11-oncall", "@pagerduty-sre_0_11"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-sre_0_11"
+  Escalates burn when above 10.8x for 6h to "@slack-sre_0_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_0_11-oncall"
 
 "sre_0_11_notifications_slo_1":
   Guarantees 97.75% over 30d window as measured by "notifications_slo" with: {
@@ -86,7 +88,9 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 1434
   }
-  Escalates to "@slack-sre_0_11-oncall", "@pagerduty-sre_0_11"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-sre_0_11"
+  Escalates burn when above 5.6x for 6h to "@slack-sre_0_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_0_11-oncall"
 
 "sre_0_11_payments_slo_1":
   Guarantees 98.61% over 30d window as measured by "payments_slo" with: {

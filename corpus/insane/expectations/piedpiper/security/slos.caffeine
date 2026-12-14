@@ -111,7 +111,9 @@
     compliance_checker_slo_param_9: "production",
     compliance_checker_slo_param_10: false
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-security"
+  Escalates burn when above 5.6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_compliance_checker_slo_7":
   Guarantees 99.94% over 90d window as measured by "compliance_checker_slo" with: {
@@ -127,7 +129,9 @@
     compliance_checker_slo_param_9: "test",
     compliance_checker_slo_param_10: true
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_compliance_checker_slo_8":
   Guarantees 95.54% over 30d window as measured by "compliance_checker_slo" with: {

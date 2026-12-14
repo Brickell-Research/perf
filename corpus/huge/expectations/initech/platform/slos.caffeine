@@ -78,7 +78,9 @@
     req_3_field_1: 4881,
     req_3_field_2: 2237
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_dns_resolver_slo_4":
   Guarantees 99.5% over 7d window as measured by "dns_resolver_slo" with: {

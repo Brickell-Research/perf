@@ -28,7 +28,9 @@
     billing_slo_param_4: 37.95,
     billing_slo_param_5: 11.76
   }
-  Escalates to "@slack-observability_0_18-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-observability_0_18-oncall"
+  Escalates burn when above 6x for 6h to "@slack-observability_0_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_0_18-oncall"
 
 "observability_0_18_notifications_slo_0":
   Guarantees 97.04% over 90d window as measured by "notifications_slo" with: {
@@ -76,7 +78,9 @@
     users_slo_param_3: ["dzivueifet", "tmluxykixi", "ifiarebajet", "xwsvbtaijjlaol"],
     users_slo_param_4: 28.24
   }
-  Escalates to "@slack-observability_0_18-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-observability_0_18-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-observability_0_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_0_18-oncall"
 
 "observability_0_18_users_slo_3":
   Guarantees 98.47% over 30d window as measured by "users_slo" with: {

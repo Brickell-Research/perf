@@ -8,7 +8,9 @@
     monitoring_slo_param_5: 21.31,
     monitoring_slo_param_6: 15.37
   }
-  Escalates to "@slack-networking_0_19-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-networking_0_19-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-networking_0_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_0_19-oncall"
 
 "networking_0_19_monitoring_slo_1":
   Guarantees 97.93% over 7d window as measured by "monitoring_slo" with: {
@@ -32,7 +34,9 @@
     monitoring_slo_param_5: 22.1,
     monitoring_slo_param_6: 34.6
   }
-  Escalates to "@slack-networking_0_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_0_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_0_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_0_19-oncall"
 
 "networking_0_19_notifications_slo_0":
   Guarantees 96.19% over 90d window as measured by "notifications_slo" with: {
@@ -125,7 +129,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "aetek"
   }
-  Escalates to "@slack-networking_16_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_16_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_16_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_16_19-oncall"
 
 "networking_16_19_billing_slo_0":
   Guarantees 97.92% over 7d window as measured by "billing_slo" with: {
@@ -147,7 +153,9 @@
     billing_slo_param_4: 35.14,
     billing_slo_param_5: 82.24
   }
-  Escalates to "@slack-networking_16_19-oncall", "@pagerduty-networking_16_19"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking_16_19"
+  Escalates burn when above 6x for 6h to "@slack-networking_16_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_16_19-oncall"
 
 "networking_16_19_billing_slo_2":
   Guarantees 97.96% over 7d window as measured by "billing_slo" with: {

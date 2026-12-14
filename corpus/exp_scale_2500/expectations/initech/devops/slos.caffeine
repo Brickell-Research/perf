@@ -26,7 +26,9 @@
     catalog_slo_param_4: 90.42,
     catalog_slo_param_5: 83.15
   }
-  Escalates to "@slack-devops_2_10-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-devops_2_10-oncall"
+  Escalates burn when above 6x for 6h to "@slack-devops_2_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_2_10-oncall"
 
 "devops_2_10_catalog_slo_2":
   Guarantees 96.92% over 30d window as measured by "catalog_slo" with: {
@@ -73,7 +75,9 @@
     orders_slo_param_2: 206,
     orders_slo_param_3: "svmdm"
   }
-  Escalates to "@slack-devops_2_10-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-devops_2_10-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_2_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_2_10-oncall"
 
 "devops_2_10_orders_slo_2":
   Guarantees 98.89% over 90d window as measured by "orders_slo" with: {
@@ -99,7 +103,9 @@
     orders_slo_param_2: 165,
     orders_slo_param_3: "bevjefjziv"
   }
-  Escalates to "@slack-devops_2_10-oncall", "@pagerduty-devops_2_10"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-devops_2_10"
+  Escalates burn when above 6x for 6h to "@slack-devops_2_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_2_10-oncall"
 
 "devops_2_10_notifications_slo_0":
   Guarantees 97.38% over 30d window as measured by "notifications_slo" with: {

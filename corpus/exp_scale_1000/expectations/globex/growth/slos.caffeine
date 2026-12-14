@@ -17,7 +17,9 @@
     users_slo_param_3: ["fnxqihgpwz", "ytfmdckzqa"],
     users_slo_param_4: 52.87
   }
-  Escalates to "@slack-growth_1_2-oncall", "@pagerduty-growth_1_2"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-growth_1_2"
+  Escalates burn when above 6x for 6h to "@slack-growth_1_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_1_2-oncall"
 
 "growth_1_2_users_slo_1":
   Guarantees 96.99% over 30d window as measured by "users_slo" with: {

@@ -71,7 +71,9 @@
     auth_slo_param_6: false,
     auth_slo_param_7: true
   }
-  Escalates to "@slack-sre-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-sre-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_auth_slo_6":
   Guarantees 98.01% over 90d window as measured by "auth_slo" with: {
@@ -157,7 +159,9 @@
     auth_slo_param_6: true,
     auth_slo_param_7: true
   }
-  Escalates to "@slack-sre-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-sre-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_auth_slo_13":
   Guarantees 98.78% over 90d window as measured by "auth_slo" with: {
@@ -182,7 +186,9 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
-  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-sre"
+  Escalates burn when above 10.8x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_auth_slo_15":
   Guarantees 98.77% over 30d window as measured by "auth_slo" with: {
@@ -304,4 +310,6 @@
     auth_slo_param_6: false,
     auth_slo_param_7: false
   }
-  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-sre"
+  Escalates burn when above 10.8x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"

@@ -10,7 +10,9 @@
     firewall_slo_param_7: 84,
     firewall_slo_param_8: 9677
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_1":
   Guarantees 99.59% over 90d window as measured by "firewall_slo" with: {
@@ -50,7 +52,9 @@
     firewall_slo_param_7: 106,
     firewall_slo_param_8: 1370
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_4":
   Guarantees 98.37% over 7d window as measured by "firewall_slo" with: {
@@ -169,7 +173,9 @@
     firewall_slo_param_7: 66,
     firewall_slo_param_8: 5038
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_13":
   Guarantees 98.45% over 30d window as measured by "firewall_slo" with: {
@@ -314,7 +320,9 @@
     firewall_slo_param_7: 67,
     firewall_slo_param_8: 2264
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_24":
   Guarantees 98.44% over 30d window as measured by "firewall_slo" with: {
@@ -328,4 +336,6 @@
     firewall_slo_param_7: 100,
     firewall_slo_param_8: 6946
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"

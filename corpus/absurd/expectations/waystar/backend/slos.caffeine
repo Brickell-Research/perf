@@ -240,7 +240,9 @@
     shipping_slo_param_9: 6676,
     shipping_slo_param_10: 88.56
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_shipping_slo_16":
   Guarantees 97.77% over 90d window as measured by "shipping_slo" with: {

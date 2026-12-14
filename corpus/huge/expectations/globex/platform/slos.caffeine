@@ -8,7 +8,9 @@
     gateway_slo_param_5: false,
     gateway_slo_param_6: false
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_gateway_slo_1":
   Guarantees 97.46% over 90d window as measured by "gateway_slo" with: {
@@ -101,7 +103,9 @@
     messaging_slo_param_7: false,
     messaging_slo_param_8: "mjhvtmojlp"
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_messaging_slo_1":
   Guarantees 96.13% over 90d window as measured by "messaging_slo" with: {

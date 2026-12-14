@@ -31,7 +31,9 @@
     req_0_field_1: false,
     req_0_field_2: 72.97
   }
-  Escalates to "@slack-ml_1_12-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-ml_1_12-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-ml_1_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_1_12-oncall"
 
 "ml_1_12_scheduler_slo_1":
   Guarantees 98.42% over 30d window as measured by "scheduler_slo" with: {
@@ -101,7 +103,9 @@
     billing_slo_param_4: 22.64,
     billing_slo_param_5: 45.37
   }
-  Escalates to "@slack-ml_1_12-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-ml_1_12-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-ml_1_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_1_12-oncall"
 
 "ml_9_12_profiles_slo_0":
   Guarantees 95.12% over 7d window as measured by "profiles_slo" with: {

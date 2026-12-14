@@ -33,4 +33,6 @@
     checkout_slo_param_3: 48.58,
     req_2_field_0: "ymunqaiklteq"
   }
-  Escalates to "@slack-backend_7_5-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-backend_7_5-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-backend_7_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_7_5-oncall"

@@ -139,7 +139,9 @@
     cart_slo_param_4: 44.04,
     cart_slo_param_5: 163
   }
-  Escalates to "@slack-messaging_12_14-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging_12_14-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging_12_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_12_14-oncall"
 
 "messaging_12_14_cart_slo_2":
   Guarantees 97.94% over 90d window as measured by "cart_slo" with: {

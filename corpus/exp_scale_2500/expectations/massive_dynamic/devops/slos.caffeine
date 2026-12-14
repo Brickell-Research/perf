@@ -17,7 +17,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 27.91
   }
-  Escalates to "@slack-devops_7_10-oncall", "@pagerduty-devops_7_10"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-devops_7_10"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_7_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_7_10-oncall"
 
 "devops_7_10_recommendations_slo_2":
   Guarantees 96.46% over 30d window as measured by "recommendations_slo" with: {
@@ -111,7 +113,9 @@
     monitoring_slo_param_5: 56.54,
     monitoring_slo_param_6: 21.05
   }
-  Escalates to "@slack-devops_7_10-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-devops_7_10-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_7_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_7_10-oncall"
 
 "devops_7_10_monitoring_slo_1":
   Guarantees 98.92% over 90d window as measured by "monitoring_slo" with: {
@@ -146,7 +150,9 @@
     monitoring_slo_param_5: 61.31,
     monitoring_slo_param_6: 36.3
   }
-  Escalates to "@slack-devops_7_10-oncall", "@pagerduty-devops_7_10"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-devops_7_10"
+  Escalates burn when above 6x for 6h to "@slack-devops_7_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_7_10-oncall"
 
 "devops_7_10_shipping_slo_0":
   Guarantees 95.87% over 90d window as measured by "shipping_slo" with: {

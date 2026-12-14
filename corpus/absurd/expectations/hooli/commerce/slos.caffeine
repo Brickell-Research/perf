@@ -19,7 +19,9 @@
     event_bus_slo_param_5: [true],
     event_bus_slo_param_6: 55.27
   }
-  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_2":
   Guarantees 97.61% over 7d window as measured by "event_bus_slo" with: {
@@ -65,7 +67,9 @@
     event_bus_slo_param_5: [true],
     event_bus_slo_param_6: 3.09
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 6x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_6":
   Guarantees 95.58% over 30d window as measured by "event_bus_slo" with: {
@@ -110,7 +114,9 @@
     event_bus_slo_param_5: [true, false],
     event_bus_slo_param_6: 28.89
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_event_bus_slo_10":
   Guarantees 96.05% over 7d window as measured by "event_bus_slo" with: {

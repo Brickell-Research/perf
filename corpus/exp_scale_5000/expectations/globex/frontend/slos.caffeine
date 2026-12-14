@@ -39,7 +39,9 @@
     req_0_field_1: false,
     req_0_field_2: 37.59
   }
-  Escalates to "@slack-frontend_1_6-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-frontend_1_6-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend_1_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_1_6-oncall"
 
 "frontend_1_6_catalog_slo_0":
   Guarantees 96.63% over 7d window as measured by "catalog_slo" with: {
@@ -50,7 +52,9 @@
     catalog_slo_param_4: 73.77,
     catalog_slo_param_5: 61.26
   }
-  Escalates to "@slack-frontend_1_6-oncall", "@pagerduty-frontend_1_6"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend_1_6"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend_1_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_1_6-oncall"
 
 "frontend_1_6_catalog_slo_1":
   Guarantees 96.56% over 7d window as measured by "catalog_slo" with: {
@@ -61,7 +65,9 @@
     catalog_slo_param_4: 52.45,
     catalog_slo_param_5: 36.16
   }
-  Escalates to "@slack-frontend_1_6-oncall", "@pagerduty-frontend_1_6"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend_1_6"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend_1_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_1_6-oncall"
 
 "frontend_1_6_catalog_slo_2":
   Guarantees 98.75% over 30d window as measured by "catalog_slo" with: {
@@ -260,7 +266,9 @@
     search_slo_param_4: "active",
     req_1_field_0: "bktfnxjupcsgrvw"
   }
-  Escalates to "@slack-frontend_17_6-oncall", "@pagerduty-frontend_17_6"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-frontend_17_6"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend_17_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_17_6-oncall"
 
 "frontend_25_6_messaging_slo_0":
   Guarantees 95.16% over 7d window as measured by "messaging_slo" with: {
@@ -285,7 +293,9 @@
     req_0_field_1: true,
     req_0_field_2: 91.15
   }
-  Escalates to "@slack-frontend_25_6-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend_25_6-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend_25_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_25_6-oncall"
 
 "frontend_25_6_search_slo_0":
   Guarantees 96.06% over 90d window as measured by "search_slo" with: {

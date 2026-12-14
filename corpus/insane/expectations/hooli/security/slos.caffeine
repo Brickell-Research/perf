@@ -21,7 +21,9 @@
     sms_gateway_slo_param_6: 82.23,
     sms_gateway_slo_param_7: "vfldyyortvcfi"
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-security"
+  Escalates burn when above 5.6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_sms_gateway_slo_2":
   Guarantees 97.92% over 7d window as measured by "sms_gateway_slo" with: {
@@ -108,7 +110,9 @@
     sms_gateway_slo_param_6: 13.22,
     sms_gateway_slo_param_7: "ygrtfrtrn"
   }
-  Escalates to "@slack-security-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-security-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_sms_gateway_slo_9":
   Guarantees 98.73% over 30d window as measured by "sms_gateway_slo" with: {
@@ -182,4 +186,6 @@
     sms_gateway_slo_param_6: 45.53,
     sms_gateway_slo_param_7: "vexwsskonubohis"
   }
-  Escalates to "@slack-security-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-security-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"

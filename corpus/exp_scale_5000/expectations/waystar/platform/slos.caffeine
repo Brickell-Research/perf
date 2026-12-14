@@ -21,7 +21,9 @@
     req_0_field_1: true,
     req_0_field_2: 3.64
   }
-  Escalates to "@slack-platform_5_0-oncall", "@pagerduty-platform_5_0"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-platform_5_0"
+  Escalates burn when above 5.6x for 6h to "@slack-platform_5_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_5_0-oncall"
 
 "platform_5_0_messaging_slo_2":
   Guarantees 99.83% over 30d window as measured by "messaging_slo" with: {
@@ -111,7 +113,9 @@
     auth_slo_param_3: { key_0: 509, key_1: 8279, key_2: 3895 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-platform_5_0-oncall", "@pagerduty-platform_5_0"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-platform_5_0"
+  Escalates burn when above 10.8x for 6h to "@slack-platform_5_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_5_0-oncall"
 
 "platform_5_0_auth_slo_4":
   Guarantees 95.47% over 7d window as measured by "auth_slo" with: {
@@ -336,7 +340,9 @@
     billing_slo_param_4: 62.71,
     billing_slo_param_5: 10.45
   }
-  Escalates to "@slack-platform_13_0-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform_13_0-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform_13_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_13_0-oncall"
 
 "platform_13_0_billing_slo_2":
   Guarantees 99.03% over 7d window as measured by "billing_slo" with: {
@@ -367,7 +373,9 @@
     billing_slo_param_4: 63.02,
     billing_slo_param_5: 45.93
   }
-  Escalates to "@slack-platform_13_0-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform_13_0-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform_13_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_13_0-oncall"
 
 "platform_21_0_users_slo_0":
   Guarantees 95.2% over 30d window as measured by "users_slo" with: {
@@ -413,4 +421,6 @@
     users_slo_param_3: ["ugtjlfnwke", "lsccywx"],
     users_slo_param_4: 74.66
   }
-  Escalates to "@slack-platform_21_0-oncall", "@pagerduty-platform_21_0"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform_21_0"
+  Escalates burn when above 6x for 6h to "@slack-platform_21_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_21_0-oncall"

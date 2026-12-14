@@ -33,7 +33,9 @@
     req_0_field_1: true,
     req_0_field_2: 26.18
   }
-  Escalates to "@slack-analytics_5_17-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-analytics_5_17-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics_5_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_5_17-oncall"
 
 "analytics_5_17_messaging_slo_3":
   Guarantees 96.82% over 30d window as measured by "messaging_slo" with: {
@@ -46,7 +48,9 @@
     req_0_field_1: false,
     req_0_field_2: 72.47
   }
-  Escalates to "@slack-analytics_5_17-oncall", "@pagerduty-analytics_5_17"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-analytics_5_17"
+  Escalates burn when above 6x for 6h to "@slack-analytics_5_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_5_17-oncall"
 
 "analytics_5_17_monitoring_slo_0":
   Guarantees 99.14% over 30d window as measured by "monitoring_slo" with: {
@@ -58,7 +62,9 @@
     monitoring_slo_param_5: 38.09,
     monitoring_slo_param_6: 20.04
   }
-  Escalates to "@slack-analytics_5_17-oncall", "@pagerduty-analytics_5_17"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-analytics_5_17"
+  Escalates burn when above 6x for 6h to "@slack-analytics_5_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_5_17-oncall"
 
 "analytics_13_17_billing_slo_0":
   Guarantees 96.8% over 30d window as measured by "billing_slo" with: {
@@ -80,7 +86,9 @@
     billing_slo_param_4: 47.68,
     billing_slo_param_5: 34.26
   }
-  Escalates to "@slack-analytics_13_17-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-analytics_13_17-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics_13_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_13_17-oncall"
 
 "analytics_13_17_monitoring_slo_0":
   Guarantees 98.47% over 7d window as measured by "monitoring_slo" with: {

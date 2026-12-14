@@ -31,7 +31,9 @@
     req_0_field_1: false,
     req_0_field_2: 9.44
   }
-  Escalates to "@slack-sre_6_11-oncall", "@pagerduty-sre_6_11"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-sre_6_11"
+  Escalates burn when above 6x for 6h to "@slack-sre_6_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_6_11-oncall"
 
 "sre_6_11_messaging_slo_2":
   Guarantees 99.97% over 90d window as measured by "messaging_slo" with: {
@@ -97,7 +99,9 @@
     orders_slo_param_2: 192,
     orders_slo_param_3: "ndxrbfanxv"
   }
-  Escalates to "@slack-sre_14_11-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-sre_14_11-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-sre_14_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_14_11-oncall"
 
 "sre_14_11_auth_slo_0":
   Guarantees 95.95% over 90d window as measured by "auth_slo" with: {

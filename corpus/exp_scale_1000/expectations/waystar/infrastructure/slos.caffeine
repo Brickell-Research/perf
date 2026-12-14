@@ -30,7 +30,9 @@
     orders_slo_param_2: 205,
     orders_slo_param_3: "wifpcqwwwys"
   }
-  Escalates to "@slack-infrastructure_5_3-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure_5_3-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_5_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_5_3-oncall"
 
 "infrastructure_5_3_orders_slo_4":
   Guarantees 99.08% over 90d window as measured by "orders_slo" with: {

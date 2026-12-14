@@ -39,4 +39,6 @@
     payments_slo_param_0: "qilptchtedoznxv",
     payments_slo_param_1: "xyzhwumbt"
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"

@@ -102,7 +102,9 @@
     backup_service_slo_param_9: 44.91,
     backup_service_slo_param_10: 50.51
   }
-  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-reliability"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_7":
   Guarantees 96.31% over 7d window as measured by "backup_service_slo" with: {
@@ -271,7 +273,9 @@
     backup_service_slo_param_9: 92.1,
     backup_service_slo_param_10: 86.42
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_18":
   Guarantees 99.36% over 90d window as measured by "backup_service_slo" with: {
@@ -317,7 +321,9 @@
     backup_service_slo_param_9: 67.28,
     backup_service_slo_param_10: 43.26
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_21":
   Guarantees 95.69% over 7d window as measured by "backup_service_slo" with: {
@@ -364,7 +370,9 @@
     backup_service_slo_param_9: 89.1,
     backup_service_slo_param_10: 57.77
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_backup_service_slo_24":
   Guarantees 97.78% over 30d window as measured by "backup_service_slo" with: {

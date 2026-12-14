@@ -72,7 +72,9 @@
     catalog_slo_param_2: 37.99,
     catalog_slo_param_3: 312
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_catalog_slo_3":
   Guarantees 98.89% over 30d window as measured by "catalog_slo" with: {

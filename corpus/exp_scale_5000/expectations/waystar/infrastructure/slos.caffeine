@@ -58,7 +58,9 @@
     cart_slo_param_4: 38.53,
     cart_slo_param_5: 679
   }
-  Escalates to "@slack-infrastructure_5_3-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure_5_3-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_5_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_5_3-oncall"
 
 "infrastructure_5_3_cart_slo_1":
   Guarantees 95.95% over 90d window as measured by "cart_slo" with: {
@@ -227,7 +229,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 19.46
   }
-  Escalates to "@slack-infrastructure_13_3-oncall", "@pagerduty-infrastructure_13_3"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure_13_3"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_13_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_13_3-oncall"
 
 "infrastructure_13_3_recommendations_slo_1":
   Guarantees 97.13% over 30d window as measured by "recommendations_slo" with: {

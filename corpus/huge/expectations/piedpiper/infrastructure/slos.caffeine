@@ -52,7 +52,9 @@
     logging_slo_param_5: 40.89,
     logging_slo_param_6: 8.19
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_logging_slo_5":
   Guarantees 96.88% over 30d window as measured by "logging_slo" with: {
@@ -114,7 +116,9 @@
     cache_slo_param_8: 31.77,
     cache_slo_param_9: "development"
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_cache_slo_2":
   Guarantees 98.57% over 90d window as measured by "cache_slo" with: {
@@ -266,7 +270,9 @@
     storage_slo_param_10: 9109,
     storage_slo_param_11: "production"
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_storage_slo_4":
   Guarantees 99.81% over 30d window as measured by "storage_slo" with: {
@@ -300,7 +306,9 @@
     storage_slo_param_10: 8448,
     storage_slo_param_11: "perf"
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_storage_slo_6":
   Guarantees 96.53% over 30d window as measured by "storage_slo" with: {

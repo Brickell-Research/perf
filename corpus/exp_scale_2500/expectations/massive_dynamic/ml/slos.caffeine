@@ -24,7 +24,9 @@
     orders_slo_param_2: 69,
     orders_slo_param_3: "smtueurcucdrai"
   }
-  Escalates to "@slack-ml_7_12-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-ml_7_12-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-ml_7_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_7_12-oncall"
 
 "ml_7_12_users_slo_0":
   Guarantees 96.57% over 30d window as measured by "users_slo" with: {
@@ -63,7 +65,9 @@
     users_slo_param_3: ["pjsjukbyl", "ruorfevtjqjgaf"],
     users_slo_param_4: 15.39
   }
-  Escalates to "@slack-ml_7_12-oncall", "@pagerduty-ml_7_12"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-ml_7_12"
+  Escalates burn when above 10.8x for 6h to "@slack-ml_7_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_7_12-oncall"
 
 "ml_7_12_search_slo_0":
   Guarantees 96.59% over 30d window as measured by "search_slo" with: {
@@ -84,4 +88,6 @@
     search_slo_param_4: "draft",
     req_1_field_0: "oycrwvvcafrhj"
   }
-  Escalates to "@slack-ml_7_12-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-ml_7_12-oncall"
+  Escalates burn when above 6x for 6h to "@slack-ml_7_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_7_12-oncall"

@@ -238,4 +238,6 @@
     req_2_field_0: false,
     req_2_field_1: "ssfkl"
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"

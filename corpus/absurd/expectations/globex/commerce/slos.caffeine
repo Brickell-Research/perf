@@ -57,7 +57,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_4":
   Guarantees 98.72% over 90d window as measured by "pdf_generator_slo" with: {
@@ -104,7 +106,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_7":
   Guarantees 95.64% over 90d window as measured by "pdf_generator_slo" with: {
@@ -196,7 +200,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_13":
   Guarantees 96.03% over 7d window as measured by "pdf_generator_slo" with: {
@@ -273,7 +279,9 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 6x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_18":
   Guarantees 99.46% over 90d window as measured by "pdf_generator_slo" with: {
@@ -289,7 +297,9 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
-  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_19":
   Guarantees 99.49% over 90d window as measured by "pdf_generator_slo" with: {
@@ -351,7 +361,9 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_pdf_generator_slo_23":
   Guarantees 95.41% over 30d window as measured by "pdf_generator_slo" with: {

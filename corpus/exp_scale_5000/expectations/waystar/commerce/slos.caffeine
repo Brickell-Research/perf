@@ -45,7 +45,9 @@
     analytics_slo_param_4: 64.37,
     analytics_slo_param_5: 78
   }
-  Escalates to "@slack-commerce_13_16-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-commerce_13_16-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_13_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_13_16-oncall"
 
 "commerce_13_16_orders_slo_0":
   Guarantees 95.12% over 90d window as measured by "orders_slo" with: {
@@ -121,7 +123,9 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "fioeyozsmrt"
   }
-  Escalates to "@slack-commerce_13_16-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-commerce_13_16-oncall"
+  Escalates burn when above 6x for 6h to "@slack-commerce_13_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_13_16-oncall"
 
 "commerce_13_16_shipping_slo_2":
   Guarantees 96.93% over 90d window as measured by "shipping_slo" with: {
@@ -193,7 +197,9 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "pzexcm"
   }
-  Escalates to "@slack-commerce_21_16-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-commerce_21_16-oncall"
+  Escalates burn when above 6x for 6h to "@slack-commerce_21_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_21_16-oncall"
 
 "commerce_21_16_shipping_slo_1":
   Guarantees 97.13% over 90d window as measured by "shipping_slo" with: {
@@ -242,7 +248,9 @@
     req_0_field_1: false,
     req_0_field_2: 2.36
   }
-  Escalates to "@slack-commerce_21_16-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-commerce_21_16-oncall"
+  Escalates burn when above 6x for 6h to "@slack-commerce_21_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_21_16-oncall"
 
 "commerce_21_16_messaging_slo_1":
   Guarantees 98.25% over 30d window as measured by "messaging_slo" with: {
@@ -287,7 +295,9 @@
     cart_slo_param_4: 26.96,
     cart_slo_param_5: 649
   }
-  Escalates to "@slack-commerce_21_16-oncall", "@pagerduty-commerce_21_16"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce_21_16"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_21_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_21_16-oncall"
 
 "commerce_21_16_cart_slo_2":
   Guarantees 98.05% over 30d window as measured by "cart_slo" with: {

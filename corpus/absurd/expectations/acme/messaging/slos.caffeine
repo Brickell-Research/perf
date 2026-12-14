@@ -136,7 +136,9 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
-  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-messaging"
+  Escalates burn when above 6x for 6h to "@slack-messaging-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging-oncall"
 
 "messaging_cart_slo_8":
   Guarantees 95.3% over 7d window as measured by "cart_slo" with: {
@@ -393,7 +395,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-messaging-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging-oncall"
 
 "messaging_cart_slo_23":
   Guarantees 95.47% over 7d window as measured by "cart_slo" with: {

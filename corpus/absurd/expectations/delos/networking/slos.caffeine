@@ -154,7 +154,9 @@
     push_notifications_slo_param_9: 8268,
     req_1_field_0: false
   }
-  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-networking"
+  Escalates burn when above 10.8x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_push_notifications_slo_10":
   Guarantees 98.58% over 90d window as measured by "push_notifications_slo" with: {
@@ -247,7 +249,9 @@
     push_notifications_slo_param_9: 3720,
     req_1_field_0: false
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_push_notifications_slo_16":
   Guarantees 98.52% over 90d window as measured by "push_notifications_slo" with: {
@@ -312,7 +316,9 @@
     push_notifications_slo_param_9: 4583,
     req_1_field_0: true
   }
-  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-networking"
+  Escalates burn when above 5.6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_push_notifications_slo_20":
   Guarantees 97.9% over 30d window as measured by "push_notifications_slo" with: {
@@ -392,4 +398,6 @@
     push_notifications_slo_param_9: 9757,
     req_1_field_0: false
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"

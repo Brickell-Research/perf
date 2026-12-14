@@ -73,7 +73,9 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 2540
   }
-  Escalates to "@slack-analytics_4_17-oncall", "@pagerduty-analytics_4_17"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics_4_17"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics_4_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_4_17-oncall"
 
 "analytics_4_17_payments_slo_1":
   Guarantees 96.21% over 90d window as measured by "payments_slo" with: {
@@ -115,7 +117,9 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 7610
   }
-  Escalates to "@slack-analytics_4_17-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-analytics_4_17-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics_4_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_4_17-oncall"
 
 "analytics_4_17_orders_slo_0":
   Guarantees 99.34% over 90d window as measured by "orders_slo" with: {
@@ -132,7 +136,9 @@
     orders_slo_param_2: 460,
     orders_slo_param_3: "hgqkey"
   }
-  Escalates to "@slack-analytics_4_17-oncall", "@pagerduty-analytics_4_17"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics_4_17"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics_4_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_4_17-oncall"
 
 "analytics_4_17_catalog_slo_0":
   Guarantees 98.2% over 90d window as measured by "catalog_slo" with: {
@@ -275,7 +281,9 @@
     gateway_slo_param_6: 56.69,
     req_1_field_0: "nsgfztixvbf"
   }
-  Escalates to "@slack-analytics_12_17-oncall", "@pagerduty-analytics_12_17"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-analytics_12_17"
+  Escalates burn when above 6x for 6h to "@slack-analytics_12_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_12_17-oncall"
 
 "analytics_12_17_gateway_slo_4":
   Guarantees 99.91% over 90d window as measured by "gateway_slo" with: {
@@ -298,7 +306,9 @@
     billing_slo_param_4: 25.04,
     billing_slo_param_5: 10.39
   }
-  Escalates to "@slack-analytics_12_17-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-analytics_12_17-oncall"
+  Escalates burn when above 6x for 6h to "@slack-analytics_12_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_12_17-oncall"
 
 "analytics_12_17_billing_slo_1":
   Guarantees 96.66% over 30d window as measured by "billing_slo" with: {
@@ -367,7 +377,9 @@
     auth_slo_param_3: { key_0: 7113, key_1: 7114, key_2: 9221 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-analytics_12_17-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-analytics_12_17-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics_12_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_12_17-oncall"
 
 "analytics_12_17_auth_slo_3":
   Guarantees 99.19% over 7d window as measured by "auth_slo" with: {

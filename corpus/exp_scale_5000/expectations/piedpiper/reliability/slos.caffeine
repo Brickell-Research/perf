@@ -33,7 +33,9 @@
     req_0_field_1: true,
     req_0_field_2: 37.23
   }
-  Escalates to "@slack-reliability_4_9-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-reliability_4_9-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability_4_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_4_9-oncall"
 
 "reliability_12_9_scheduler_slo_0":
   Guarantees 99.28% over 30d window as measured by "scheduler_slo" with: {
@@ -171,4 +173,6 @@
     req_0_field_1: true,
     req_0_field_2: 58.7
   }
-  Escalates to "@slack-reliability_20_9-oncall", "@pagerduty-reliability_20_9"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-reliability_20_9"
+  Escalates burn when above 6x for 6h to "@slack-reliability_20_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_20_9-oncall"

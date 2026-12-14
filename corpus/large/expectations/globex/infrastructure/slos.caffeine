@@ -37,7 +37,9 @@
     cart_slo_param_4: true,
     cart_slo_param_5: 64.06
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_cart_slo_4":
   Guarantees 99.42% over 30d window as measured by "cart_slo" with: {
@@ -48,7 +50,9 @@
     cart_slo_param_4: true,
     cart_slo_param_5: 65.49
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_gateway_slo_0":
   Guarantees 98.19% over 30d window as measured by "gateway_slo" with: {
@@ -57,7 +61,9 @@
     gateway_slo_param_2: 95,
     gateway_slo_param_3: 56.37
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_gateway_slo_1":
   Guarantees 95.94% over 90d window as measured by "gateway_slo" with: {

@@ -22,4 +22,6 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "jtbujjeckbt"
   }
-  Escalates to "@slack-analytics_0_17-oncall", "@pagerduty-analytics_0_17"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics_0_17"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics_0_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_0_17-oncall"

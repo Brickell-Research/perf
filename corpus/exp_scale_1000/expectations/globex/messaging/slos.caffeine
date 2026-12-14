@@ -86,7 +86,9 @@
     req_0_field_1: false,
     req_0_field_2: 92.79
   }
-  Escalates to "@slack-messaging_1_14-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging_1_14-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging_1_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_1_14-oncall"
 
 "messaging_1_14_scheduler_slo_1":
   Guarantees 99.71% over 90d window as measured by "scheduler_slo" with: {

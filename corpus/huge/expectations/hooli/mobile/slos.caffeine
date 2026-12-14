@@ -17,7 +17,9 @@
     analytics_slo_param_4: 39.98,
     analytics_slo_param_5: 66.88
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_analytics_slo_2":
   Guarantees 99.45% over 7d window as measured by "analytics_slo" with: {
@@ -48,7 +50,9 @@
     analytics_slo_param_4: 60.82,
     analytics_slo_param_5: 67.31
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_analytics_slo_5":
   Guarantees 95.65% over 90d window as measured by "analytics_slo" with: {
@@ -256,7 +260,9 @@
     recommendations_slo_param_4: 52.06,
     recommendations_slo_param_5: 74.32
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_recommendations_slo_7":
   Guarantees 97.78% over 30d window as measured by "recommendations_slo" with: {

@@ -48,7 +48,9 @@
     notifications_slo_param_4: 58.05,
     notifications_slo_param_5: 19.73
   }
-  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-analytics_1_17"
+  Escalates burn when above 6x for 6h to "@slack-analytics_1_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_notifications_slo_1":
   Guarantees 96.18% over 30d window as measured by "notifications_slo" with: {
@@ -125,7 +127,9 @@
     gateway_slo_param_6: 71.06,
     req_1_field_0: "dlhjmllrbr"
   }
-  Escalates to "@slack-analytics_1_17-oncall", "@pagerduty-analytics_1_17"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-analytics_1_17"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics_1_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_1_17-oncall"
 
 "analytics_1_17_gateway_slo_1":
   Guarantees 98.46% over 30d window as measured by "gateway_slo" with: {
@@ -169,7 +173,9 @@
     catalog_slo_param_4: 19.94,
     catalog_slo_param_5: 41.59
   }
-  Escalates to "@slack-analytics_9_17-oncall", "@pagerduty-analytics_9_17"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-analytics_9_17"
+  Escalates burn when above 6x for 6h to "@slack-analytics_9_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_9_17-oncall"
 
 "analytics_9_17_catalog_slo_3":
   Guarantees 98.93% over 7d window as measured by "catalog_slo" with: {

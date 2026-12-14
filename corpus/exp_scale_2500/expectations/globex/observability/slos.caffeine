@@ -18,7 +18,9 @@
     cart_slo_param_4: 38.41,
     cart_slo_param_5: 728
   }
-  Escalates to "@slack-observability_1_18-oncall", "@pagerduty-observability_1_18"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-observability_1_18"
+  Escalates burn when above 10.8x for 6h to "@slack-observability_1_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_1_18-oncall"
 
 "observability_1_18_cart_slo_1":
   Guarantees 97.35% over 90d window as measured by "cart_slo" with: {
@@ -29,7 +31,9 @@
     cart_slo_param_4: 42.24,
     cart_slo_param_5: 832
   }
-  Escalates to "@slack-observability_1_18-oncall", "@pagerduty-observability_1_18"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-observability_1_18"
+  Escalates burn when above 10.8x for 6h to "@slack-observability_1_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_1_18-oncall"
 
 "observability_1_18_cart_slo_2":
   Guarantees 97.29% over 30d window as measured by "cart_slo" with: {
@@ -40,7 +44,9 @@
     cart_slo_param_4: 31.46,
     cart_slo_param_5: 146
   }
-  Escalates to "@slack-observability_1_18-oncall", "@pagerduty-observability_1_18"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-observability_1_18"
+  Escalates burn when above 6x for 6h to "@slack-observability_1_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_1_18-oncall"
 
 "observability_1_18_cart_slo_3":
   Guarantees 96.74% over 90d window as measured by "cart_slo" with: {
@@ -51,7 +57,9 @@
     cart_slo_param_4: 65.13,
     cart_slo_param_5: 124
   }
-  Escalates to "@slack-observability_1_18-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-observability_1_18-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-observability_1_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_1_18-oncall"
 
 "observability_1_18_cart_slo_4":
   Guarantees 98.39% over 30d window as measured by "cart_slo" with: {
@@ -152,7 +160,9 @@
     inventory_slo_param_7: 60.0,
     req_1_field_0: "wnyrfsywl"
   }
-  Escalates to "@slack-observability_1_18-oncall", "@pagerduty-observability_1_18"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-observability_1_18"
+  Escalates burn when above 6x for 6h to "@slack-observability_1_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_1_18-oncall"
 
 "observability_1_18_inventory_slo_3":
   Guarantees 95.29% over 90d window as measured by "inventory_slo" with: {

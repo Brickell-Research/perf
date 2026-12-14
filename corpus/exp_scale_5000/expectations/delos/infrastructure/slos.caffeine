@@ -53,7 +53,9 @@
     gateway_slo_param_6: 22.22,
     req_1_field_0: "yuplruphszjup"
   }
-  Escalates to "@slack-infrastructure_6_3-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure_6_3-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_6_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_6_3-oncall"
 
 "infrastructure_6_3_gateway_slo_2":
   Guarantees 97.56% over 90d window as measured by "gateway_slo" with: {
@@ -162,7 +164,9 @@
     catalog_slo_param_4: 51.97,
     catalog_slo_param_5: 55.53
   }
-  Escalates to "@slack-infrastructure_14_3-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure_14_3-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_14_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_14_3-oncall"
 
 "infrastructure_14_3_catalog_slo_4":
   Guarantees 95.25% over 30d window as measured by "catalog_slo" with: {

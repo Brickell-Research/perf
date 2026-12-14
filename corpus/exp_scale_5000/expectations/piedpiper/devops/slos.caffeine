@@ -6,7 +6,9 @@
     users_slo_param_3: ["oqwnsorbmalboxi"],
     users_slo_param_4: 25.06
   }
-  Escalates to "@slack-devops_4_10-oncall", "@pagerduty-devops_4_10"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-devops_4_10"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_4_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_4_10-oncall"
 
 "devops_4_10_users_slo_1":
   Guarantees 97.42% over 90d window as measured by "users_slo" with: {
@@ -25,7 +27,9 @@
     users_slo_param_3: ["kxfvjulnclfe", "uuiarsdqrqw", "djhenqhf"],
     users_slo_param_4: 54.7
   }
-  Escalates to "@slack-devops_4_10-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-devops_4_10-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_4_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_4_10-oncall"
 
 "devops_4_10_users_slo_3":
   Guarantees 96.91% over 30d window as measured by "users_slo" with: {
@@ -68,7 +72,9 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "wrova"
   }
-  Escalates to "@slack-devops_4_10-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-devops_4_10-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_4_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_4_10-oncall"
 
 "devops_4_10_shipping_slo_2":
   Guarantees 97.43% over 90d window as measured by "shipping_slo" with: {
@@ -137,7 +143,9 @@
     analytics_slo_param_4: 76.84,
     analytics_slo_param_5: 10
   }
-  Escalates to "@slack-devops_4_10-oncall", "@pagerduty-devops_4_10"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-devops_4_10"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_4_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_4_10-oncall"
 
 "devops_4_10_analytics_slo_1":
   Guarantees 96.98% over 7d window as measured by "analytics_slo" with: {
@@ -206,7 +214,9 @@
     req_0_field_1: true,
     req_0_field_2: 17.94
   }
-  Escalates to "@slack-devops_4_10-oncall", "@pagerduty-devops_4_10"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-devops_4_10"
+  Escalates burn when above 6x for 6h to "@slack-devops_4_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_4_10-oncall"
 
 "devops_12_10_users_slo_0":
   Guarantees 95.83% over 7d window as measured by "users_slo" with: {
@@ -225,7 +235,9 @@
     users_slo_param_3: ["nbduroqhwht", "kuojitefqq"],
     users_slo_param_4: 51.12
   }
-  Escalates to "@slack-devops_12_10-oncall", "@pagerduty-devops_12_10"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-devops_12_10"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_12_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_12_10-oncall"
 
 "devops_12_10_users_slo_2":
   Guarantees 98.01% over 30d window as measured by "users_slo" with: {
@@ -356,7 +368,9 @@
     monitoring_slo_param_5: 43.91,
     monitoring_slo_param_6: 57.36
   }
-  Escalates to "@slack-devops_12_10-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-devops_12_10-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_12_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_12_10-oncall"
 
 "devops_12_10_monitoring_slo_1":
   Guarantees 96.82% over 90d window as measured by "monitoring_slo" with: {
@@ -368,7 +382,9 @@
     monitoring_slo_param_5: 30.68,
     monitoring_slo_param_6: 55.1
   }
-  Escalates to "@slack-devops_12_10-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-devops_12_10-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_12_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_12_10-oncall"
 
 "devops_12_10_monitoring_slo_2":
   Guarantees 96.76% over 7d window as measured by "monitoring_slo" with: {
@@ -380,7 +396,9 @@
     monitoring_slo_param_5: 42.37,
     monitoring_slo_param_6: 52.99
   }
-  Escalates to "@slack-devops_12_10-oncall", "@pagerduty-devops_12_10"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-devops_12_10"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_12_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_12_10-oncall"
 
 "devops_20_10_billing_slo_0":
   Guarantees 97.93% over 90d window as measured by "billing_slo" with: {

@@ -142,7 +142,9 @@
     notifications_slo_param_4: 92.55,
     notifications_slo_param_5: 40.16
   }
-  Escalates to "@slack-identity_4_15-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-identity_4_15-oncall"
+  Escalates burn when above 6x for 6h to "@slack-identity_4_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_4_15-oncall"
 
 "identity_12_15_monitoring_slo_0":
   Guarantees 99.72% over 7d window as measured by "monitoring_slo" with: {
@@ -186,7 +188,9 @@
     monitoring_slo_param_5: 44.26,
     monitoring_slo_param_6: 40.35
   }
-  Escalates to "@slack-identity_20_15-oncall", "@pagerduty-identity_20_15"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-identity_20_15"
+  Escalates burn when above 10.8x for 6h to "@slack-identity_20_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_20_15-oncall"
 
 "identity_20_15_monitoring_slo_1":
   Guarantees 99.24% over 30d window as measured by "monitoring_slo" with: {
@@ -210,7 +214,9 @@
     monitoring_slo_param_5: 30.69,
     monitoring_slo_param_6: 49.74
   }
-  Escalates to "@slack-identity_20_15-oncall", "@pagerduty-identity_20_15"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-identity_20_15"
+  Escalates burn when above 5.6x for 6h to "@slack-identity_20_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_20_15-oncall"
 
 "identity_20_15_orders_slo_0":
   Guarantees 99.37% over 90d window as measured by "orders_slo" with: {

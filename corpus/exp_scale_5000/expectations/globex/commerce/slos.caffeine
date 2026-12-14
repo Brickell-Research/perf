@@ -74,7 +74,9 @@
     req_0_field_1: true,
     req_0_field_2: 87.85
   }
-  Escalates to "@slack-commerce_1_16-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce_1_16-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce_1_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_1_16-oncall"
 
 "commerce_1_16_messaging_slo_4":
   Guarantees 95.88% over 30d window as measured by "messaging_slo" with: {
@@ -102,7 +104,9 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "yjkscupochkn"
   }
-  Escalates to "@slack-commerce_1_16-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-commerce_1_16-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_1_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_1_16-oncall"
 
 "commerce_1_16_profiles_slo_1":
   Guarantees 95.94% over 30d window as measured by "profiles_slo" with: {
@@ -156,7 +160,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 64.1
   }
-  Escalates to "@slack-commerce_9_16-oncall", "@pagerduty-commerce_9_16"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-commerce_9_16"
+  Escalates burn when above 6x for 6h to "@slack-commerce_9_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_9_16-oncall"
 
 "commerce_9_16_recommendations_slo_2":
   Guarantees 98.29% over 7d window as measured by "recommendations_slo" with: {
@@ -249,7 +255,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "lkbwlnkf"
   }
-  Escalates to "@slack-commerce_17_16-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce_17_16-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce_17_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_17_16-oncall"
 
 "commerce_17_16_gateway_slo_0":
   Guarantees 97.12% over 7d window as measured by "gateway_slo" with: {
@@ -395,4 +403,6 @@
     monitoring_slo_param_5: 20.04,
     monitoring_slo_param_6: 55.89
   }
-  Escalates to "@slack-commerce_25_16-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-commerce_25_16-oncall"
+  Escalates burn when above 6x for 6h to "@slack-commerce_25_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_25_16-oncall"

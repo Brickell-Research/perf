@@ -42,7 +42,9 @@
     req_0_field_0: true,
     req_0_field_1: false
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_3":
   Guarantees 99.42% over 90d window as measured by "rate_limiter_slo" with: {

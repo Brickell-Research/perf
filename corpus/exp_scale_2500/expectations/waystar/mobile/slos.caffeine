@@ -60,7 +60,9 @@
     gateway_slo_param_6: 80.63,
     req_1_field_0: "bjdbzsxdum"
   }
-  Escalates to "@slack-mobile_5_4-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile_5_4-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_5_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_5_4-oncall"
 
 "mobile_5_4_gateway_slo_1":
   Guarantees 96.73% over 7d window as measured by "gateway_slo" with: {
@@ -132,7 +134,9 @@
     users_slo_param_3: ["oqbvgfjwxcykyo", "kfjinfmnzl", "whhraxqqrzoxz", "zjlwrx"],
     users_slo_param_4: 1.64
   }
-  Escalates to "@slack-mobile_5_4-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-mobile_5_4-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_5_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_5_4-oncall"
 
 "mobile_5_4_users_slo_1":
   Guarantees 95.52% over 30d window as measured by "users_slo" with: {
@@ -262,7 +266,9 @@
     req_0_field_1: false,
     req_0_field_2: 31.35
   }
-  Escalates to "@slack-mobile_13_4-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-mobile_13_4-oncall"
+  Escalates burn when above 6x for 6h to "@slack-mobile_13_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_13_4-oncall"
 
 "mobile_13_4_messaging_slo_0":
   Guarantees 99.89% over 30d window as measured by "messaging_slo" with: {
@@ -299,7 +305,9 @@
     gateway_slo_param_6: 25.88,
     req_1_field_0: "uzrvdn"
   }
-  Escalates to "@slack-mobile_13_4-oncall", "@pagerduty-mobile_13_4"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile_13_4"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_13_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_13_4-oncall"
 
 "mobile_13_4_gateway_slo_1":
   Guarantees 96.18% over 30d window as measured by "gateway_slo" with: {

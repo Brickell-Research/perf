@@ -81,7 +81,9 @@
     config_server_slo_param_8: 52.53,
     req_1_field_0: false
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-ml"
+  Escalates burn when above 10.8x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_config_server_slo_6":
   Guarantees 95.32% over 30d window as measured by "config_server_slo" with: {
@@ -110,7 +112,9 @@
     config_server_slo_param_8: 50.6,
     req_1_field_0: false
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-ml"
+  Escalates burn when above 10.8x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_config_server_slo_8":
   Guarantees 98.47% over 7d window as measured by "config_server_slo" with: {
@@ -153,7 +157,9 @@
     config_server_slo_param_8: 52.74,
     req_1_field_0: true
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-ml"
+  Escalates burn when above 6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_config_server_slo_11":
   Guarantees 97.2% over 7d window as measured by "config_server_slo" with: {
@@ -211,7 +217,9 @@
     config_server_slo_param_8: 47.66,
     req_1_field_0: false
   }
-  Escalates to "@slack-ml-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-ml-oncall"
+  Escalates burn when above 6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_config_server_slo_15":
   Guarantees 96.68% over 7d window as measured by "config_server_slo" with: {
@@ -269,7 +277,9 @@
     config_server_slo_param_8: 67.65,
     req_1_field_0: true
   }
-  Escalates to "@slack-ml-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-ml-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_config_server_slo_19":
   Guarantees 99.78% over 7d window as measured by "config_server_slo" with: {

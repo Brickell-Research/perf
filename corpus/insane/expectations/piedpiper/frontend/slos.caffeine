@@ -9,7 +9,9 @@
     req_2_field_0: false,
     req_2_field_1: "forqvsc"
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_1":
   Guarantees 97.0% over 30d window as measured by "firewall_slo" with: {
@@ -46,7 +48,9 @@
     req_2_field_0: false,
     req_2_field_1: "eyxqdrn"
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_4":
   Guarantees 97.28% over 90d window as measured by "firewall_slo" with: {
@@ -83,7 +87,9 @@
     req_2_field_0: true,
     req_2_field_1: "khirgfn"
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_7":
   Guarantees 96.29% over 7d window as measured by "firewall_slo" with: {
@@ -169,7 +175,9 @@
     req_2_field_0: true,
     req_2_field_1: "xrtjarsq"
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_14":
   Guarantees 98.74% over 7d window as measured by "firewall_slo" with: {

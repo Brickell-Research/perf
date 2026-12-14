@@ -21,7 +21,9 @@
     media_processor_slo_param_6: { key_0: true, key_1: false, key_2: false },
     media_processor_slo_param_7: 80.34
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_media_processor_slo_2":
   Guarantees 98.73% over 7d window as measured by "media_processor_slo" with: {
@@ -46,7 +48,9 @@
     media_processor_slo_param_6: { key_0: false, key_1: false },
     media_processor_slo_param_7: 70.61
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_media_processor_slo_4":
   Guarantees 95.77% over 7d window as measured by "media_processor_slo" with: {
@@ -182,4 +186,6 @@
     media_processor_slo_param_6: { key_0: true, key_1: false },
     media_processor_slo_param_7: 69.28
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"

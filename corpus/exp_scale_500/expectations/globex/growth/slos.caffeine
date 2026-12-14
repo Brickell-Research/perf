@@ -73,7 +73,9 @@
     req_0_field_1: true,
     req_0_field_2: 91.79
   }
-  Escalates to "@slack-growth_1_2-oncall", "@pagerduty-growth_1_2"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-growth_1_2"
+  Escalates burn when above 6x for 6h to "@slack-growth_1_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_1_2-oncall"
 
 "growth_1_2_messaging_slo_0":
   Guarantees 96.05% over 30d window as measured by "messaging_slo" with: {

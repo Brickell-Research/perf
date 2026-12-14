@@ -16,4 +16,6 @@
     checkout_slo_param_3: 43.21,
     req_2_field_0: "dcqcyw"
   }
-  Escalates to "@slack-frontend_2_6-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend_2_6-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend_2_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_2_6-oncall"

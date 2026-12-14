@@ -67,7 +67,9 @@
     cart_slo_param_4: 62.88,
     cart_slo_param_5: 199
   }
-  Escalates to "@slack-data_4_7-oncall", "@pagerduty-data_4_7"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-data_4_7"
+  Escalates burn when above 10.8x for 6h to "@slack-data_4_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_4_7-oncall"
 
 "data_12_7_inventory_slo_0":
   Guarantees 98.92% over 90d window as measured by "inventory_slo" with: {

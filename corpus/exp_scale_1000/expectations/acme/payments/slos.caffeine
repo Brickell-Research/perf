@@ -7,7 +7,9 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 37.98
   }
-  Escalates to "@slack-payments_0_1-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-payments_0_1-oncall"
+  Escalates burn when above 6x for 6h to "@slack-payments_0_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_0_1-oncall"
 
 "payments_0_1_recommendations_slo_1":
   Guarantees 95.8% over 7d window as measured by "recommendations_slo" with: {
@@ -161,7 +163,9 @@
     gateway_slo_param_6: 79.04,
     req_1_field_0: "sywrdz"
   }
-  Escalates to "@slack-payments_0_1-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-payments_0_1-oncall"
+  Escalates burn when above 6x for 6h to "@slack-payments_0_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_0_1-oncall"
 
 "payments_0_1_gateway_slo_1":
   Guarantees 95.61% over 30d window as measured by "gateway_slo" with: {

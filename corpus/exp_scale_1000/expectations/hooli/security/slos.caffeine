@@ -64,7 +64,9 @@
     req_0_field_1: true,
     req_0_field_2: 45.46
   }
-  Escalates to "@slack-security_3_8-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-security_3_8-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-security_3_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_3_8-oncall"
 
 "security_3_8_scheduler_slo_2":
   Guarantees 96.16% over 90d window as measured by "scheduler_slo" with: {
@@ -87,7 +89,9 @@
     req_0_field_1: false,
     req_0_field_2: 60.35
   }
-  Escalates to "@slack-security_3_8-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-security_3_8-oncall"
+  Escalates burn when above 6x for 6h to "@slack-security_3_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_3_8-oncall"
 
 "security_3_8_scheduler_slo_4":
   Guarantees 95.42% over 90d window as measured by "scheduler_slo" with: {

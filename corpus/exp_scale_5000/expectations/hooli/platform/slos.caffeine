@@ -9,7 +9,9 @@
     gateway_slo_param_6: 78.67,
     req_1_field_0: "jtpuaaflvqdswk"
   }
-  Escalates to "@slack-platform_3_0-oncall", "@pagerduty-platform_3_0"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-platform_3_0"
+  Escalates burn when above 5.6x for 6h to "@slack-platform_3_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_3_0-oncall"
 
 "platform_3_0_gateway_slo_1":
   Guarantees 96.15% over 7d window as measured by "gateway_slo" with: {
@@ -98,7 +100,9 @@
     inventory_slo_param_7: 90.36,
     req_1_field_0: "haibwlpzd"
   }
-  Escalates to "@slack-platform_3_0-oncall", "@pagerduty-platform_3_0"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform_3_0"
+  Escalates burn when above 6x for 6h to "@slack-platform_3_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_3_0-oncall"
 
 "platform_3_0_inventory_slo_2":
   Guarantees 97.43% over 7d window as measured by "inventory_slo" with: {
@@ -217,7 +221,9 @@
     inventory_slo_param_7: 55.77,
     req_1_field_0: "dtnswybcseexhfn"
   }
-  Escalates to "@slack-platform_19_0-oncall", "@pagerduty-platform_19_0"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform_19_0"
+  Escalates burn when above 6x for 6h to "@slack-platform_19_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_19_0-oncall"
 
 "platform_19_0_scheduler_slo_0":
   Guarantees 96.63% over 30d window as measured by "scheduler_slo" with: {
@@ -229,7 +235,9 @@
     req_0_field_1: true,
     req_0_field_2: 31.64
   }
-  Escalates to "@slack-platform_19_0-oncall", "@pagerduty-platform_19_0"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform_19_0"
+  Escalates burn when above 6x for 6h to "@slack-platform_19_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_19_0-oncall"
 
 "platform_19_0_analytics_slo_0":
   Guarantees 97.33% over 90d window as measured by "analytics_slo" with: {
@@ -344,7 +352,9 @@
     users_slo_param_3: ["ildps", "uwqbulded", "bbuqmcoenvw", "mftqsadwyvrp"],
     users_slo_param_4: 81.85
   }
-  Escalates to "@slack-platform_27_0-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform_27_0-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform_27_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_27_0-oncall"
 
 "platform_27_0_users_slo_4":
   Guarantees 98.56% over 7d window as measured by "users_slo" with: {

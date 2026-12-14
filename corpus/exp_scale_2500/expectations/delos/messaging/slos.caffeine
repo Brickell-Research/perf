@@ -15,7 +15,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "qmoodgxozrb"
   }
-  Escalates to "@slack-messaging_6_14-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-messaging_6_14-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-messaging_6_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_6_14-oncall"
 
 "messaging_6_14_search_slo_1":
   Guarantees 95.18% over 90d window as measured by "search_slo" with: {
@@ -69,7 +71,9 @@
     billing_slo_param_4: 27.67,
     billing_slo_param_5: 46.32
   }
-  Escalates to "@slack-messaging_6_14-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-messaging_6_14-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-messaging_6_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_6_14-oncall"
 
 "messaging_6_14_billing_slo_3":
   Guarantees 99.8% over 30d window as measured by "billing_slo" with: {

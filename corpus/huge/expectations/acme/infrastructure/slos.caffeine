@@ -93,7 +93,9 @@
     req_3_field_1: 5004,
     req_3_field_2: 5244
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_billing_slo_1":
   Guarantees 96.96% over 30d window as measured by "billing_slo" with: {
@@ -133,7 +135,9 @@
     req_3_field_1: 3520,
     req_3_field_2: 3017
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_billing_slo_4":
   Guarantees 99.22% over 7d window as measured by "billing_slo" with: {

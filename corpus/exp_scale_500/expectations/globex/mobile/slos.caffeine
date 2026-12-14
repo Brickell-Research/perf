@@ -7,7 +7,9 @@
     catalog_slo_param_4: 23.59,
     catalog_slo_param_5: 62.56
   }
-  Escalates to "@slack-mobile_1_4-oncall", "@pagerduty-mobile_1_4"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile_1_4"
+  Escalates burn when above 6x for 6h to "@slack-mobile_1_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_1_4-oncall"
 
 "mobile_1_4_catalog_slo_1":
   Guarantees 95.39% over 30d window as measured by "catalog_slo" with: {
@@ -29,4 +31,6 @@
     req_0_field_1: false,
     req_0_field_2: 31.36
   }
-  Escalates to "@slack-mobile_1_4-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-mobile_1_4-oncall"
+  Escalates burn when above 6x for 6h to "@slack-mobile_1_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_1_4-oncall"

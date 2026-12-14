@@ -19,7 +19,9 @@
     event_bus_slo_param_5: [false, true],
     event_bus_slo_param_6: 34.8
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_2":
   Guarantees 97.82% over 30d window as measured by "event_bus_slo" with: {
@@ -211,7 +213,9 @@
     event_bus_slo_param_5: [true, true],
     event_bus_slo_param_6: 66.19
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_19":
   Guarantees 98.19% over 30d window as measured by "event_bus_slo" with: {
@@ -246,7 +250,9 @@
     event_bus_slo_param_5: [false],
     event_bus_slo_param_6: 82.94
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_22":
   Guarantees 96.57% over 7d window as measured by "event_bus_slo" with: {
@@ -269,7 +275,9 @@
     event_bus_slo_param_5: [false, false, false],
     event_bus_slo_param_6: 25.18
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_24":
   Guarantees 96.2% over 7d window as measured by "event_bus_slo" with: {

@@ -11,7 +11,9 @@
     cdn_slo_param_8: "sjbxevmrqlrajmh",
     cdn_slo_param_9: 50
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_cdn_slo_1":
   Guarantees 98.28% over 7d window as measured by "cdn_slo" with: {
@@ -69,7 +71,9 @@
     cdn_slo_param_8: "zqiehlesvbdww",
     cdn_slo_param_9: 35
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_cdn_slo_5":
   Guarantees 96.19% over 7d window as measured by "cdn_slo" with: {
@@ -352,7 +356,9 @@
     req_1_field_0: 85.41,
     req_1_field_1: true
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_etl_pipeline_slo_6":
   Guarantees 95.57% over 7d window as measured by "etl_pipeline_slo" with: {

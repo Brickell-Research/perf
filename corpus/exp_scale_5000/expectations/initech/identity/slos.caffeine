@@ -5,7 +5,9 @@
     orders_slo_param_2: 232,
     orders_slo_param_3: "japkebib"
   }
-  Escalates to "@slack-identity_2_15-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-identity_2_15-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-identity_2_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_2_15-oncall"
 
 "identity_2_15_profiles_slo_0":
   Guarantees 98.11% over 90d window as measured by "profiles_slo" with: {
@@ -27,7 +29,9 @@
     checkout_slo_param_3: 16.65,
     req_2_field_0: "rsqrxtsqxdwd"
   }
-  Escalates to "@slack-identity_10_15-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-identity_10_15-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-identity_10_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_10_15-oncall"
 
 "identity_10_15_checkout_slo_1":
   Guarantees 97.93% over 30d window as measured by "checkout_slo" with: {
@@ -94,7 +98,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "fmlbchdygbqgc"
   }
-  Escalates to "@slack-identity_10_15-oncall", "@pagerduty-identity_10_15"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity_10_15"
+  Escalates burn when above 6x for 6h to "@slack-identity_10_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_10_15-oncall"
 
 "identity_18_15_analytics_slo_0":
   Guarantees 98.42% over 30d window as measured by "analytics_slo" with: {
@@ -135,7 +141,9 @@
     analytics_slo_param_4: 39.14,
     analytics_slo_param_5: 78
   }
-  Escalates to "@slack-identity_18_15-oncall", "@pagerduty-identity_18_15"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-identity_18_15"
+  Escalates burn when above 5.6x for 6h to "@slack-identity_18_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_18_15-oncall"
 
 "identity_18_15_users_slo_0":
   Guarantees 96.48% over 90d window as measured by "users_slo" with: {

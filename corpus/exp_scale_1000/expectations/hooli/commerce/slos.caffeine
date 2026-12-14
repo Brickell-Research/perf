@@ -125,7 +125,9 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "dcgixod"
   }
-  Escalates to "@slack-commerce_3_16-oncall", "@pagerduty-commerce_3_16"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-commerce_3_16"
+  Escalates burn when above 6x for 6h to "@slack-commerce_3_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_3_16-oncall"
 
 "commerce_3_16_profiles_slo_3":
   Guarantees 97.38% over 7d window as measured by "profiles_slo" with: {

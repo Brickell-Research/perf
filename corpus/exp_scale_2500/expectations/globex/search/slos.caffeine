@@ -17,7 +17,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "mokcazmvlrosmk"
   }
-  Escalates to "@slack-search_1_13-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-search_1_13-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-search_1_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_1_13-oncall"
 
 "search_1_13_analytics_slo_0":
   Guarantees 97.82% over 90d window as measured by "analytics_slo" with: {
@@ -38,7 +40,9 @@
     analytics_slo_param_4: 42.65,
     analytics_slo_param_5: 78
   }
-  Escalates to "@slack-search_1_13-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-search_1_13-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-search_1_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_1_13-oncall"
 
 "search_1_13_analytics_slo_2":
   Guarantees 98.96% over 7d window as measured by "analytics_slo" with: {
@@ -83,7 +87,9 @@
     cart_slo_param_4: 22.9,
     cart_slo_param_5: 688
   }
-  Escalates to "@slack-search_1_13-oncall", "@pagerduty-search_1_13"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-search_1_13"
+  Escalates burn when above 6x for 6h to "@slack-search_1_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_1_13-oncall"
 
 "search_1_13_cart_slo_1":
   Guarantees 97.87% over 7d window as measured by "cart_slo" with: {
@@ -115,7 +121,9 @@
     cart_slo_param_4: 19.62,
     cart_slo_param_5: 740
   }
-  Escalates to "@slack-search_1_13-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search_1_13-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search_1_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_1_13-oncall"
 
 "search_1_13_shipping_slo_0":
   Guarantees 96.46% over 30d window as measured by "shipping_slo" with: {

@@ -42,7 +42,9 @@
     req_0_field_1: true,
     req_0_field_2: 34.14
   }
-  Escalates to "@slack-mobile_6_4-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile_6_4-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_6_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_6_4-oncall"
 
 "mobile_6_4_notifications_slo_0":
   Guarantees 98.77% over 30d window as measured by "notifications_slo" with: {

@@ -31,7 +31,9 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "pqwnnj"
   }
-  Escalates to "@slack-infrastructure_13_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_13_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_13_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_13_3-oncall"
 
 "infrastructure_13_3_shipping_slo_1":
   Guarantees 95.38% over 90d window as measured by "shipping_slo" with: {

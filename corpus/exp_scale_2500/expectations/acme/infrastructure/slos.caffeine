@@ -45,7 +45,9 @@
     analytics_slo_param_4: 12.24,
     analytics_slo_param_5: 10
   }
-  Escalates to "@slack-infrastructure_8_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_8_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_8_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_8_3-oncall"
 
 "infrastructure_8_3_analytics_slo_3":
   Guarantees 95.21% over 90d window as measured by "analytics_slo" with: {
@@ -65,7 +67,9 @@
     users_slo_param_3: ["ctipbeaxx", "mzsinqh", "vujkthspxpakg", "dooswza"],
     users_slo_param_4: 66.05
   }
-  Escalates to "@slack-infrastructure_8_3-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure_8_3-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_8_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_8_3-oncall"
 
 "infrastructure_8_3_users_slo_1":
   Guarantees 97.61% over 7d window as measured by "users_slo" with: {
@@ -75,7 +79,9 @@
     users_slo_param_3: ["crquiaitag", "biiclnitzek"],
     users_slo_param_4: 18.44
   }
-  Escalates to "@slack-infrastructure_8_3-oncall", "@pagerduty-infrastructure_8_3"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure_8_3"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_8_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_8_3-oncall"
 
 "infrastructure_8_3_users_slo_2":
   Guarantees 99.08% over 7d window as measured by "users_slo" with: {

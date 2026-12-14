@@ -170,7 +170,9 @@
     recommendations_slo_param_6: "staging",
     recommendations_slo_param_7: false
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_recommendations_slo_14":
   Guarantees 98.56% over 90d window as measured by "recommendations_slo" with: {

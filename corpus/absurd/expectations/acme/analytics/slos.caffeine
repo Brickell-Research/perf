@@ -120,7 +120,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_8":
   Guarantees 96.6% over 7d window as measured by "scheduler_slo" with: {
@@ -151,7 +153,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_10":
   Guarantees 97.92% over 7d window as measured by "scheduler_slo" with: {
@@ -182,7 +186,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-analytics-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-analytics-oncall"
+  Escalates burn when above 6x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_scheduler_slo_12":
   Guarantees 97.32% over 30d window as measured by "scheduler_slo" with: {

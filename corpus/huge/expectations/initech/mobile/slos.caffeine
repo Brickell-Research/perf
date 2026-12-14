@@ -13,7 +13,9 @@
     config_server_slo_param_10: 50.88,
     config_server_slo_param_11: "hdkmcb"
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_config_server_slo_1":
   Guarantees 97.91% over 30d window as measured by "config_server_slo" with: {
@@ -63,7 +65,9 @@
     config_server_slo_param_10: 36.93,
     config_server_slo_param_11: "uuyhpvy"
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_config_server_slo_4":
   Guarantees 96.16% over 30d window as measured by "config_server_slo" with: {
@@ -112,7 +116,9 @@
     config_server_slo_param_10: 27.21,
     config_server_slo_param_11: "bgxfb"
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_config_server_slo_7":
   Guarantees 99.19% over 7d window as measured by "config_server_slo" with: {
@@ -171,7 +177,9 @@
     secrets_manager_slo_param_8: true,
     secrets_manager_slo_param_9: 66.33
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_secrets_manager_slo_3":
   Guarantees 96.13% over 30d window as measured by "secrets_manager_slo" with: {
@@ -186,7 +194,9 @@
     secrets_manager_slo_param_8: true,
     secrets_manager_slo_param_9: 68.57
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_secrets_manager_slo_4":
   Guarantees 98.23% over 30d window as measured by "secrets_manager_slo" with: {
@@ -215,7 +225,9 @@
     secrets_manager_slo_param_8: false,
     secrets_manager_slo_param_9: 69.64
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_secrets_manager_slo_6":
   Guarantees 95.92% over 30d window as measured by "secrets_manager_slo" with: {
@@ -244,7 +256,9 @@
     secrets_manager_slo_param_8: true,
     secrets_manager_slo_param_9: 57.06
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_0":
   Guarantees 97.03% over 7d window as measured by "certificate_authority_slo" with: {
@@ -259,7 +273,9 @@
     certificate_authority_slo_param_8: 1.18,
     certificate_authority_slo_param_9: 19
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_1":
   Guarantees 95.43% over 7d window as measured by "certificate_authority_slo" with: {
@@ -303,7 +319,9 @@
     certificate_authority_slo_param_8: 11.01,
     certificate_authority_slo_param_9: 70
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_4":
   Guarantees 97.38% over 7d window as measured by "certificate_authority_slo" with: {
@@ -346,7 +364,9 @@
     certificate_authority_slo_param_8: 81.82,
     certificate_authority_slo_param_9: 19
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_7":
   Guarantees 95.37% over 7d window as measured by "certificate_authority_slo" with: {

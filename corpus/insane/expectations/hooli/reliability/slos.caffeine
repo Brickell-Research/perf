@@ -63,7 +63,9 @@
     push_notifications_slo_param_7: 26,
     push_notifications_slo_param_8: 44.3
   }
-  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-reliability"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_push_notifications_slo_5":
   Guarantees 97.53% over 30d window as measured by "push_notifications_slo" with: {
@@ -116,7 +118,9 @@
     push_notifications_slo_param_7: 2,
     push_notifications_slo_param_8: 11.03
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_push_notifications_slo_9":
   Guarantees 99.39% over 7d window as measured by "push_notifications_slo" with: {

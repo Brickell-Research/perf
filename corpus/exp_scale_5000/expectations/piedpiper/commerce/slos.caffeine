@@ -37,7 +37,9 @@
     notifications_slo_param_4: 38.19,
     notifications_slo_param_5: 56.88
   }
-  Escalates to "@slack-commerce_12_16-oncall", "@pagerduty-commerce_12_16"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce_12_16"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_12_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_12_16-oncall"
 
 "commerce_12_16_notifications_slo_1":
   Guarantees 98.51% over 7d window as measured by "notifications_slo" with: {
@@ -163,7 +165,9 @@
     auth_slo_param_3: { key_0: 4555 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-commerce_12_16-oncall", "@pagerduty-commerce_12_16"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce_12_16"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_12_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_12_16-oncall"
 
 "commerce_20_16_analytics_slo_0":
   Guarantees 97.68% over 90d window as measured by "analytics_slo" with: {
@@ -204,7 +208,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 29.6
   }
-  Escalates to "@slack-commerce_20_16-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-commerce_20_16-oncall"
+  Escalates burn when above 6x for 6h to "@slack-commerce_20_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_20_16-oncall"
 
 "commerce_20_16_recommendations_slo_2":
   Guarantees 96.1% over 30d window as measured by "recommendations_slo" with: {
@@ -234,7 +240,9 @@
     auth_slo_param_3: { key_0: 2374 },
     auth_slo_param_4: "published"
   }
-  Escalates to "@slack-commerce_20_16-oncall", "@pagerduty-commerce_20_16"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-commerce_20_16"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce_20_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_20_16-oncall"
 
 "commerce_20_16_auth_slo_1":
   Guarantees 96.27% over 7d window as measured by "auth_slo" with: {
@@ -244,7 +252,9 @@
     auth_slo_param_3: { key_0: 7598, key_1: 1927 },
     auth_slo_param_4: "inactive"
   }
-  Escalates to "@slack-commerce_20_16-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce_20_16-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce_20_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_20_16-oncall"
 
 "commerce_20_16_auth_slo_2":
   Guarantees 97.01% over 7d window as measured by "auth_slo" with: {
@@ -263,7 +273,9 @@
     auth_slo_param_3: { key_0: 7009, key_1: 6335 },
     auth_slo_param_4: "published"
   }
-  Escalates to "@slack-commerce_20_16-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-commerce_20_16-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_20_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_20_16-oncall"
 
 "commerce_20_16_gateway_slo_0":
   Guarantees 97.6% over 7d window as measured by "gateway_slo" with: {
@@ -276,4 +288,6 @@
     gateway_slo_param_6: 30.68,
     req_1_field_0: "okjkkse"
   }
-  Escalates to "@slack-commerce_20_16-oncall", "@pagerduty-commerce_20_16"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-commerce_20_16"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce_20_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_20_16-oncall"

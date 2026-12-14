@@ -24,7 +24,9 @@
     auth_slo_param_3: { key_0: 7171 },
     auth_slo_param_4: "published"
   }
-  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-data_0_7"
+  Escalates burn when above 10.8x for 6h to "@slack-data_0_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_0_7-oncall"
 
 "data_0_7_auth_slo_3":
   Guarantees 97.97% over 90d window as measured by "auth_slo" with: {

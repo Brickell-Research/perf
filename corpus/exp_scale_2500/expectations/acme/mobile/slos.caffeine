@@ -109,7 +109,9 @@
     req_0_field_1: true,
     req_0_field_2: 12.77
   }
-  Escalates to "@slack-mobile_8_4-oncall", "@pagerduty-mobile_8_4"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile_8_4"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_8_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_8_4-oncall"
 
 "mobile_8_4_scheduler_slo_2":
   Guarantees 95.13% over 7d window as measured by "scheduler_slo" with: {
@@ -132,7 +134,9 @@
     req_0_field_1: false,
     req_0_field_2: 79.81
   }
-  Escalates to "@slack-mobile_8_4-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile_8_4-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_8_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_8_4-oncall"
 
 "mobile_8_4_scheduler_slo_4":
   Guarantees 97.53% over 30d window as measured by "scheduler_slo" with: {

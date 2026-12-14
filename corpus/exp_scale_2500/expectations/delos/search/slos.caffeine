@@ -83,7 +83,9 @@
     cart_slo_param_4: 21.44,
     cart_slo_param_5: 387
   }
-  Escalates to "@slack-search_6_13-oncall", "@pagerduty-search_6_13"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-search_6_13"
+  Escalates burn when above 10.8x for 6h to "@slack-search_6_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_6_13-oncall"
 
 "search_6_13_cart_slo_2":
   Guarantees 98.67% over 7d window as measured by "cart_slo" with: {

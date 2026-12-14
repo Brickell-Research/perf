@@ -155,7 +155,9 @@
     req_0_field_1: true,
     req_0_field_2: 82.13
   }
-  Escalates to "@slack-mobile_2_4-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile_2_4-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_2_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_2_4-oncall"
 
 "mobile_10_4_auth_slo_0":
   Guarantees 96.97% over 90d window as measured by "auth_slo" with: {
@@ -165,7 +167,9 @@
     auth_slo_param_3: { key_0: 2334, key_1: 5274, key_2: 687 },
     auth_slo_param_4: "published"
   }
-  Escalates to "@slack-mobile_10_4-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-mobile_10_4-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_10_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_10_4-oncall"
 
 "mobile_10_4_auth_slo_1":
   Guarantees 97.4% over 90d window as measured by "auth_slo" with: {
@@ -246,7 +250,9 @@
     catalog_slo_param_4: 43.59,
     catalog_slo_param_5: 69.02
   }
-  Escalates to "@slack-mobile_10_4-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-mobile_10_4-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_10_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_10_4-oncall"
 
 "mobile_10_4_catalog_slo_3":
   Guarantees 97.05% over 90d window as measured by "catalog_slo" with: {
@@ -268,7 +274,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 43.21
   }
-  Escalates to "@slack-mobile_10_4-oncall", "@pagerduty-mobile_10_4"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile_10_4"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_10_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_10_4-oncall"
 
 "mobile_10_4_recommendations_slo_1":
   Guarantees 96.63% over 30d window as measured by "recommendations_slo" with: {
@@ -279,7 +287,9 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 32.45
   }
-  Escalates to "@slack-mobile_10_4-oncall", "@pagerduty-mobile_10_4"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile_10_4"
+  Escalates burn when above 6x for 6h to "@slack-mobile_10_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_10_4-oncall"
 
 "mobile_10_4_recommendations_slo_2":
   Guarantees 97.21% over 7d window as measured by "recommendations_slo" with: {

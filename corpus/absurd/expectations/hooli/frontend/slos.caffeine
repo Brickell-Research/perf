@@ -51,7 +51,9 @@
     messaging_slo_param_7: 99.07,
     messaging_slo_param_8: "geftewr"
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_4":
   Guarantees 95.62% over 7d window as measured by "messaging_slo" with: {
@@ -78,7 +80,9 @@
     messaging_slo_param_7: 18.68,
     messaging_slo_param_8: "nrphwoncjavvk"
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_6":
   Guarantees 95.75% over 30d window as measured by "messaging_slo" with: {
@@ -105,7 +109,9 @@
     messaging_slo_param_7: 92.1,
     messaging_slo_param_8: "rmmqtaczadqjz"
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_8":
   Guarantees 98.21% over 7d window as measured by "messaging_slo" with: {
@@ -240,7 +246,9 @@
     messaging_slo_param_7: 83.78,
     messaging_slo_param_8: "bjleevqnrkmsu"
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_18":
   Guarantees 98.85% over 30d window as measured by "messaging_slo" with: {

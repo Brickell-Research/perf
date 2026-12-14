@@ -113,7 +113,9 @@
     req_0_field_1: true,
     req_0_field_2: 77.21
   }
-  Escalates to "@slack-mobile_11_4-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-mobile_11_4-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_11_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_11_4-oncall"
 
 "mobile_11_4_shipping_slo_0":
   Guarantees 99.5% over 7d window as measured by "shipping_slo" with: {
@@ -126,7 +128,9 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "nzpekiv"
   }
-  Escalates to "@slack-mobile_11_4-oncall", "@pagerduty-mobile_11_4"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile_11_4"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_11_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_11_4-oncall"
 
 "mobile_11_4_shipping_slo_1":
   Guarantees 98.22% over 90d window as measured by "shipping_slo" with: {
@@ -210,7 +214,9 @@
     req_0_field_1: false,
     req_0_field_2: 44.53
   }
-  Escalates to "@slack-mobile_11_4-oncall", "@pagerduty-mobile_11_4"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile_11_4"
+  Escalates burn when above 6x for 6h to "@slack-mobile_11_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_11_4-oncall"
 
 "mobile_11_4_monitoring_slo_0":
   Guarantees 96.77% over 90d window as measured by "monitoring_slo" with: {
@@ -233,7 +239,9 @@
     cart_slo_param_4: 57.59,
     cart_slo_param_5: 36
   }
-  Escalates to "@slack-mobile_11_4-oncall", "@pagerduty-mobile_11_4"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile_11_4"
+  Escalates burn when above 6x for 6h to "@slack-mobile_11_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_11_4-oncall"
 
 "mobile_11_4_cart_slo_1":
   Guarantees 96.33% over 7d window as measured by "cart_slo" with: {

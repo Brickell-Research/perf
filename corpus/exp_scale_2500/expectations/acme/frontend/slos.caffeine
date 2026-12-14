@@ -55,7 +55,9 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 7061
   }
-  Escalates to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_payments_slo_1":
   Guarantees 97.37% over 90d window as measured by "payments_slo" with: {
@@ -77,7 +79,9 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 1508
   }
-  Escalates to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_gateway_slo_0":
   Guarantees 95.45% over 30d window as measured by "gateway_slo" with: {
@@ -102,7 +106,9 @@
     gateway_slo_param_6: 75.93,
     req_1_field_0: "lifzcxjsealyq"
   }
-  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend_0_6"
+  Escalates burn when above 6x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_gateway_slo_2":
   Guarantees 98.8% over 7d window as measured by "gateway_slo" with: {
@@ -188,7 +194,9 @@
     req_0_field_1: false,
     req_0_field_2: 60.15
   }
-  Escalates to "@slack-frontend_8_6-oncall", "@pagerduty-frontend_8_6"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend_8_6"
+  Escalates burn when above 6x for 6h to "@slack-frontend_8_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_8_6-oncall"
 
 "frontend_8_6_logging_slo_3":
   Guarantees 99.92% over 90d window as measured by "logging_slo" with: {

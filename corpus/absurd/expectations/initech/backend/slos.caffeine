@@ -62,7 +62,9 @@
     vpn_gateway_slo_param_7: true,
     vpn_gateway_slo_param_8: "lnhce"
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_vpn_gateway_slo_5":
   Guarantees 99.16% over 30d window as measured by "vpn_gateway_slo" with: {
@@ -141,7 +143,9 @@
     vpn_gateway_slo_param_7: true,
     vpn_gateway_slo_param_8: "fzyyjkwtljw"
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_vpn_gateway_slo_11":
   Guarantees 98.37% over 90d window as measured by "vpn_gateway_slo" with: {
@@ -155,7 +159,9 @@
     vpn_gateway_slo_param_7: false,
     vpn_gateway_slo_param_8: "oyvukhfzj"
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_vpn_gateway_slo_12":
   Guarantees 97.67% over 30d window as measured by "vpn_gateway_slo" with: {
@@ -222,7 +228,9 @@
     vpn_gateway_slo_param_7: true,
     vpn_gateway_slo_param_8: "fgsxipynpil"
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_vpn_gateway_slo_17":
   Guarantees 97.57% over 90d window as measured by "vpn_gateway_slo" with: {
@@ -289,7 +297,9 @@
     vpn_gateway_slo_param_7: false,
     vpn_gateway_slo_param_8: "waehqxhevcxiv"
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_vpn_gateway_slo_22":
   Guarantees 99.28% over 30d window as measured by "vpn_gateway_slo" with: {

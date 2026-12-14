@@ -22,7 +22,9 @@
     orders_slo_param_2: 258,
     orders_slo_param_3: "jxpowdmki"
   }
-  Escalates to "@slack-networking_6_19-oncall", "@pagerduty-networking_6_19"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-networking_6_19"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_6_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_6_19-oncall"
 
 "networking_6_19_logging_slo_0":
   Guarantees 97.33% over 7d window as measured by "logging_slo" with: {
@@ -98,7 +100,9 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "qrqomayyo"
   }
-  Escalates to "@slack-networking_6_19-oncall", "@pagerduty-networking_6_19"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-networking_6_19"
+  Escalates burn when above 5.6x for 6h to "@slack-networking_6_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_6_19-oncall"
 
 "networking_6_19_cart_slo_0":
   Guarantees 99.91% over 90d window as measured by "cart_slo" with: {

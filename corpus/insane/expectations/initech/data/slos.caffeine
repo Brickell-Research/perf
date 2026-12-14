@@ -72,7 +72,9 @@
     req_0_field_0: true,
     req_0_field_1: false
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-data-oncall"
+  Escalates burn when above 6x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_5":
   Guarantees 99.02% over 30d window as measured by "rate_limiter_slo" with: {
@@ -104,7 +106,9 @@
     req_0_field_0: true,
     req_0_field_1: true
   }
-  Escalates to "@slack-data-oncall", "@pagerduty-data"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-data"
+  Escalates burn when above 10.8x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_7":
   Guarantees 95.86% over 30d window as measured by "rate_limiter_slo" with: {
@@ -135,7 +139,9 @@
     req_0_field_0: false,
     req_0_field_1: false
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-data-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_9":
   Guarantees 96.9% over 90d window as measured by "rate_limiter_slo" with: {
@@ -226,4 +232,6 @@
     req_0_field_0: false,
     req_0_field_1: true
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-data-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"

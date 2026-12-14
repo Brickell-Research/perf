@@ -37,7 +37,9 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 3695
   }
-  Escalates to "@slack-messaging_4_14-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-messaging_4_14-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-messaging_4_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_4_14-oncall"
 
 "messaging_4_14_payments_slo_2":
   Guarantees 95.85% over 30d window as measured by "payments_slo" with: {

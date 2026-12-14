@@ -7,7 +7,9 @@
     analytics_slo_param_4: 44.85,
     analytics_slo_param_5: 10
   }
-  Escalates to "@slack-devops_6_10-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-devops_6_10-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_6_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_6_10-oncall"
 
 "devops_6_10_analytics_slo_1":
   Guarantees 95.38% over 90d window as measured by "analytics_slo" with: {
@@ -58,7 +60,9 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 8313
   }
-  Escalates to "@slack-devops_6_10-oncall", "@pagerduty-devops_6_10"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-devops_6_10"
+  Escalates burn when above 6x for 6h to "@slack-devops_6_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_6_10-oncall"
 
 "devops_6_10_payments_slo_1":
   Guarantees 95.9% over 7d window as measured by "payments_slo" with: {
@@ -91,7 +95,9 @@
     req_0_field_1: false,
     req_0_field_2: 94.49
   }
-  Escalates to "@slack-devops_6_10-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-devops_6_10-oncall"
+  Escalates burn when above 6x for 6h to "@slack-devops_6_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_6_10-oncall"
 
 "devops_6_10_scheduler_slo_2":
   Guarantees 98.41% over 90d window as measured by "scheduler_slo" with: {

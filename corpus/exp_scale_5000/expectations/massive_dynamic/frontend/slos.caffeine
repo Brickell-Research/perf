@@ -5,7 +5,9 @@
     orders_slo_param_2: 410,
     orders_slo_param_3: "fnastdjvm"
   }
-  Escalates to "@slack-frontend_7_6-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-frontend_7_6-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend_7_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_7_6-oncall"
 
 "frontend_7_6_orders_slo_1":
   Guarantees 99.98% over 7d window as measured by "orders_slo" with: {
@@ -92,7 +94,9 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "nbfsd"
   }
-  Escalates to "@slack-frontend_7_6-oncall", "@pagerduty-frontend_7_6"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend_7_6"
+  Escalates burn when above 6x for 6h to "@slack-frontend_7_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_7_6-oncall"
 
 "frontend_7_6_profiles_slo_0":
   Guarantees 95.7% over 7d window as measured by "profiles_slo" with: {
@@ -251,7 +255,9 @@
     req_0_field_1: false,
     req_0_field_2: 27.93
   }
-  Escalates to "@slack-frontend_15_6-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend_15_6-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend_15_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_15_6-oncall"
 
 "frontend_15_6_scheduler_slo_3":
   Guarantees 96.24% over 7d window as measured by "scheduler_slo" with: {
@@ -462,7 +468,9 @@
     cart_slo_param_4: 36.43,
     cart_slo_param_5: 531
   }
-  Escalates to "@slack-frontend_23_6-oncall", "@pagerduty-frontend_23_6"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-frontend_23_6"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend_23_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_23_6-oncall"
 
 "frontend_23_6_search_slo_0":
   Guarantees 97.56% over 30d window as measured by "search_slo" with: {

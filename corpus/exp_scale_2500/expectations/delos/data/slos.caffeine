@@ -106,7 +106,9 @@
     req_0_field_1: false,
     req_0_field_2: 56.39
   }
-  Escalates to "@slack-data_6_7-oncall", "@pagerduty-data_6_7"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-data_6_7"
+  Escalates burn when above 6x for 6h to "@slack-data_6_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_6_7-oncall"
 
 "data_6_7_payments_slo_0":
   Guarantees 96.5% over 7d window as measured by "payments_slo" with: {

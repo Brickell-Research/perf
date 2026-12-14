@@ -41,7 +41,9 @@
     auth_slo_param_3: { key_0: 3801, key_1: 5268 },
     auth_slo_param_4: "pending"
   }
-  Escalates to "@slack-mobile_0_4-oncall", "@pagerduty-mobile_0_4"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile_0_4"
+  Escalates burn when above 6x for 6h to "@slack-mobile_0_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_0_4-oncall"
 
 "mobile_0_4_auth_slo_2":
   Guarantees 98.87% over 30d window as measured by "auth_slo" with: {

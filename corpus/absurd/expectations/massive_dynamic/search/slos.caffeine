@@ -151,7 +151,9 @@
     orders_slo_param_8: "dwyacyav",
     orders_slo_param_9: 74.57
   }
-  Escalates to "@slack-search-oncall", "@pagerduty-search"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-search"
+  Escalates burn when above 5.6x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_orders_slo_11":
   Guarantees 97.37% over 30d window as measured by "orders_slo" with: {

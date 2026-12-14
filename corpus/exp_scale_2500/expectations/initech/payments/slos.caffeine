@@ -142,7 +142,9 @@
     req_0_field_1: true,
     req_0_field_2: 49.93
   }
-  Escalates to "@slack-payments_10_1-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments_10_1-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments_10_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_10_1-oncall"
 
 "payments_10_1_logging_slo_1":
   Guarantees 95.83% over 30d window as measured by "logging_slo" with: {

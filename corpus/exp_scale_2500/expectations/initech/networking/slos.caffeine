@@ -93,7 +93,9 @@
     req_0_field_1: true,
     req_0_field_2: 70.59
   }
-  Escalates to "@slack-networking_2_19-oncall", "@pagerduty-networking_2_19"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking_2_19"
+  Escalates burn when above 6x for 6h to "@slack-networking_2_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_2_19-oncall"
 
 "networking_2_19_logging_slo_3":
   Guarantees 95.02% over 90d window as measured by "logging_slo" with: {
@@ -124,7 +126,9 @@
     req_0_field_1: false,
     req_0_field_2: 93.31
   }
-  Escalates to "@slack-networking_10_19-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-networking_10_19-oncall"
+  Escalates burn when above 6x for 6h to "@slack-networking_10_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_10_19-oncall"
 
 "networking_10_19_logging_slo_1":
   Guarantees 96.58% over 7d window as measured by "logging_slo" with: {

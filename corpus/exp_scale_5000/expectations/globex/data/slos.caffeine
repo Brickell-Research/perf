@@ -75,7 +75,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "lhrtq"
   }
-  Escalates to "@slack-data_1_7-oncall", "@pagerduty-data_1_7"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-data_1_7"
+  Escalates burn when above 5.6x for 6h to "@slack-data_1_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_1_7-oncall"
 
 "data_1_7_search_slo_1":
   Guarantees 95.7% over 7d window as measured by "search_slo" with: {
@@ -96,7 +98,9 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 4278
   }
-  Escalates to "@slack-data_1_7-oncall", "@pagerduty-data_1_7"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-data_1_7"
+  Escalates burn when above 5.6x for 6h to "@slack-data_1_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_1_7-oncall"
 
 "data_1_7_payments_slo_1":
   Guarantees 97.4% over 30d window as measured by "payments_slo" with: {
@@ -173,7 +177,9 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "msuvgoeo"
   }
-  Escalates to "@slack-data_9_7-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data_9_7-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data_9_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_9_7-oncall"
 
 "data_9_7_shipping_slo_3":
   Guarantees 95.05% over 90d window as measured by "shipping_slo" with: {
@@ -255,7 +261,9 @@
     req_0_field_1: false,
     req_0_field_2: 49.4
   }
-  Escalates to "@slack-data_17_7-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-data_17_7-oncall"
+  Escalates burn when above 6x for 6h to "@slack-data_17_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_17_7-oncall"
 
 "data_17_7_messaging_slo_2":
   Guarantees 95.25% over 7d window as measured by "messaging_slo" with: {
@@ -290,7 +298,9 @@
     req_0_field_1: false,
     req_0_field_2: 55.11
   }
-  Escalates to "@slack-data_25_7-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data_25_7-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data_25_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_25_7-oncall"
 
 "data_25_7_scheduler_slo_2":
   Guarantees 95.9% over 90d window as measured by "scheduler_slo" with: {

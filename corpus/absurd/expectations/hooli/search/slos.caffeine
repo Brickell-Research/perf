@@ -134,7 +134,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-search-oncall", "@pagerduty-search"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-search"
+  Escalates burn when above 10.8x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_ml_inference_slo_9":
   Guarantees 98.1% over 30d window as measured by "ml_inference_slo" with: {
@@ -180,7 +182,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-search-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_ml_inference_slo_12":
   Guarantees 96.23% over 90d window as measured by "ml_inference_slo" with: {
@@ -196,7 +200,9 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
-  Escalates to "@slack-search-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-search-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_ml_inference_slo_13":
   Guarantees 96.36% over 90d window as measured by "ml_inference_slo" with: {
@@ -305,7 +311,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-search-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_ml_inference_slo_20":
   Guarantees 99.14% over 30d window as measured by "ml_inference_slo" with: {

@@ -42,7 +42,9 @@
     req_2_field_1: "twckcown",
     req_2_field_2: 2471
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_logging_slo_3":
   Guarantees 99.91% over 30d window as measured by "logging_slo" with: {
@@ -195,7 +197,9 @@
     req_2_field_1: "nmxkbv",
     req_2_field_2: 9722
   }
-  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-reliability"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_logging_slo_13":
   Guarantees 95.61% over 30d window as measured by "logging_slo" with: {
@@ -333,7 +337,9 @@
     req_2_field_1: "fnzem",
     req_2_field_2: 9168
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_logging_slo_22":
   Guarantees 99.18% over 30d window as measured by "logging_slo" with: {

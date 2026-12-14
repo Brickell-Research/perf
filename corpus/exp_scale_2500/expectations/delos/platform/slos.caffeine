@@ -10,4 +10,6 @@
     inventory_slo_param_7: 79.04,
     req_1_field_0: "ocuvulbfpiilpla"
   }
-  Escalates to "@slack-platform_6_0-oncall", "@pagerduty-platform_6_0"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-platform_6_0"
+  Escalates burn when above 10.8x for 6h to "@slack-platform_6_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_6_0-oncall"

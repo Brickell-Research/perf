@@ -178,7 +178,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_10":
   Guarantees 96.49% over 7d window as measured by "feature_flags_slo" with: {
@@ -305,7 +307,9 @@
     req_3_field_1: true,
     req_3_field_2: false
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_17":
   Guarantees 96.58% over 90d window as measured by "feature_flags_slo" with: {
@@ -342,7 +346,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_feature_flags_slo_19":
   Guarantees 98.34% over 30d window as measured by "feature_flags_slo" with: {

@@ -42,7 +42,9 @@
     search_slo_param_9: 31,
     search_slo_param_10: 30.12
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security"
+  Escalates burn when above 6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_search_slo_3":
   Guarantees 95.43% over 30d window as measured by "search_slo" with: {
@@ -88,7 +90,9 @@
     search_slo_param_9: 85,
     search_slo_param_10: 54.62
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_search_slo_6":
   Guarantees 95.52% over 90d window as measured by "search_slo" with: {
@@ -119,7 +123,9 @@
     search_slo_param_9: 45,
     search_slo_param_10: 8.94
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security"
+  Escalates burn when above 6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_search_slo_8":
   Guarantees 97.1% over 30d window as measured by "search_slo" with: {
@@ -226,7 +232,9 @@
     search_slo_param_9: 85,
     search_slo_param_10: 21.89
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-security"
+  Escalates burn when above 5.6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_search_slo_15":
   Guarantees 96.96% over 30d window as measured by "search_slo" with: {
@@ -257,7 +265,9 @@
     search_slo_param_9: 85,
     search_slo_param_10: 61.93
   }
-  Escalates to "@slack-security-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-security-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_search_slo_17":
   Guarantees 95.22% over 7d window as measured by "search_slo" with: {
@@ -288,7 +298,9 @@
     search_slo_param_9: 45,
     search_slo_param_10: 40.8
   }
-  Escalates to "@slack-security-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-security-oncall"
+  Escalates burn when above 6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_search_slo_19":
   Guarantees 95.31% over 7d window as measured by "search_slo" with: {
@@ -379,4 +391,6 @@
     search_slo_param_9: 31,
     search_slo_param_10: 52.4
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"

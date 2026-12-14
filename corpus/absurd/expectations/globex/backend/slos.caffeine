@@ -89,7 +89,9 @@
     data_warehouse_slo_param_9: 53.82,
     data_warehouse_slo_param_10: 2167
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_6":
   Guarantees 98.84% over 90d window as measured by "data_warehouse_slo" with: {
@@ -137,7 +139,9 @@
     data_warehouse_slo_param_9: 49.05,
     data_warehouse_slo_param_10: 5358
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-backend"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_9":
   Guarantees 97.19% over 7d window as measured by "data_warehouse_slo" with: {
@@ -259,7 +263,9 @@
     data_warehouse_slo_param_9: 57.26,
     data_warehouse_slo_param_10: 3271
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_17":
   Guarantees 99.03% over 90d window as measured by "data_warehouse_slo" with: {
@@ -305,7 +311,9 @@
     data_warehouse_slo_param_9: 57.71,
     data_warehouse_slo_param_10: 6237
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_20":
   Guarantees 97.22% over 90d window as measured by "data_warehouse_slo" with: {
@@ -321,7 +329,9 @@
     data_warehouse_slo_param_9: 55.84,
     data_warehouse_slo_param_10: 3806
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_21":
   Guarantees 98.75% over 7d window as measured by "data_warehouse_slo" with: {
@@ -368,7 +378,9 @@
     data_warehouse_slo_param_9: 54.65,
     data_warehouse_slo_param_10: 8695
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_data_warehouse_slo_24":
   Guarantees 99.55% over 7d window as measured by "data_warehouse_slo" with: {

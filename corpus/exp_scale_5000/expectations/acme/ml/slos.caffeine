@@ -122,7 +122,9 @@
     cart_slo_param_4: 15.93,
     cart_slo_param_5: 836
   }
-  Escalates to "@slack-ml_8_12-oncall", "@pagerduty-ml_8_12"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-ml_8_12"
+  Escalates burn when above 5.6x for 6h to "@slack-ml_8_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_8_12-oncall"
 
 "ml_8_12_logging_slo_0":
   Guarantees 97.72% over 30d window as measured by "logging_slo" with: {

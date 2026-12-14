@@ -131,7 +131,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_storage_slo_8":
   Guarantees 96.08% over 30d window as measured by "storage_slo" with: {
@@ -192,7 +194,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-payments"
+  Escalates burn when above 6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_storage_slo_12":
   Guarantees 99.7% over 30d window as measured by "storage_slo" with: {
@@ -212,7 +216,9 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_storage_slo_13":
   Guarantees 96.07% over 30d window as measured by "storage_slo" with: {
@@ -360,7 +366,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-payments"
+  Escalates burn when above 6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_storage_slo_22":
   Guarantees 98.87% over 90d window as measured by "storage_slo" with: {

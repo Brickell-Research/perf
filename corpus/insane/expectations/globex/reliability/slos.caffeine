@@ -27,7 +27,9 @@
     logging_slo_param_9: "draft",
     logging_slo_param_10: { key_0: false, key_1: true, key_2: false }
   }
-  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-reliability"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_logging_slo_2":
   Guarantees 96.15% over 7d window as measured by "logging_slo" with: {
@@ -89,7 +91,9 @@
     logging_slo_param_9: "pending",
     logging_slo_param_10: { key_0: false, key_1: true }
   }
-  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-reliability"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_logging_slo_6":
   Guarantees 98.81% over 30d window as measured by "logging_slo" with: {
@@ -105,7 +109,9 @@
     logging_slo_param_9: "inactive",
     logging_slo_param_10: { key_0: false }
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_logging_slo_7":
   Guarantees 97.95% over 7d window as measured by "logging_slo" with: {
@@ -137,7 +143,9 @@
     logging_slo_param_9: "inactive",
     logging_slo_param_10: { key_0: true, key_1: false }
   }
-  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-reliability"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_logging_slo_9":
   Guarantees 99.78% over 90d window as measured by "logging_slo" with: {

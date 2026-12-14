@@ -78,4 +78,6 @@
     req_0_field_1: true,
     req_0_field_2: 13.77
   }
-  Escalates to "@slack-mobile_0_4-oncall", "@pagerduty-mobile_0_4"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile_0_4"
+  Escalates burn when above 6x for 6h to "@slack-mobile_0_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_0_4-oncall"

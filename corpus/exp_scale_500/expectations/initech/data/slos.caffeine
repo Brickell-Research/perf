@@ -19,7 +19,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 39.56
   }
-  Escalates to "@slack-data_2_7-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data_2_7-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data_2_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_2_7-oncall"
 
 "data_2_7_recommendations_slo_1":
   Guarantees 99.77% over 7d window as measured by "recommendations_slo" with: {

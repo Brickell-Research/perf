@@ -210,7 +210,9 @@
     inventory_slo_param_7: { key_0: true, key_1: false, key_2: true },
     inventory_slo_param_8: 61
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_inventory_slo_5":
   Guarantees 99.97% over 7d window as measured by "inventory_slo" with: {
@@ -329,7 +331,9 @@
     shipping_slo_param_7: false,
     shipping_slo_param_8: false
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_shipping_slo_6":
   Guarantees 98.4% over 90d window as measured by "shipping_slo" with: {

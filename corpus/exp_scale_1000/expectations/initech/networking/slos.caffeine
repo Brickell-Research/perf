@@ -7,7 +7,9 @@
     analytics_slo_param_4: 90.91,
     analytics_slo_param_5: 78
   }
-  Escalates to "@slack-networking_2_19-oncall", "@pagerduty-networking_2_19"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking_2_19"
+  Escalates burn when above 6x for 6h to "@slack-networking_2_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_2_19-oncall"
 
 "networking_2_19_analytics_slo_1":
   Guarantees 98.15% over 90d window as measured by "analytics_slo" with: {
@@ -60,4 +62,6 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "ymyma"
   }
-  Escalates to "@slack-networking_2_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_2_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_2_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_2_19-oncall"

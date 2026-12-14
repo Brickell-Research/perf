@@ -110,7 +110,9 @@
     monitoring_slo_param_5: 42.14,
     monitoring_slo_param_6: 63.12
   }
-  Escalates to "@slack-infrastructure_4_3-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure_4_3-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_4_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_4_3-oncall"
 
 "infrastructure_4_3_monitoring_slo_2":
   Guarantees 96.59% over 7d window as measured by "monitoring_slo" with: {
@@ -157,7 +159,9 @@
     req_0_field_1: true,
     req_0_field_2: 79.13
   }
-  Escalates to "@slack-infrastructure_4_3-oncall", "@pagerduty-infrastructure_4_3"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure_4_3"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_4_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_4_3-oncall"
 
 "infrastructure_4_3_scheduler_slo_1":
   Guarantees 99.92% over 90d window as measured by "scheduler_slo" with: {
@@ -214,7 +218,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "efgpquss"
   }
-  Escalates to "@slack-infrastructure_12_3-oncall", "@pagerduty-infrastructure_12_3"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure_12_3"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_12_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_12_3-oncall"
 
 "infrastructure_12_3_search_slo_1":
   Guarantees 96.98% over 90d window as measured by "search_slo" with: {
@@ -260,7 +266,9 @@
     monitoring_slo_param_5: 23.1,
     monitoring_slo_param_6: 62.66
   }
-  Escalates to "@slack-infrastructure_20_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_20_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_20_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_20_3-oncall"
 
 "infrastructure_20_3_monitoring_slo_2":
   Guarantees 97.48% over 30d window as measured by "monitoring_slo" with: {

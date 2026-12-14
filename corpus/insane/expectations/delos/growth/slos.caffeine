@@ -26,7 +26,9 @@
     req_3_field_0: 32.68,
     req_3_field_1: "keyfjqzridvvll"
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_profiles_slo_2":
   Guarantees 99.52% over 90d window as measured by "profiles_slo" with: {
@@ -41,7 +43,9 @@
     req_3_field_0: 3.79,
     req_3_field_1: "jtagfp"
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_profiles_slo_3":
   Guarantees 99.37% over 7d window as measured by "profiles_slo" with: {
@@ -84,7 +88,9 @@
     req_3_field_0: 93.78,
     req_3_field_1: "juwzhgixn"
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_profiles_slo_6":
   Guarantees 97.0% over 30d window as measured by "profiles_slo" with: {
@@ -156,7 +162,9 @@
     req_3_field_0: 35.18,
     req_3_field_1: "wvrygenfk"
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_profiles_slo_11":
   Guarantees 97.78% over 7d window as measured by "profiles_slo" with: {
@@ -171,7 +179,9 @@
     req_3_field_0: 35.96,
     req_3_field_1: "zoyulsobgakx"
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_profiles_slo_12":
   Guarantees 95.53% over 90d window as measured by "profiles_slo" with: {

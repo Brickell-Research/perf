@@ -75,7 +75,9 @@
     catalog_slo_param_7: 32.4,
     catalog_slo_param_8: 69.61
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_catalog_slo_6":
   Guarantees 98.79% over 90d window as measured by "catalog_slo" with: {
@@ -103,7 +105,9 @@
     catalog_slo_param_7: 32.05,
     catalog_slo_param_8: 38.61
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_catalog_slo_8":
   Guarantees 99.92% over 30d window as measured by "catalog_slo" with: {

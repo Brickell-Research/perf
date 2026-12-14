@@ -46,7 +46,9 @@
     req_0_field_1: false,
     req_0_field_2: 79.7
   }
-  Escalates to "@slack-observability_4_18-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-observability_4_18-oncall"
+  Escalates burn when above 6x for 6h to "@slack-observability_4_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_4_18-oncall"
 
 "observability_4_18_logging_slo_0":
   Guarantees 98.26% over 90d window as measured by "logging_slo" with: {

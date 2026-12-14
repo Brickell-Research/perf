@@ -168,7 +168,9 @@
     audit_log_slo_param_6: true,
     audit_log_slo_param_7: 51.05
   }
-  Escalates to "@slack-search-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-search-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_audit_log_slo_14":
   Guarantees 98.34% over 7d window as measured by "audit_log_slo" with: {

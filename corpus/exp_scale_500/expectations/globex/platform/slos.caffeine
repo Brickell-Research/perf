@@ -17,7 +17,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 54.79
   }
-  Escalates to "@slack-platform_1_0-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform_1_0-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform_1_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_1_0-oncall"
 
 "platform_1_0_orders_slo_0":
   Guarantees 97.29% over 30d window as measured by "orders_slo" with: {
@@ -36,7 +38,9 @@
     checkout_slo_param_3: 65.46,
     req_2_field_0: "lctwbrkds"
   }
-  Escalates to "@slack-platform_1_0-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform_1_0-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform_1_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_1_0-oncall"
 
 "platform_1_0_checkout_slo_1":
   Guarantees 98.38% over 30d window as measured by "checkout_slo" with: {

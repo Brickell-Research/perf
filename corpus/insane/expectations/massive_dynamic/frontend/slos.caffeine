@@ -116,7 +116,9 @@
     event_bus_slo_param_11: 924,
     req_4_field_0: 4.05
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_event_bus_slo_7":
   Guarantees 99.47% over 90d window as measured by "event_bus_slo" with: {

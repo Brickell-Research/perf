@@ -102,4 +102,6 @@
     checkout_slo_param_3: 33.18,
     req_2_field_0: "fixhxa"
   }
-  Escalates to "@slack-infrastructure_2_3-oncall", "@pagerduty-infrastructure_2_3"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure_2_3"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_2_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_2_3-oncall"

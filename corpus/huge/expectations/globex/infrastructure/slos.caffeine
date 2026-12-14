@@ -33,7 +33,9 @@
     req_1_field_0: 19.66,
     req_1_field_1: true
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_etl_pipeline_slo_2":
   Guarantees 99.09% over 90d window as measured by "etl_pipeline_slo" with: {
@@ -211,7 +213,9 @@
     data_warehouse_slo_param_5: [false, true, false, true],
     data_warehouse_slo_param_6: 2413
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_data_warehouse_slo_6":
   Guarantees 98.98% over 30d window as measured by "data_warehouse_slo" with: {
@@ -271,7 +275,9 @@
     req_0_field_0: "vpwxrsdovejcb",
     req_0_field_1: "xhigyptu"
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_event_bus_slo_3":
   Guarantees 98.92% over 90d window as measured by "event_bus_slo" with: {
@@ -297,7 +303,9 @@
     req_0_field_0: "oayxjd",
     req_0_field_1: "ujnzdm"
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_event_bus_slo_5":
   Guarantees 99.42% over 30d window as measured by "event_bus_slo" with: {
@@ -310,7 +318,9 @@
     req_0_field_0: "dvjvsatbkyxkyl",
     req_0_field_1: "vhwznxpx"
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_event_bus_slo_6":
   Guarantees 97.84% over 7d window as measured by "event_bus_slo" with: {

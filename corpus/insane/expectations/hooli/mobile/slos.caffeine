@@ -14,7 +14,9 @@
     req_3_field_0: 65.94,
     req_3_field_1: "urosmrctlpzdaaw"
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_webhook_relay_slo_1":
   Guarantees 99.45% over 30d window as measured by "webhook_relay_slo" with: {
@@ -223,7 +225,9 @@
     req_3_field_0: 82.72,
     req_3_field_1: "unwrxcsgldxaj"
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_webhook_relay_slo_13":
   Guarantees 96.91% over 90d window as measured by "webhook_relay_slo" with: {

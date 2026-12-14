@@ -284,7 +284,9 @@
     profiles_slo_param_5: 62,
     req_2_field_0: "oqxdac"
   }
-  Escalates to "@slack-payments_22_1-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments_22_1-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments_22_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_22_1-oncall"
 
 "payments_22_1_profiles_slo_2":
   Guarantees 98.74% over 30d window as measured by "profiles_slo" with: {
@@ -380,7 +382,9 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "urvjne"
   }
-  Escalates to "@slack-payments_22_1-oncall", "@pagerduty-payments_22_1"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments_22_1"
+  Escalates burn when above 10.8x for 6h to "@slack-payments_22_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_22_1-oncall"
 
 "payments_22_1_payments_slo_0":
   Guarantees 96.84% over 7d window as measured by "payments_slo" with: {
@@ -442,7 +446,9 @@
     notifications_slo_param_4: 52.98,
     notifications_slo_param_5: 9.73
   }
-  Escalates to "@slack-payments_22_1-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments_22_1-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments_22_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_22_1-oncall"
 
 "payments_22_1_notifications_slo_1":
   Guarantees 95.65% over 7d window as measured by "notifications_slo" with: {

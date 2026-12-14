@@ -81,7 +81,9 @@
     req_1_field_0: 5.72,
     req_1_field_1: false
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-payments"
+  Escalates burn when above 6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_catalog_slo_7":
   Guarantees 98.76% over 7d window as measured by "catalog_slo" with: {
@@ -118,7 +120,9 @@
     req_4_field_0: 89.09,
     req_4_field_1: false
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_cart_slo_2":
   Guarantees 95.11% over 30d window as measured by "cart_slo" with: {
@@ -180,7 +184,9 @@
     req_4_field_0: 66.14,
     req_4_field_1: true
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-payments"
+  Escalates burn when above 6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_cart_slo_7":
   Guarantees 96.85% over 90d window as measured by "cart_slo" with: {
@@ -240,7 +246,9 @@
     gateway_slo_param_5: true,
     gateway_slo_param_6: false
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-payments"
+  Escalates burn when above 5.6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_gateway_slo_4":
   Guarantees 99.54% over 90d window as measured by "gateway_slo" with: {
@@ -285,4 +293,6 @@
     gateway_slo_param_5: true,
     gateway_slo_param_6: true
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"

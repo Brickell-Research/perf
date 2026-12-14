@@ -287,7 +287,9 @@
     monitoring_slo_param_5: 63.0,
     monitoring_slo_param_6: 19.06
   }
-  Escalates to "@slack-infrastructure_16_3-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure_16_3-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_16_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_16_3-oncall"
 
 "infrastructure_16_3_monitoring_slo_3":
   Guarantees 98.78% over 7d window as measured by "monitoring_slo" with: {
@@ -344,7 +346,9 @@
     orders_slo_param_2: 331,
     orders_slo_param_3: "hzakyfodmpmf"
   }
-  Escalates to "@slack-infrastructure_24_3-oncall", "@pagerduty-infrastructure_24_3"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure_24_3"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_24_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_24_3-oncall"
 
 "infrastructure_24_3_orders_slo_3":
   Guarantees 97.52% over 7d window as measured by "orders_slo" with: {
@@ -353,7 +357,9 @@
     orders_slo_param_2: 208,
     orders_slo_param_3: "jwolluapt"
   }
-  Escalates to "@slack-infrastructure_24_3-oncall", "@pagerduty-infrastructure_24_3"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure_24_3"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_24_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_24_3-oncall"
 
 "infrastructure_24_3_cart_slo_0":
   Guarantees 95.38% over 30d window as measured by "cart_slo" with: {
@@ -425,7 +431,9 @@
     catalog_slo_param_4: 33.63,
     catalog_slo_param_5: 12.98
   }
-  Escalates to "@slack-infrastructure_24_3-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure_24_3-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_24_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_24_3-oncall"
 
 "infrastructure_24_3_catalog_slo_2":
   Guarantees 98.43% over 7d window as measured by "catalog_slo" with: {
@@ -457,4 +465,6 @@
     catalog_slo_param_4: 74.4,
     catalog_slo_param_5: 71.97
   }
-  Escalates to "@slack-infrastructure_24_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_24_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_24_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_24_3-oncall"

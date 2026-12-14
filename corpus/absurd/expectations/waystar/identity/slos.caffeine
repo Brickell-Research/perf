@@ -27,7 +27,9 @@
     gateway_slo_param_9: 58.33,
     gateway_slo_param_10: { key_0: 39.28, key_1: 65.89, key_2: 79.43 }
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-identity"
+  Escalates burn when above 10.8x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_gateway_slo_2":
   Guarantees 97.75% over 30d window as measured by "gateway_slo" with: {
@@ -164,7 +166,9 @@
     gateway_slo_param_9: 37.83,
     gateway_slo_param_10: { key_0: 61.37 }
   }
-  Escalates to "@slack-identity-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-identity-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_gateway_slo_11":
   Guarantees 95.26% over 30d window as measured by "gateway_slo" with: {
@@ -241,7 +245,9 @@
     gateway_slo_param_9: 76.03,
     gateway_slo_param_10: { key_0: 28.94 }
   }
-  Escalates to "@slack-identity-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-identity-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_gateway_slo_16":
   Guarantees 95.25% over 90d window as measured by "gateway_slo" with: {

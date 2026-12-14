@@ -14,7 +14,9 @@
     orders_slo_param_2: 261,
     orders_slo_param_3: "zorunwawzshp"
   }
-  Escalates to "@slack-messaging_3_14-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging_3_14-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging_3_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_3_14-oncall"
 
 "messaging_3_14_orders_slo_1":
   Guarantees 95.31% over 30d window as measured by "orders_slo" with: {

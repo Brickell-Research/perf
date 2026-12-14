@@ -25,7 +25,9 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 4916
   }
-  Escalates to "@slack-sre_2_11-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-sre_2_11-oncall"
+  Escalates burn when above 6x for 6h to "@slack-sre_2_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_2_11-oncall"
 
 "sre_2_11_auth_slo_0":
   Guarantees 95.78% over 90d window as measured by "auth_slo" with: {
@@ -137,4 +139,6 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "tvwrkzhyc"
   }
-  Escalates to "@slack-sre_10_11-oncall", "@pagerduty-sre_10_11"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-sre_10_11"
+  Escalates burn when above 5.6x for 6h to "@slack-sre_10_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_10_11-oncall"

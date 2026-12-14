@@ -123,7 +123,9 @@
     req_0_field_1: false,
     req_0_field_2: 44.53
   }
-  Escalates to "@slack-data_11_7-oncall", "@pagerduty-data_11_7"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-data_11_7"
+  Escalates burn when above 10.8x for 6h to "@slack-data_11_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_11_7-oncall"
 
 "data_11_7_messaging_slo_1":
   Guarantees 97.93% over 30d window as measured by "messaging_slo" with: {

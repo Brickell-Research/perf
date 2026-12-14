@@ -78,7 +78,9 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "vorzhimuufndw"
   }
-  Escalates to "@slack-growth_9_2-oncall", "@pagerduty-growth_9_2"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-growth_9_2"
+  Escalates burn when above 10.8x for 6h to "@slack-growth_9_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_9_2-oncall"
 
 "growth_9_2_profiles_slo_1":
   Guarantees 96.38% over 30d window as measured by "profiles_slo" with: {

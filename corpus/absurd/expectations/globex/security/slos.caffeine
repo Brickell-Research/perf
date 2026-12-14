@@ -172,7 +172,9 @@
     circuit_breaker_slo_param_4: 60.68,
     circuit_breaker_slo_param_5: "perf"
   }
-  Escalates to "@slack-security-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-security-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_circuit_breaker_slo_17":
   Guarantees 97.16% over 7d window as measured by "circuit_breaker_slo" with: {
@@ -223,7 +225,9 @@
     circuit_breaker_slo_param_4: 59.8,
     circuit_breaker_slo_param_5: "staging"
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_circuit_breaker_slo_22":
   Guarantees 98.81% over 7d window as measured by "circuit_breaker_slo" with: {

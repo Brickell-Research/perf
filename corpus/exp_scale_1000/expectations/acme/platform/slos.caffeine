@@ -7,7 +7,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "nmlllfjmz"
   }
-  Escalates to "@slack-platform_0_0-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform_0_0-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform_0_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_0_0-oncall"
 
 "platform_0_0_logging_slo_0":
   Guarantees 96.63% over 7d window as measured by "logging_slo" with: {
@@ -73,7 +75,9 @@
     req_0_field_1: false,
     req_0_field_2: 32.75
   }
-  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-platform_0_0"
+  Escalates burn when above 5.6x for 6h to "@slack-platform_0_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_0_0-oncall"
 
 "platform_0_0_messaging_slo_4":
   Guarantees 95.6% over 7d window as measured by "messaging_slo" with: {
@@ -117,7 +121,9 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 39.66
   }
-  Escalates to "@slack-platform_0_0-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform_0_0-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform_0_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_0_0-oncall"
 
 "platform_0_0_recommendations_slo_3":
   Guarantees 99.18% over 90d window as measured by "recommendations_slo" with: {

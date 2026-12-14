@@ -27,7 +27,9 @@
     shipping_slo_param_9: 7563,
     shipping_slo_param_10: 55.7
   }
-  Escalates to "@slack-identity-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-identity-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_shipping_slo_2":
   Guarantees 98.6% over 7d window as measured by "shipping_slo" with: {
@@ -195,7 +197,9 @@
     shipping_slo_param_9: 9377,
     shipping_slo_param_10: 82.27
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity"
+  Escalates burn when above 6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_shipping_slo_13":
   Guarantees 95.93% over 7d window as measured by "shipping_slo" with: {
@@ -226,7 +230,9 @@
     shipping_slo_param_9: 3452,
     shipping_slo_param_10: 37.93
   }
-  Escalates to "@slack-identity-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-identity-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_shipping_slo_15":
   Guarantees 98.2% over 90d window as measured by "shipping_slo" with: {
@@ -242,7 +248,9 @@
     shipping_slo_param_9: 9769,
     shipping_slo_param_10: 70.0
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-identity"
+  Escalates burn when above 10.8x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_shipping_slo_16":
   Guarantees 99.14% over 30d window as measured by "shipping_slo" with: {
@@ -304,7 +312,9 @@
     shipping_slo_param_9: 3049,
     shipping_slo_param_10: 91.33
   }
-  Escalates to "@slack-identity-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-identity-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_shipping_slo_20":
   Guarantees 95.69% over 30d window as measured by "shipping_slo" with: {
@@ -381,4 +391,6 @@
     shipping_slo_param_9: 6996,
     shipping_slo_param_10: 80.29
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-identity"
+  Escalates burn when above 5.6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"

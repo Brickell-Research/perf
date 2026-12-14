@@ -54,7 +54,9 @@
     req_0_field_1: true,
     req_0_field_2: 56.43
   }
-  Escalates to "@slack-infrastructure_4_3-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure_4_3-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_4_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_4_3-oncall"
 
 "infrastructure_4_3_billing_slo_0":
   Guarantees 95.63% over 90d window as measured by "billing_slo" with: {
@@ -91,7 +93,9 @@
     inventory_slo_param_7: 56.98,
     req_1_field_0: "nmkxkamhrn"
   }
-  Escalates to "@slack-infrastructure_4_3-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure_4_3-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_4_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_4_3-oncall"
 
 "infrastructure_12_3_analytics_slo_0":
   Guarantees 97.91% over 30d window as measured by "analytics_slo" with: {
@@ -122,7 +126,9 @@
     catalog_slo_param_4: 70.89,
     catalog_slo_param_5: 23.31
   }
-  Escalates to "@slack-infrastructure_12_3-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure_12_3-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_12_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_12_3-oncall"
 
 "infrastructure_12_3_catalog_slo_1":
   Guarantees 95.05% over 90d window as measured by "catalog_slo" with: {
@@ -184,4 +190,6 @@
     req_0_field_1: false,
     req_0_field_2: 31.91
   }
-  Escalates to "@slack-infrastructure_12_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_12_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_12_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_12_3-oncall"

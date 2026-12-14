@@ -46,4 +46,6 @@
     auth_slo_param_1: "vwfrkhbuj",
     auth_slo_param_2: ["znyczezgclsipnk", "eblnurytflyxqr", "shikkh", "erjteok"]
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"

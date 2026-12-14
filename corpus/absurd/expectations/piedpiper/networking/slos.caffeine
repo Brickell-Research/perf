@@ -27,7 +27,9 @@
     backup_service_slo_param_9: 91.72,
     backup_service_slo_param_10: 29.53
   }
-  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking"
+  Escalates burn when above 6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_backup_service_slo_2":
   Guarantees 96.08% over 30d window as measured by "backup_service_slo" with: {
@@ -211,7 +213,9 @@
     backup_service_slo_param_9: 86.02,
     backup_service_slo_param_10: 87.7
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_backup_service_slo_14":
   Guarantees 98.72% over 90d window as measured by "backup_service_slo" with: {
@@ -227,7 +231,9 @@
     backup_service_slo_param_9: 85.56,
     backup_service_slo_param_10: 44.48
   }
-  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-networking"
+  Escalates burn when above 10.8x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_backup_service_slo_15":
   Guarantees 97.81% over 30d window as measured by "backup_service_slo" with: {
@@ -243,7 +249,9 @@
     backup_service_slo_param_9: 52.12,
     backup_service_slo_param_10: 93.4
   }
-  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking"
+  Escalates burn when above 6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_backup_service_slo_16":
   Guarantees 98.2% over 90d window as measured by "backup_service_slo" with: {
@@ -320,7 +328,9 @@
     backup_service_slo_param_9: 44.96,
     backup_service_slo_param_10: 36.2
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_backup_service_slo_21":
   Guarantees 99.64% over 30d window as measured by "backup_service_slo" with: {

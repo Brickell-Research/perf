@@ -43,7 +43,9 @@
     gateway_slo_param_6: 31.29,
     req_1_field_0: "qgazpajhsh"
   }
-  Escalates to "@slack-infrastructure_1_3-oncall", "@pagerduty-infrastructure_1_3"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure_1_3"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_1_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_1_3-oncall"
 
 "infrastructure_1_3_gateway_slo_2":
   Guarantees 99.89% over 7d window as measured by "gateway_slo" with: {
@@ -90,7 +92,9 @@
     notifications_slo_param_4: 93.45,
     notifications_slo_param_5: 18.03
   }
-  Escalates to "@slack-infrastructure_1_3-oncall", "@pagerduty-infrastructure_1_3"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure_1_3"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_1_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_1_3-oncall"
 
 "infrastructure_1_3_notifications_slo_1":
   Guarantees 98.94% over 30d window as measured by "notifications_slo" with: {
@@ -146,7 +150,9 @@
     monitoring_slo_param_5: 30.2,
     monitoring_slo_param_6: 32.42
   }
-  Escalates to "@slack-infrastructure_1_3-oncall", "@pagerduty-infrastructure_1_3"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure_1_3"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_1_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_1_3-oncall"
 
 "infrastructure_1_3_monitoring_slo_3":
   Guarantees 98.36% over 7d window as measured by "monitoring_slo" with: {
@@ -169,7 +175,9 @@
     monitoring_slo_param_5: 45.83,
     monitoring_slo_param_6: 58.97
   }
-  Escalates to "@slack-infrastructure_9_3-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure_9_3-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure_9_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_9_3-oncall"
 
 "infrastructure_9_3_monitoring_slo_1":
   Guarantees 98.11% over 90d window as measured by "monitoring_slo" with: {
@@ -233,7 +241,9 @@
     auth_slo_param_3: { key_0: 4055, key_1: 9031 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-infrastructure_17_3-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-infrastructure_17_3-oncall"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_17_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_17_3-oncall"
 
 "infrastructure_17_3_auth_slo_2":
   Guarantees 95.93% over 90d window as measured by "auth_slo" with: {
@@ -310,7 +320,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "zcxszyu"
   }
-  Escalates to "@slack-infrastructure_25_3-oncall", "@pagerduty-infrastructure_25_3"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-infrastructure_25_3"
+  Escalates burn when above 6x for 6h to "@slack-infrastructure_25_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_25_3-oncall"
 
 "infrastructure_25_3_search_slo_2":
   Guarantees 99.41% over 90d window as measured by "search_slo" with: {
@@ -321,7 +333,9 @@
     search_slo_param_4: "active",
     req_1_field_0: "tcuhtzoyzxlw"
   }
-  Escalates to "@slack-infrastructure_25_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_25_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_25_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_25_3-oncall"
 
 "infrastructure_25_3_search_slo_3":
   Guarantees 96.92% over 90d window as measured by "search_slo" with: {
@@ -342,7 +356,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "glhjhpyqhxt"
   }
-  Escalates to "@slack-infrastructure_25_3-oncall", "@pagerduty-infrastructure_25_3"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure_25_3"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_25_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_25_3-oncall"
 
 "infrastructure_25_3_billing_slo_0":
   Guarantees 95.07% over 30d window as measured by "billing_slo" with: {
@@ -379,4 +395,6 @@
     req_0_field_1: false,
     req_0_field_2: 62.51
   }
-  Escalates to "@slack-infrastructure_25_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_25_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_25_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_25_3-oncall"

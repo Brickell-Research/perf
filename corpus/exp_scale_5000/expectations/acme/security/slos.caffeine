@@ -27,7 +27,9 @@
     catalog_slo_param_4: 52.82,
     catalog_slo_param_5: 73.15
   }
-  Escalates to "@slack-security_0_8-oncall", "@pagerduty-security_0_8"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security_0_8"
+  Escalates burn when above 10.8x for 6h to "@slack-security_0_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_0_8-oncall"
 
 "security_0_8_catalog_slo_3":
   Guarantees 98.19% over 90d window as measured by "catalog_slo" with: {
@@ -48,7 +50,9 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 50.48
   }
-  Escalates to "@slack-security_0_8-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-security_0_8-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-security_0_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_0_8-oncall"
 
 "security_0_8_payments_slo_0":
   Guarantees 95.15% over 90d window as measured by "payments_slo" with: {
@@ -139,7 +143,9 @@
     billing_slo_param_4: 33.06,
     billing_slo_param_5: 15.57
   }
-  Escalates to "@slack-security_8_8-oncall", "@pagerduty-security_8_8"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security_8_8"
+  Escalates burn when above 6x for 6h to "@slack-security_8_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_8_8-oncall"
 
 "security_8_8_scheduler_slo_0":
   Guarantees 96.56% over 30d window as measured by "scheduler_slo" with: {
@@ -227,7 +233,9 @@
     cart_slo_param_4: 57.55,
     cart_slo_param_5: 153
   }
-  Escalates to "@slack-security_16_8-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-security_16_8-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-security_16_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_16_8-oncall"
 
 "security_16_8_cart_slo_2":
   Guarantees 96.96% over 90d window as measured by "cart_slo" with: {
@@ -247,7 +255,9 @@
     users_slo_param_3: ["uvnfwt"],
     users_slo_param_4: 58.68
   }
-  Escalates to "@slack-security_16_8-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-security_16_8-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-security_16_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_16_8-oncall"
 
 "security_16_8_users_slo_1":
   Guarantees 97.06% over 90d window as measured by "users_slo" with: {
@@ -281,7 +291,9 @@
     gateway_slo_param_6: 81.99,
     req_1_field_0: "uolwtpxztukmivd"
   }
-  Escalates to "@slack-security_16_8-oncall", "@pagerduty-security_16_8"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security_16_8"
+  Escalates burn when above 6x for 6h to "@slack-security_16_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_16_8-oncall"
 
 "security_16_8_gateway_slo_2":
   Guarantees 99.56% over 90d window as measured by "gateway_slo" with: {
@@ -306,7 +318,9 @@
     gateway_slo_param_6: 80.46,
     req_1_field_0: "nkxawee"
   }
-  Escalates to "@slack-security_16_8-oncall", "@pagerduty-security_16_8"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security_16_8"
+  Escalates burn when above 6x for 6h to "@slack-security_16_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_16_8-oncall"
 
 "security_16_8_orders_slo_0":
   Guarantees 98.61% over 30d window as measured by "orders_slo" with: {
@@ -362,7 +376,9 @@
     req_0_field_1: true,
     req_0_field_2: 23.21
   }
-  Escalates to "@slack-security_24_8-oncall", "@pagerduty-security_24_8"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security_24_8"
+  Escalates burn when above 10.8x for 6h to "@slack-security_24_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_24_8-oncall"
 
 "security_24_8_auth_slo_0":
   Guarantees 95.52% over 7d window as measured by "auth_slo" with: {
@@ -482,7 +498,9 @@
     recommendations_slo_param_4: 88,
     recommendations_slo_param_5: 24.4
   }
-  Escalates to "@slack-security_24_8-oncall", "@pagerduty-security_24_8"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-security_24_8"
+  Escalates burn when above 5.6x for 6h to "@slack-security_24_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_24_8-oncall"
 
 "security_24_8_recommendations_slo_1":
   Guarantees 96.12% over 90d window as measured by "recommendations_slo" with: {
@@ -493,4 +511,6 @@
     recommendations_slo_param_4: 49,
     recommendations_slo_param_5: 56.17
   }
-  Escalates to "@slack-security_24_8-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-security_24_8-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-security_24_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_24_8-oncall"

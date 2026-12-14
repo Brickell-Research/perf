@@ -51,7 +51,9 @@
     req_0_field_1: true,
     req_0_field_2: 94.35
   }
-  Escalates to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_scheduler_slo_1":
   Guarantees 99.47% over 7d window as measured by "scheduler_slo" with: {
@@ -74,7 +76,9 @@
     req_0_field_1: false,
     req_0_field_2: 56.95
   }
-  Escalates to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-frontend_0_6-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"
 
 "frontend_0_6_scheduler_slo_3":
   Guarantees 95.35% over 30d window as measured by "scheduler_slo" with: {
@@ -137,4 +141,6 @@
     payments_slo_param_4: 37,
     payments_slo_param_5: 9503
   }
-  Escalates to "@slack-frontend_0_6-oncall", "@pagerduty-frontend_0_6"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend_0_6"
+  Escalates burn when above 6x for 6h to "@slack-frontend_0_6-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend_0_6-oncall"

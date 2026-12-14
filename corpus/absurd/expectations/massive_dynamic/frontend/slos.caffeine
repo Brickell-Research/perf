@@ -10,7 +10,9 @@
     firewall_slo_param_7: 84,
     firewall_slo_param_8: 9927
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_1":
   Guarantees 96.18% over 90d window as measured by "firewall_slo" with: {
@@ -51,7 +53,9 @@
     firewall_slo_param_7: 63,
     firewall_slo_param_8: 8814
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_4":
   Guarantees 97.58% over 30d window as measured by "firewall_slo" with: {
@@ -185,7 +189,9 @@
     firewall_slo_param_7: 50,
     firewall_slo_param_8: 9619
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_14":
   Guarantees 95.91% over 90d window as measured by "firewall_slo" with: {
@@ -264,7 +270,9 @@
     firewall_slo_param_7: 74,
     firewall_slo_param_8: 4196
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_20":
   Guarantees 98.31% over 7d window as measured by "firewall_slo" with: {
@@ -278,7 +286,9 @@
     firewall_slo_param_7: 95,
     firewall_slo_param_8: 3933
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_firewall_slo_21":
   Guarantees 99.89% over 30d window as measured by "firewall_slo" with: {

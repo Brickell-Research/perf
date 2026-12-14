@@ -48,7 +48,9 @@
     billing_slo_param_4: 44.89,
     billing_slo_param_5: 87.32
   }
-  Escalates to "@slack-networking_4_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_4_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_4_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_4_19-oncall"
 
 "networking_4_19_catalog_slo_0":
   Guarantees 98.84% over 30d window as measured by "catalog_slo" with: {
@@ -120,7 +122,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "yfmtc"
   }
-  Escalates to "@slack-networking_4_19-oncall", "@pagerduty-networking_4_19"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking_4_19"
+  Escalates burn when above 6x for 6h to "@slack-networking_4_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_4_19-oncall"
 
 "networking_4_19_search_slo_2":
   Guarantees 97.74% over 90d window as measured by "search_slo" with: {
@@ -131,7 +135,9 @@
     search_slo_param_4: "active",
     req_1_field_0: "rugjylxlew"
   }
-  Escalates to "@slack-networking_4_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_4_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_4_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_4_19-oncall"
 
 "networking_4_19_search_slo_3":
   Guarantees 96.87% over 30d window as measured by "search_slo" with: {

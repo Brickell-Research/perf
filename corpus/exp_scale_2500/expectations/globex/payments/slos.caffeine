@@ -7,7 +7,9 @@
     analytics_slo_param_4: 34.07,
     analytics_slo_param_5: 78
   }
-  Escalates to "@slack-payments_1_1-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-payments_1_1-oncall"
+  Escalates burn when above 6x for 6h to "@slack-payments_1_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_1_1-oncall"
 
 "payments_1_1_analytics_slo_1":
   Guarantees 95.7% over 7d window as measured by "analytics_slo" with: {
@@ -120,7 +122,9 @@
     inventory_slo_param_7: 71.21,
     req_1_field_0: "bopynwkmfhgp"
   }
-  Escalates to "@slack-payments_9_1-oncall", "@pagerduty-payments_9_1"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-payments_9_1"
+  Escalates burn when above 5.6x for 6h to "@slack-payments_9_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_9_1-oncall"
 
 "payments_9_1_inventory_slo_1":
   Guarantees 99.83% over 90d window as measured by "inventory_slo" with: {
@@ -134,7 +138,9 @@
     inventory_slo_param_7: 58.2,
     req_1_field_0: "axxjuphuomwcdaq"
   }
-  Escalates to "@slack-payments_9_1-oncall", "@pagerduty-payments_9_1"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments_9_1"
+  Escalates burn when above 10.8x for 6h to "@slack-payments_9_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_9_1-oncall"
 
 "payments_9_1_inventory_slo_2":
   Guarantees 98.03% over 90d window as measured by "inventory_slo" with: {
@@ -251,7 +257,9 @@
     req_0_field_1: false,
     req_0_field_2: 63.07
   }
-  Escalates to "@slack-payments_9_1-oncall", "@pagerduty-payments_9_1"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-payments_9_1"
+  Escalates burn when above 6x for 6h to "@slack-payments_9_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_9_1-oncall"
 
 "payments_9_1_scheduler_slo_1":
   Guarantees 96.93% over 30d window as measured by "scheduler_slo" with: {

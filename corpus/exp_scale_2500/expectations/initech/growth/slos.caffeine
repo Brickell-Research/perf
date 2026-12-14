@@ -57,7 +57,9 @@
     checkout_slo_param_3: 15.7,
     req_2_field_0: "osphqxjqs"
   }
-  Escalates to "@slack-growth_2_2-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-growth_2_2-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-growth_2_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_2_2-oncall"
 
 "growth_2_2_checkout_slo_2":
   Guarantees 97.49% over 7d window as measured by "checkout_slo" with: {

@@ -56,7 +56,9 @@
     auth_slo_param_3: { key_0: 2866 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-backend_2_5-oncall", "@pagerduty-backend_2_5"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-backend_2_5"
+  Escalates burn when above 5.6x for 6h to "@slack-backend_2_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_2_5-oncall"
 
 "backend_2_5_auth_slo_1":
   Guarantees 97.3% over 90d window as measured by "auth_slo" with: {
@@ -84,7 +86,9 @@
     auth_slo_param_3: { key_0: 5854, key_1: 3718, key_2: 3245 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-backend_2_5-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend_2_5-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend_2_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_2_5-oncall"
 
 "backend_2_5_cart_slo_0":
   Guarantees 95.5% over 30d window as measured by "cart_slo" with: {
@@ -236,7 +240,9 @@
     req_0_field_1: false,
     req_0_field_2: 5.68
   }
-  Escalates to "@slack-backend_10_5-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend_10_5-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend_10_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_10_5-oncall"
 
 "backend_10_5_scheduler_slo_3":
   Guarantees 98.22% over 7d window as measured by "scheduler_slo" with: {
@@ -377,7 +383,9 @@
     users_slo_param_3: ["iaqxtpt", "lnnktl", "llvnxlejzw"],
     users_slo_param_4: 47.26
   }
-  Escalates to "@slack-backend_10_5-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-backend_10_5-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-backend_10_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_10_5-oncall"
 
 "backend_10_5_users_slo_2":
   Guarantees 95.51% over 7d window as measured by "users_slo" with: {

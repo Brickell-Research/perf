@@ -38,7 +38,9 @@
     cart_slo_param_4: 55.69,
     cart_slo_param_5: 705
   }
-  Escalates to "@slack-backend_3_5-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-backend_3_5-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-backend_3_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_3_5-oncall"
 
 "backend_3_5_cart_slo_1":
   Guarantees 98.52% over 7d window as measured by "cart_slo" with: {
@@ -138,7 +140,9 @@
     checkout_slo_param_3: 70.55,
     req_2_field_0: "ubxbd"
   }
-  Escalates to "@slack-backend_3_5-oncall", "@pagerduty-backend_3_5"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-backend_3_5"
+  Escalates burn when above 6x for 6h to "@slack-backend_3_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_3_5-oncall"
 
 "backend_3_5_checkout_slo_3":
   Guarantees 98.84% over 90d window as measured by "checkout_slo" with: {
@@ -148,7 +152,9 @@
     checkout_slo_param_3: 45.96,
     req_2_field_0: "fzneqrego"
   }
-  Escalates to "@slack-backend_3_5-oncall", "@pagerduty-backend_3_5"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend_3_5"
+  Escalates burn when above 10.8x for 6h to "@slack-backend_3_5-oncall"
+  Escalates silence when longer than 30m to "@slack-backend_3_5-oncall"
 
 "backend_3_5_checkout_slo_4":
   Guarantees 96.61% over 7d window as measured by "checkout_slo" with: {

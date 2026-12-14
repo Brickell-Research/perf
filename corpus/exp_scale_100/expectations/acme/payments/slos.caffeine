@@ -7,7 +7,9 @@
     billing_slo_param_4: 61.02,
     billing_slo_param_5: 88.71
   }
-  Escalates to "@slack-payments_0_1-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-payments_0_1-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-payments_0_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_0_1-oncall"
 
 "payments_0_1_billing_slo_1":
   Guarantees 96.35% over 30d window as measured by "billing_slo" with: {

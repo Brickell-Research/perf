@@ -291,7 +291,9 @@
     token_service_slo_param_6: { key_0: 99.7, key_1: 73.61 },
     req_1_field_0: false
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_token_service_slo_24":
   Guarantees 96.53% over 7d window as measured by "token_service_slo" with: {

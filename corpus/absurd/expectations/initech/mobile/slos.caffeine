@@ -102,7 +102,9 @@
     certificate_authority_slo_param_7: false,
     certificate_authority_slo_param_8: "ygqsjpwcfc"
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_7":
   Guarantees 98.9% over 7d window as measured by "certificate_authority_slo" with: {
@@ -116,7 +118,9 @@
     certificate_authority_slo_param_7: true,
     certificate_authority_slo_param_8: "askqbusxv"
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_8":
   Guarantees 97.2% over 30d window as measured by "certificate_authority_slo" with: {
@@ -308,7 +312,9 @@
     certificate_authority_slo_param_7: false,
     certificate_authority_slo_param_8: "uqpitdxvc"
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_certificate_authority_slo_22":
   Guarantees 99.11% over 30d window as measured by "certificate_authority_slo" with: {

@@ -15,7 +15,9 @@
     checkout_slo_param_3: 29.35,
     req_2_field_0: "dfibjyd"
   }
-  Escalates to "@slack-reliability_6_9-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-reliability_6_9-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability_6_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_6_9-oncall"
 
 "reliability_6_9_analytics_slo_0":
   Guarantees 96.25% over 30d window as measured by "analytics_slo" with: {

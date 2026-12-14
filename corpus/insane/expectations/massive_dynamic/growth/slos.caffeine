@@ -102,7 +102,9 @@
     req_3_field_0: 99.72,
     req_3_field_1: "haazmbtztzx"
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_cdn_slo_8":
   Guarantees 97.19% over 7d window as measured by "cdn_slo" with: {

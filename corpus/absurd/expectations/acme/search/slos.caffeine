@@ -332,7 +332,9 @@
     catalog_slo_param_9: 49.27,
     catalog_slo_param_10: "pzmuov"
   }
-  Escalates to "@slack-search-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-search-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_catalog_slo_22":
   Guarantees 99.8% over 30d window as measured by "catalog_slo" with: {
@@ -363,7 +365,9 @@
     catalog_slo_param_9: 53.02,
     catalog_slo_param_10: "oloazmmyh"
   }
-  Escalates to "@slack-search-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-search-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_catalog_slo_24":
   Guarantees 99.56% over 90d window as measured by "catalog_slo" with: {

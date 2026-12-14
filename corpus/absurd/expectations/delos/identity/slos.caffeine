@@ -62,7 +62,9 @@
     media_processor_slo_param_7: 68.07,
     req_0_field_0: true
   }
-  Escalates to "@slack-identity-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-identity-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_media_processor_slo_5":
   Guarantees 99.82% over 30d window as measured by "media_processor_slo" with: {
@@ -248,7 +250,9 @@
     media_processor_slo_param_7: 49.5,
     req_0_field_0: false
   }
-  Escalates to "@slack-identity-oncall", "@pagerduty-identity"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity"
+  Escalates burn when above 6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_media_processor_slo_19":
   Guarantees 95.33% over 90d window as measured by "media_processor_slo" with: {
@@ -314,7 +318,9 @@
     media_processor_slo_param_7: 57.59,
     req_0_field_0: false
   }
-  Escalates to "@slack-identity-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-identity-oncall"
+  Escalates burn when above 6x for 6h to "@slack-identity-oncall"
+  Escalates silence when longer than 30m to "@slack-identity-oncall"
 
 "identity_media_processor_slo_24":
   Guarantees 95.44% over 90d window as measured by "media_processor_slo" with: {

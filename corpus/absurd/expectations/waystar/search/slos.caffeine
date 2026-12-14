@@ -104,7 +104,9 @@
     catalog_slo_param_9: 56.96,
     catalog_slo_param_10: "opzdmic"
   }
-  Escalates to "@slack-search-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-search-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_catalog_slo_7":
   Guarantees 96.77% over 30d window as measured by "catalog_slo" with: {
@@ -136,7 +138,9 @@
     catalog_slo_param_9: 48.15,
     catalog_slo_param_10: "byrikqnger"
   }
-  Escalates to "@slack-search-oncall", "@pagerduty-search"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-search"
+  Escalates burn when above 5.6x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_catalog_slo_9":
   Guarantees 98.47% over 90d window as measured by "catalog_slo" with: {
@@ -182,7 +186,9 @@
     catalog_slo_param_9: 53.59,
     catalog_slo_param_10: "ltwlofvdrb"
   }
-  Escalates to "@slack-search-oncall", "@pagerduty-search"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-search"
+  Escalates burn when above 5.6x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_catalog_slo_12":
   Guarantees 99.34% over 30d window as measured by "catalog_slo" with: {
@@ -213,7 +219,9 @@
     catalog_slo_param_9: 49.06,
     catalog_slo_param_10: "jkyif"
   }
-  Escalates to "@slack-search-oncall", "@pagerduty-search"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-search"
+  Escalates burn when above 10.8x for 6h to "@slack-search-oncall"
+  Escalates silence when longer than 30m to "@slack-search-oncall"
 
 "search_catalog_slo_14":
   Guarantees 99.51% over 7d window as measured by "catalog_slo" with: {

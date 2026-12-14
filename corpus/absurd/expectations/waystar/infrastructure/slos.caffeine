@@ -25,7 +25,9 @@
     orders_slo_param_8: "gxrvpckk",
     orders_slo_param_9: 60.35
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_orders_slo_2":
   Guarantees 96.61% over 7d window as measured by "orders_slo" with: {
@@ -152,7 +154,9 @@
     orders_slo_param_8: "mncigsdv",
     orders_slo_param_9: 9.31
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_orders_slo_11":
   Guarantees 98.43% over 90d window as measured by "orders_slo" with: {
@@ -254,7 +258,9 @@
     orders_slo_param_8: "zqyvohmvxlth",
     orders_slo_param_9: 99.83
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_orders_slo_18":
   Guarantees 95.84% over 30d window as measured by "orders_slo" with: {

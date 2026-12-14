@@ -64,4 +64,6 @@
     search_slo_param_4: "active",
     req_1_field_0: "swjkltxz"
   }
-  Escalates to "@slack-mobile_1_4-oncall", "@pagerduty-mobile_1_4"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile_1_4"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_1_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_1_4-oncall"

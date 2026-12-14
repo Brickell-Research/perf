@@ -7,7 +7,9 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 5397
   }
-  Escalates to "@slack-commerce_5_16-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce_5_16-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce_5_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_5_16-oncall"
 
 "commerce_5_16_payments_slo_1":
   Guarantees 96.08% over 90d window as measured by "payments_slo" with: {
@@ -49,7 +51,9 @@
     payments_slo_param_4: 63,
     payments_slo_param_5: 1462
   }
-  Escalates to "@slack-commerce_5_16-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce_5_16-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce_5_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_5_16-oncall"
 
 "commerce_5_16_profiles_slo_0":
   Guarantees 98.31% over 30d window as measured by "profiles_slo" with: {

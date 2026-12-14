@@ -208,7 +208,9 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
-  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-sre"
+  Escalates burn when above 10.8x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_users_slo_11":
   Guarantees 95.13% over 30d window as measured by "users_slo" with: {

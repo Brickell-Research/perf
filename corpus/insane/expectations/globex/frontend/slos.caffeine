@@ -115,7 +115,9 @@
     req_3_field_0: 87.82,
     req_3_field_1: "lwqijplmtg"
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_9":
   Guarantees 97.72% over 90d window as measured by "messaging_slo" with: {
@@ -129,7 +131,9 @@
     req_3_field_0: 95.84,
     req_3_field_1: "vxjfbbirj"
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_10":
   Guarantees 99.3% over 90d window as measured by "messaging_slo" with: {
@@ -143,7 +147,9 @@
     req_3_field_0: 63.18,
     req_3_field_1: "xgzlrlic"
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_messaging_slo_11":
   Guarantees 98.05% over 30d window as measured by "messaging_slo" with: {

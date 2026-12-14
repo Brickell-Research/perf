@@ -36,7 +36,9 @@
     ab_testing_slo_param_7: 20.87,
     ab_testing_slo_param_8: 53.34
   }
-  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-sre"
+  Escalates burn when above 5.6x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_3":
   Guarantees 96.07% over 90d window as measured by "ab_testing_slo" with: {
@@ -63,7 +65,9 @@
     ab_testing_slo_param_7: 88.47,
     ab_testing_slo_param_8: 56.5
   }
-  Escalates to "@slack-sre-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-sre-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_5":
   Guarantees 95.9% over 7d window as measured by "ab_testing_slo" with: {
@@ -90,7 +94,9 @@
     ab_testing_slo_param_7: 43.42,
     ab_testing_slo_param_8: 61.06
   }
-  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-sre"
+  Escalates burn when above 5.6x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_7":
   Guarantees 96.89% over 90d window as measured by "ab_testing_slo" with: {
@@ -132,7 +138,9 @@
     ab_testing_slo_param_7: 5.25,
     ab_testing_slo_param_8: 50.62
   }
-  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-sre"
+  Escalates burn when above 10.8x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_10":
   Guarantees 96.8% over 90d window as measured by "ab_testing_slo" with: {
@@ -264,7 +272,9 @@
     ab_testing_slo_param_7: 23.03,
     ab_testing_slo_param_8: 53.49
   }
-  Escalates to "@slack-sre-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-sre-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_20":
   Guarantees 99.48% over 90d window as measured by "ab_testing_slo" with: {
@@ -291,7 +301,9 @@
     ab_testing_slo_param_7: 11.29,
     ab_testing_slo_param_8: 56.28
   }
-  Escalates to "@slack-sre-oncall", "@pagerduty-sre"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-sre"
+  Escalates burn when above 6x for 6h to "@slack-sre-oncall"
+  Escalates silence when longer than 30m to "@slack-sre-oncall"
 
 "sre_ab_testing_slo_22":
   Guarantees 99.31% over 90d window as measured by "ab_testing_slo" with: {

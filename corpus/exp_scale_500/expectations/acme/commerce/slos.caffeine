@@ -55,7 +55,9 @@
     checkout_slo_param_3: 20.85,
     req_2_field_0: "oavztej"
   }
-  Escalates to "@slack-commerce_0_16-oncall", "@pagerduty-commerce_0_16"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce_0_16"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_0_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_0_16-oncall"
 
 "commerce_0_16_checkout_slo_2":
   Guarantees 96.69% over 7d window as measured by "checkout_slo" with: {

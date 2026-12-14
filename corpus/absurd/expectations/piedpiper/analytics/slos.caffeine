@@ -11,7 +11,9 @@
     intrusion_detection_slo_param_8: [true],
     intrusion_detection_slo_param_9: 52.48
   }
-  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_intrusion_detection_slo_1":
   Guarantees 95.46% over 30d window as measured by "intrusion_detection_slo" with: {
@@ -126,7 +128,9 @@
     intrusion_detection_slo_param_8: [false, false],
     intrusion_detection_slo_param_9: 16.29
   }
-  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-analytics"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_intrusion_detection_slo_9":
   Guarantees 99.26% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -211,7 +215,9 @@
     intrusion_detection_slo_param_8: [false, false, true, true],
     intrusion_detection_slo_param_9: 45.74
   }
-  Escalates to "@slack-analytics-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-analytics-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_intrusion_detection_slo_15":
   Guarantees 97.32% over 90d window as measured by "intrusion_detection_slo" with: {
@@ -226,7 +232,9 @@
     intrusion_detection_slo_param_8: [false],
     intrusion_detection_slo_param_9: 46.29
   }
-  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-analytics"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_intrusion_detection_slo_16":
   Guarantees 97.66% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -255,7 +263,9 @@
     intrusion_detection_slo_param_8: [true, true, true, true],
     intrusion_detection_slo_param_9: 52.01
   }
-  Escalates to "@slack-analytics-oncall", "@pagerduty-analytics"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-analytics"
+  Escalates burn when above 6x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_intrusion_detection_slo_18":
   Guarantees 99.42% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -341,7 +351,9 @@
     intrusion_detection_slo_param_8: [true, true, true, false],
     intrusion_detection_slo_param_9: 60.69
   }
-  Escalates to "@slack-analytics-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-analytics-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"
 
 "analytics_intrusion_detection_slo_24":
   Guarantees 96.4% over 7d window as measured by "intrusion_detection_slo" with: {
@@ -356,4 +368,6 @@
     intrusion_detection_slo_param_8: [false, false, true],
     intrusion_detection_slo_param_9: 25.29
   }
-  Escalates to "@slack-analytics-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-analytics-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics-oncall"

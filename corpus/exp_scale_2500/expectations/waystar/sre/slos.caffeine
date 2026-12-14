@@ -40,7 +40,9 @@
     analytics_slo_param_4: 31.27,
     analytics_slo_param_5: 78
   }
-  Escalates to "@slack-sre_5_11-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-sre_5_11-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-sre_5_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_5_11-oncall"
 
 "sre_5_11_scheduler_slo_0":
   Guarantees 97.8% over 90d window as measured by "scheduler_slo" with: {
@@ -72,7 +74,9 @@
     users_slo_param_3: ["syyzaltnidp", "bpgppov", "ukepyae", "yaxorng"],
     users_slo_param_4: 12.08
   }
-  Escalates to "@slack-sre_5_11-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-sre_5_11-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-sre_5_11-oncall"
+  Escalates silence when longer than 30m to "@slack-sre_5_11-oncall"
 
 "sre_5_11_users_slo_1":
   Guarantees 97.08% over 7d window as measured by "users_slo" with: {

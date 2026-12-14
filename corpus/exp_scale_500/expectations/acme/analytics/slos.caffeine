@@ -125,7 +125,9 @@
     req_0_field_1: true,
     req_0_field_2: 63.41
   }
-  Escalates to "@slack-analytics_0_17-oncall", "@pagerduty-analytics_0_17"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-analytics_0_17"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics_0_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_0_17-oncall"
 
 "analytics_0_17_scheduler_slo_2":
   Guarantees 95.84% over 7d window as measured by "scheduler_slo" with: {

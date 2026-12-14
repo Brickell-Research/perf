@@ -7,7 +7,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "tszseataqnij"
   }
-  Escalates to "@slack-infrastructure_1_3-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure_1_3-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure_1_3-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure_1_3-oncall"
 
 "infrastructure_1_3_search_slo_1":
   Guarantees 97.79% over 30d window as measured by "search_slo" with: {

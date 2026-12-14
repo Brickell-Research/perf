@@ -179,7 +179,9 @@
     req_2_field_0: false,
     req_2_field_1: "catfq"
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-backend"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_gateway_slo_10":
   Guarantees 95.37% over 90d window as measured by "gateway_slo" with: {
@@ -216,7 +218,9 @@
     req_2_field_0: false,
     req_2_field_1: "ycakpqlharb"
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-backend"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_gateway_slo_12":
   Guarantees 98.15% over 7d window as measured by "gateway_slo" with: {

@@ -25,7 +25,9 @@
     session_manager_slo_param_8: { key_0: 76.47, key_1: 37.53 },
     session_manager_slo_param_9: 12
   }
-  Escalates to "@slack-payments-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-payments-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_session_manager_slo_2":
   Guarantees 96.28% over 7d window as measured by "session_manager_slo" with: {

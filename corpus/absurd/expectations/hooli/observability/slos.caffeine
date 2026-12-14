@@ -37,7 +37,9 @@
     circuit_breaker_slo_param_4: 70.9,
     circuit_breaker_slo_param_5: "demo"
   }
-  Escalates to "@slack-observability-oncall", "@pagerduty-observability"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-observability"
+  Escalates burn when above 6x for 6h to "@slack-observability-oncall"
+  Escalates silence when longer than 30m to "@slack-observability-oncall"
 
 "observability_circuit_breaker_slo_4":
   Guarantees 97.78% over 7d window as measured by "circuit_breaker_slo" with: {
@@ -151,7 +153,9 @@
     circuit_breaker_slo_param_4: 60.17,
     circuit_breaker_slo_param_5: "staging"
   }
-  Escalates to "@slack-observability-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-observability-oncall"
+  Escalates burn when above 6x for 6h to "@slack-observability-oncall"
+  Escalates silence when longer than 30m to "@slack-observability-oncall"
 
 "observability_circuit_breaker_slo_15":
   Guarantees 99.05% over 7d window as measured by "circuit_breaker_slo" with: {

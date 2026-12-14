@@ -122,7 +122,9 @@
     profiles_slo_param_5: 70,
     req_2_field_0: "lczvbmsmvvcevyz"
   }
-  Escalates to "@slack-ml_4_12-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-ml_4_12-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-ml_4_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_4_12-oncall"
 
 "ml_12_12_messaging_slo_0":
   Guarantees 97.21% over 7d window as measured by "messaging_slo" with: {
@@ -200,7 +202,9 @@
     search_slo_param_4: "active",
     req_1_field_0: "cxeoaikoim"
   }
-  Escalates to "@slack-ml_12_12-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-ml_12_12-oncall"
+  Escalates burn when above 6x for 6h to "@slack-ml_12_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_12_12-oncall"
 
 "ml_12_12_search_slo_1":
   Guarantees 96.85% over 90d window as measured by "search_slo" with: {
@@ -211,7 +215,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "mthngtwxixp"
   }
-  Escalates to "@slack-ml_12_12-oncall", "@pagerduty-ml_12_12"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-ml_12_12"
+  Escalates burn when above 10.8x for 6h to "@slack-ml_12_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_12_12-oncall"
 
 "ml_12_12_search_slo_2":
   Guarantees 96.82% over 30d window as measured by "search_slo" with: {
@@ -222,7 +228,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "asunydpxknk"
   }
-  Escalates to "@slack-ml_12_12-oncall", "@pagerduty-ml_12_12"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-ml_12_12"
+  Escalates burn when above 6x for 6h to "@slack-ml_12_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_12_12-oncall"
 
 "ml_12_12_search_slo_3":
   Guarantees 96.29% over 7d window as measured by "search_slo" with: {
@@ -286,7 +294,9 @@
     monitoring_slo_param_5: 20.09,
     monitoring_slo_param_6: 32.46
   }
-  Escalates to "@slack-ml_12_12-oncall", "@pagerduty-ml_12_12"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-ml_12_12"
+  Escalates burn when above 10.8x for 6h to "@slack-ml_12_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_12_12-oncall"
 
 "ml_12_12_monitoring_slo_4":
   Guarantees 96.36% over 7d window as measured by "monitoring_slo" with: {

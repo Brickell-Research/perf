@@ -40,7 +40,9 @@
     auth_slo_param_3: { key_0: 9490 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-identity_4_15-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-identity_4_15-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-identity_4_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_4_15-oncall"
 
 "identity_4_15_auth_slo_1":
   Guarantees 95.05% over 7d window as measured by "auth_slo" with: {
@@ -89,7 +91,9 @@
     req_0_field_1: true,
     req_0_field_2: 23.27
   }
-  Escalates to "@slack-identity_4_15-oncall", "@pagerduty-identity_4_15"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-identity_4_15"
+  Escalates burn when above 10.8x for 6h to "@slack-identity_4_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_4_15-oncall"
 
 "identity_4_15_messaging_slo_1":
   Guarantees 99.01% over 7d window as measured by "messaging_slo" with: {
@@ -147,7 +151,9 @@
     auth_slo_param_3: { key_0: 4228, key_1: 2827 },
     auth_slo_param_4: "pending"
   }
-  Escalates to "@slack-identity_12_15-oncall", "@pagerduty-identity_12_15"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-identity_12_15"
+  Escalates burn when above 6x for 6h to "@slack-identity_12_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_12_15-oncall"
 
 "identity_12_15_auth_slo_1":
   Guarantees 97.28% over 7d window as measured by "auth_slo" with: {

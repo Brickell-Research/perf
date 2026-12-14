@@ -27,7 +27,9 @@
     billing_slo_param_4: 57.41,
     billing_slo_param_5: 98.53
   }
-  Escalates to "@slack-devops_0_10-oncall", "@pagerduty-devops_0_10"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-devops_0_10"
+  Escalates burn when above 6x for 6h to "@slack-devops_0_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_0_10-oncall"
 
 "devops_0_10_analytics_slo_0":
   Guarantees 95.51% over 30d window as measured by "analytics_slo" with: {
@@ -76,7 +78,9 @@
     orders_slo_param_2: 333,
     orders_slo_param_3: "gazoonx"
   }
-  Escalates to "@slack-devops_8_10-oncall", "@pagerduty-devops_8_10"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-devops_8_10"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_8_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_8_10-oncall"
 
 "devops_8_10_orders_slo_1":
   Guarantees 96.09% over 7d window as measured by "orders_slo" with: {

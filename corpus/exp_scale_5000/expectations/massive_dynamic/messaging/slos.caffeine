@@ -29,7 +29,9 @@
     catalog_slo_param_4: 76.55,
     catalog_slo_param_5: 10.04
   }
-  Escalates to "@slack-messaging_7_14-oncall", "@pagerduty-messaging_7_14"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-messaging_7_14"
+  Escalates burn when above 10.8x for 6h to "@slack-messaging_7_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_7_14-oncall"
 
 "messaging_7_14_catalog_slo_3":
   Guarantees 99.7% over 90d window as measured by "catalog_slo" with: {
@@ -91,7 +93,9 @@
     notifications_slo_param_4: 63.14,
     notifications_slo_param_5: 24.8
   }
-  Escalates to "@slack-messaging_15_14-oncall", "@pagerduty-messaging_15_14"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-messaging_15_14"
+  Escalates burn when above 10.8x for 6h to "@slack-messaging_15_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_15_14-oncall"
 
 "messaging_15_14_notifications_slo_1":
   Guarantees 98.78% over 30d window as measured by "notifications_slo" with: {
@@ -143,7 +147,9 @@
     cart_slo_param_4: 54.09,
     cart_slo_param_5: 261
   }
-  Escalates to "@slack-messaging_15_14-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-messaging_15_14-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-messaging_15_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_15_14-oncall"
 
 "messaging_15_14_cart_slo_3":
   Guarantees 98.3% over 7d window as measured by "cart_slo" with: {
@@ -164,7 +170,9 @@
     billing_slo_param_4: 42.57,
     billing_slo_param_5: 30.59
   }
-  Escalates to "@slack-messaging_15_14-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging_15_14-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging_15_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_15_14-oncall"
 
 "messaging_15_14_billing_slo_1":
   Guarantees 95.55% over 7d window as measured by "billing_slo" with: {
@@ -240,7 +248,9 @@
     notifications_slo_param_4: 68.53,
     notifications_slo_param_5: 88.39
   }
-  Escalates to "@slack-messaging_23_14-oncall", "@pagerduty-messaging_23_14"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-messaging_23_14"
+  Escalates burn when above 6x for 6h to "@slack-messaging_23_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_23_14-oncall"
 
 "messaging_23_14_cart_slo_0":
   Guarantees 96.02% over 30d window as measured by "cart_slo" with: {
@@ -251,7 +261,9 @@
     cart_slo_param_4: 54.43,
     cart_slo_param_5: 757
   }
-  Escalates to "@slack-messaging_23_14-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging_23_14-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging_23_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_23_14-oncall"
 
 "messaging_23_14_cart_slo_1":
   Guarantees 95.2% over 30d window as measured by "cart_slo" with: {
@@ -292,7 +304,9 @@
     cart_slo_param_4: 17.29,
     cart_slo_param_5: 804
   }
-  Escalates to "@slack-messaging_23_14-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-messaging_23_14-oncall"
+  Escalates burn when above 6x for 6h to "@slack-messaging_23_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_23_14-oncall"
 
 "messaging_23_14_gateway_slo_0":
   Guarantees 95.43% over 7d window as measured by "gateway_slo" with: {

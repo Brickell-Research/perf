@@ -155,7 +155,9 @@
     cdn_slo_param_7: 51.75,
     cdn_slo_param_8: 57.28
   }
-  Escalates to "@slack-ml-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-ml-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_cdn_slo_12":
   Guarantees 99.51% over 90d window as measured by "cdn_slo" with: {

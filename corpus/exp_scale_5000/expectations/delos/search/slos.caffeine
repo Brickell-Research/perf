@@ -30,7 +30,9 @@
     checkout_slo_param_3: 61.04,
     req_2_field_0: "aqacdzucwuas"
   }
-  Escalates to "@slack-search_6_13-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-search_6_13-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-search_6_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_6_13-oncall"
 
 "search_6_13_checkout_slo_1":
   Guarantees 97.94% over 7d window as measured by "checkout_slo" with: {
@@ -118,7 +120,9 @@
     inventory_slo_param_7: 71.47,
     req_1_field_0: "fjthvvcoilao"
   }
-  Escalates to "@slack-search_14_13-oncall", "@pagerduty-search_14_13"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-search_14_13"
+  Escalates burn when above 10.8x for 6h to "@slack-search_14_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_14_13-oncall"
 
 "search_14_13_inventory_slo_2":
   Guarantees 95.6% over 30d window as measured by "inventory_slo" with: {
@@ -236,7 +240,9 @@
     monitoring_slo_param_5: 62.01,
     monitoring_slo_param_6: 48.78
   }
-  Escalates to "@slack-search_22_13-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search_22_13-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search_22_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_22_13-oncall"
 
 "search_22_13_monitoring_slo_1":
   Guarantees 99.71% over 30d window as measured by "monitoring_slo" with: {
@@ -260,4 +266,6 @@
     monitoring_slo_param_5: 62.97,
     monitoring_slo_param_6: 34.15
   }
-  Escalates to "@slack-search_22_13-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-search_22_13-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-search_22_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_22_13-oncall"

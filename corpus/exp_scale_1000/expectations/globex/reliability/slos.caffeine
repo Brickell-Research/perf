@@ -15,7 +15,9 @@
     checkout_slo_param_3: 39.92,
     req_2_field_0: "jsmixdvbjbas"
   }
-  Escalates to "@slack-reliability_1_9-oncall", "@pagerduty-reliability_1_9"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-reliability_1_9"
+  Escalates burn when above 5.6x for 6h to "@slack-reliability_1_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_1_9-oncall"
 
 "reliability_1_9_checkout_slo_2":
   Guarantees 99.43% over 90d window as measured by "checkout_slo" with: {
@@ -63,7 +65,9 @@
     users_slo_param_3: ["cchys", "zrndljggtlmab", "jgitaehvsogcxb"],
     users_slo_param_4: 5.53
   }
-  Escalates to "@slack-reliability_1_9-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability_1_9-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability_1_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_1_9-oncall"
 
 "reliability_1_9_users_slo_3":
   Guarantees 97.59% over 30d window as measured by "users_slo" with: {

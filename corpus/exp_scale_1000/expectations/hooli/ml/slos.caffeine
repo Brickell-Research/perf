@@ -47,7 +47,9 @@
     analytics_slo_param_4: 51.26,
     analytics_slo_param_5: 10
   }
-  Escalates to "@slack-ml_3_12-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-ml_3_12-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-ml_3_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_3_12-oncall"
 
 "ml_3_12_shipping_slo_0":
   Guarantees 99.06% over 7d window as measured by "shipping_slo" with: {

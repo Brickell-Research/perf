@@ -50,7 +50,9 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "cpwwftwhffbl"
   }
-  Escalates to "@slack-commerce_3_16-oncall", "@pagerduty-commerce_3_16"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce_3_16"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_3_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_3_16-oncall"
 
 "commerce_3_16_shipping_slo_1":
   Guarantees 95.43% over 30d window as measured by "shipping_slo" with: {

@@ -230,7 +230,9 @@
     token_service_slo_param_6: { key_0: 84.88, key_1: 61.16 },
     req_1_field_0: true
   }
-  Escalates to "@slack-ml-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-ml-oncall"
+  Escalates burn when above 6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_token_service_slo_19":
   Guarantees 97.93% over 90d window as measured by "token_service_slo" with: {
@@ -256,7 +258,9 @@
     token_service_slo_param_6: { key_0: 46.31 },
     req_1_field_0: false
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-ml"
+  Escalates burn when above 10.8x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_token_service_slo_21":
   Guarantees 96.57% over 7d window as measured by "token_service_slo" with: {
@@ -281,7 +285,9 @@
     token_service_slo_param_6: { key_0: 94.74, key_1: 13.93, key_2: 24.29 },
     req_1_field_0: false
   }
-  Escalates to "@slack-ml-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-ml-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_token_service_slo_23":
   Guarantees 96.93% over 7d window as measured by "token_service_slo" with: {

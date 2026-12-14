@@ -18,7 +18,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "uzgrfn"
   }
-  Escalates to "@slack-security_4_8-oncall", "@pagerduty-security_4_8"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security_4_8"
+  Escalates burn when above 6x for 6h to "@slack-security_4_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_4_8-oncall"
 
 "security_4_8_payments_slo_0":
   Guarantees 98.08% over 7d window as measured by "payments_slo" with: {

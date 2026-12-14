@@ -12,7 +12,9 @@
     gateway_slo_param_9: 61.37,
     gateway_slo_param_10: { key_0: 69.19, key_1: 9.69, key_2: 97.96 }
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_gateway_slo_1":
   Guarantees 95.86% over 30d window as measured by "gateway_slo" with: {
@@ -243,7 +245,9 @@
     gateway_slo_param_9: 33.86,
     gateway_slo_param_10: { key_0: 88.24, key_1: 17.54 }
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-backend"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_gateway_slo_16":
   Guarantees 97.26% over 90d window as measured by "gateway_slo" with: {
@@ -259,7 +263,9 @@
     gateway_slo_param_9: 18.63,
     gateway_slo_param_10: { key_0: 28.23, key_1: 54.76 }
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_gateway_slo_17":
   Guarantees 98.42% over 30d window as measured by "gateway_slo" with: {
@@ -321,7 +327,9 @@
     gateway_slo_param_9: 42.43,
     gateway_slo_param_10: { key_0: 2.37, key_1: 95.71, key_2: 6.64 }
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-backend"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_gateway_slo_21":
   Guarantees 96.1% over 90d window as measured by "gateway_slo" with: {
@@ -353,7 +361,9 @@
     gateway_slo_param_9: 39.92,
     gateway_slo_param_10: { key_0: 90.83, key_1: 29.27 }
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_gateway_slo_23":
   Guarantees 98.68% over 90d window as measured by "gateway_slo" with: {

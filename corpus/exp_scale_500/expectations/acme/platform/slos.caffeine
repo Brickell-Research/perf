@@ -68,7 +68,9 @@
     monitoring_slo_param_5: 20.25,
     monitoring_slo_param_6: 58.2
   }
-  Escalates to "@slack-platform_0_0-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform_0_0-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform_0_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_0_0-oncall"
 
 "platform_0_0_billing_slo_0":
   Guarantees 97.74% over 7d window as measured by "billing_slo" with: {

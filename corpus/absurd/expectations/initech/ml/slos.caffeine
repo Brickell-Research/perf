@@ -135,7 +135,9 @@
     req_3_field_1: false,
     req_3_field_2: true
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-ml"
+  Escalates burn when above 5.6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_payments_slo_8":
   Guarantees 99.1% over 90d window as measured by "payments_slo" with: {
@@ -222,7 +224,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-ml-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-ml-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_payments_slo_13":
   Guarantees 95.86% over 90d window as measured by "payments_slo" with: {
@@ -257,7 +261,9 @@
     req_3_field_1: true,
     req_3_field_2: true
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-ml"
+  Escalates burn when above 5.6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_payments_slo_15":
   Guarantees 95.96% over 90d window as measured by "payments_slo" with: {
@@ -309,7 +315,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-ml"
+  Escalates burn when above 6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_payments_slo_18":
   Guarantees 98.1% over 90d window as measured by "payments_slo" with: {
@@ -396,7 +404,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-ml-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-ml-oncall"
+  Escalates burn when above 6x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_payments_slo_23":
   Guarantees 96.06% over 90d window as measured by "payments_slo" with: {
@@ -414,7 +424,9 @@
     req_3_field_1: false,
     req_3_field_2: false
   }
-  Escalates to "@slack-ml-oncall", "@pagerduty-ml"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-ml"
+  Escalates burn when above 10.8x for 6h to "@slack-ml-oncall"
+  Escalates silence when longer than 30m to "@slack-ml-oncall"
 
 "ml_payments_slo_24":
   Guarantees 96.61% over 90d window as measured by "payments_slo" with: {

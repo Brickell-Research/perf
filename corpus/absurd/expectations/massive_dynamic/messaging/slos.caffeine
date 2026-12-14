@@ -11,7 +11,9 @@
     inventory_slo_param_8: 632,
     inventory_slo_param_9: "saoxdiqyda"
   }
-  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-messaging"
+  Escalates burn when above 10.8x for 6h to "@slack-messaging-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging-oncall"
 
 "messaging_inventory_slo_1":
   Guarantees 97.21% over 30d window as measured by "inventory_slo" with: {
@@ -69,7 +71,9 @@
     inventory_slo_param_8: 446,
     inventory_slo_param_9: "dgzjzpkxgfifd"
   }
-  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-messaging"
+  Escalates burn when above 10.8x for 6h to "@slack-messaging-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging-oncall"
 
 "messaging_inventory_slo_5":
   Guarantees 95.07% over 90d window as measured by "inventory_slo" with: {
@@ -226,7 +230,9 @@
     inventory_slo_param_8: 903,
     inventory_slo_param_9: "rdbytnhbjwtqpd"
   }
-  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-messaging"
+  Escalates burn when above 6x for 6h to "@slack-messaging-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging-oncall"
 
 "messaging_inventory_slo_16":
   Guarantees 97.15% over 7d window as measured by "inventory_slo" with: {
@@ -354,4 +360,6 @@
     inventory_slo_param_8: 6884,
     inventory_slo_param_9: "kqgsnmllfbwlpbt"
   }
-  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-messaging"
+  Escalates burn when above 6x for 6h to "@slack-messaging-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging-oncall"

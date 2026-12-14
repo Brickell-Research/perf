@@ -23,7 +23,9 @@
     inventory_slo_param_7: 55.63,
     req_1_field_0: "vpxbyv"
   }
-  Escalates to "@slack-messaging_1_14-oncall", "@pagerduty-messaging_1_14"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-messaging_1_14"
+  Escalates burn when above 10.8x for 6h to "@slack-messaging_1_14-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging_1_14-oncall"
 
 "messaging_1_14_inventory_slo_2":
   Guarantees 99.54% over 90d window as measured by "inventory_slo" with: {

@@ -38,7 +38,9 @@
     notifications_slo_param_4: 83.18,
     notifications_slo_param_5: 12.68
   }
-  Escalates to "@slack-search_0_13-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-search_0_13-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-search_0_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_0_13-oncall"
 
 "search_0_13_notifications_slo_4":
   Guarantees 95.75% over 30d window as measured by "notifications_slo" with: {
@@ -104,7 +106,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "jmeplwffzcwh"
   }
-  Escalates to "@slack-search_8_13-oncall", "@pagerduty-search_8_13"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-search_8_13"
+  Escalates burn when above 5.6x for 6h to "@slack-search_8_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_8_13-oncall"
 
 "search_8_13_search_slo_1":
   Guarantees 97.78% over 30d window as measured by "search_slo" with: {
@@ -115,7 +119,9 @@
     search_slo_param_4: "draft",
     req_1_field_0: "xzwcthhggv"
   }
-  Escalates to "@slack-search_8_13-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-search_8_13-oncall"
+  Escalates burn when above 6x for 6h to "@slack-search_8_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_8_13-oncall"
 
 "search_8_13_search_slo_2":
   Guarantees 96.39% over 30d window as measured by "search_slo" with: {
@@ -136,4 +142,6 @@
     analytics_slo_param_4: 44.33,
     analytics_slo_param_5: 10
   }
-  Escalates to "@slack-search_8_13-oncall", "@pagerduty-search_8_13"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-search_8_13"
+  Escalates burn when above 10.8x for 6h to "@slack-search_8_13-oncall"
+  Escalates silence when longer than 30m to "@slack-search_8_13-oncall"

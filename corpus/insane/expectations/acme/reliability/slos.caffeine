@@ -82,7 +82,9 @@
     recommendations_slo_param_6: "canary",
     recommendations_slo_param_7: false
   }
-  Escalates to "@slack-reliability-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_recommendations_slo_7":
   Guarantees 95.03% over 7d window as measured by "recommendations_slo" with: {
@@ -119,7 +121,9 @@
     recommendations_slo_param_6: "canary",
     recommendations_slo_param_7: true
   }
-  Escalates to "@slack-reliability-oncall", "@pagerduty-reliability"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-reliability"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability-oncall"
 
 "reliability_recommendations_slo_10":
   Guarantees 96.04% over 90d window as measured by "recommendations_slo" with: {

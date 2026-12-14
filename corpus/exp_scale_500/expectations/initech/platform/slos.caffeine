@@ -84,7 +84,9 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 5695
   }
-  Escalates to "@slack-platform_2_0-oncall", "@pagerduty-platform_2_0"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform_2_0"
+  Escalates burn when above 6x for 6h to "@slack-platform_2_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_2_0-oncall"
 
 "platform_2_0_payments_slo_2":
   Guarantees 96.89% over 90d window as measured by "payments_slo" with: {

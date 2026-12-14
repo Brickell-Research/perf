@@ -111,7 +111,9 @@
     monitoring_slo_param_8: 4291,
     monitoring_slo_param_9: false
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_monitoring_slo_8":
   Guarantees 97.55% over 7d window as measured by "monitoring_slo" with: {
@@ -140,7 +142,9 @@
     monitoring_slo_param_8: 9543,
     monitoring_slo_param_9: true
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security"
+  Escalates burn when above 6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_monitoring_slo_10":
   Guarantees 98.91% over 90d window as measured by "monitoring_slo" with: {
@@ -155,7 +159,9 @@
     monitoring_slo_param_8: 6371,
     monitoring_slo_param_9: false
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_monitoring_slo_11":
   Guarantees 98.58% over 30d window as measured by "monitoring_slo" with: {
@@ -184,7 +190,9 @@
     monitoring_slo_param_8: 5760,
     monitoring_slo_param_9: false
   }
-  Escalates to "@slack-security-oncall", "@pagerduty-security"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-security"
+  Escalates burn when above 10.8x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_monitoring_slo_13":
   Guarantees 96.16% over 30d window as measured by "monitoring_slo" with: {
@@ -199,7 +207,9 @@
     monitoring_slo_param_8: 1128,
     monitoring_slo_param_9: true
   }
-  Escalates to "@slack-security-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-security-oncall"
+  Escalates burn when above 6x for 6h to "@slack-security-oncall"
+  Escalates silence when longer than 30m to "@slack-security-oncall"
 
 "security_monitoring_slo_14":
   Guarantees 95.71% over 30d window as measured by "monitoring_slo" with: {

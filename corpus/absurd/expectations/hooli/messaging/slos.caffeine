@@ -406,7 +406,9 @@
     req_4_field_0: "gjqqsfkzxwuz",
     req_4_field_1: 13.85
   }
-  Escalates to "@slack-messaging-oncall", "@pagerduty-messaging"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-messaging"
+  Escalates burn when above 6x for 6h to "@slack-messaging-oncall"
+  Escalates silence when longer than 30m to "@slack-messaging-oncall"
 
 "messaging_etl_pipeline_slo_24":
   Guarantees 97.31% over 7d window as measured by "etl_pipeline_slo" with: {

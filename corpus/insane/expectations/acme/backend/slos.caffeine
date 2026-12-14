@@ -12,7 +12,9 @@
     shipping_slo_param_9: false,
     shipping_slo_param_10: 36.2
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-backend"
+  Escalates burn when above 10.8x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_shipping_slo_1":
   Guarantees 98.08% over 30d window as measured by "shipping_slo" with: {
@@ -165,7 +167,9 @@
     shipping_slo_param_9: true,
     shipping_slo_param_10: 64.07
   }
-  Escalates to "@slack-backend-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-backend-oncall"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_shipping_slo_11":
   Guarantees 97.73% over 30d window as measured by "shipping_slo" with: {
@@ -181,7 +185,9 @@
     shipping_slo_param_9: false,
     shipping_slo_param_10: 68.24
   }
-  Escalates to "@slack-backend-oncall", "@pagerduty-backend"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-backend"
+  Escalates burn when above 6x for 6h to "@slack-backend-oncall"
+  Escalates silence when longer than 30m to "@slack-backend-oncall"
 
 "backend_shipping_slo_12":
   Guarantees 97.38% over 30d window as measured by "shipping_slo" with: {

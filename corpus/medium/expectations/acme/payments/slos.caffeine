@@ -15,7 +15,9 @@
     payments_slo_param_0: "usmoxdd",
     payments_slo_param_1: "rzpyxpsnvoxt"
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-payments"
+  Escalates burn when above 6x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_orders_slo_0":
   Guarantees 96.94% over 90d window as measured by "orders_slo" with: {

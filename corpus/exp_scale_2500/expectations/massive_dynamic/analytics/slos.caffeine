@@ -42,7 +42,9 @@
     req_0_field_1: true,
     req_0_field_2: 63.91
   }
-  Escalates to "@slack-analytics_7_17-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-analytics_7_17-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-analytics_7_17-oncall"
+  Escalates silence when longer than 30m to "@slack-analytics_7_17-oncall"
 
 "analytics_7_17_logging_slo_3":
   Guarantees 97.78% over 7d window as measured by "logging_slo" with: {

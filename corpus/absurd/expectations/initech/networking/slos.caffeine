@@ -89,7 +89,9 @@
     recommendations_slo_param_9: 5619,
     recommendations_slo_param_10: false
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_recommendations_slo_6":
   Guarantees 97.75% over 30d window as measured by "recommendations_slo" with: {
@@ -120,7 +122,9 @@
     recommendations_slo_param_9: 1064,
     recommendations_slo_param_10: true
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_recommendations_slo_8":
   Guarantees 96.08% over 90d window as measured by "recommendations_slo" with: {
@@ -182,7 +186,9 @@
     recommendations_slo_param_9: 8322,
     recommendations_slo_param_10: false
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_recommendations_slo_12":
   Guarantees 99.53% over 30d window as measured by "recommendations_slo" with: {
@@ -228,7 +234,9 @@
     recommendations_slo_param_9: 4886,
     recommendations_slo_param_10: true
   }
-  Escalates to "@slack-networking-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-networking-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_recommendations_slo_15":
   Guarantees 98.95% over 30d window as measured by "recommendations_slo" with: {
@@ -364,7 +372,9 @@
     recommendations_slo_param_9: 5632,
     recommendations_slo_param_10: false
   }
-  Escalates to "@slack-networking-oncall", "@pagerduty-networking"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-networking"
+  Escalates burn when above 5.6x for 6h to "@slack-networking-oncall"
+  Escalates silence when longer than 30m to "@slack-networking-oncall"
 
 "networking_recommendations_slo_24":
   Guarantees 96.78% over 90d window as measured by "recommendations_slo" with: {

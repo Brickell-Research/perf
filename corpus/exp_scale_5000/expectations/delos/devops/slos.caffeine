@@ -41,7 +41,9 @@
     orders_slo_param_2: 49,
     orders_slo_param_3: "gjqvpiki"
   }
-  Escalates to "@slack-devops_6_10-oncall", "@pagerduty-devops_6_10"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-devops_6_10"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_6_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_6_10-oncall"
 
 "devops_6_10_orders_slo_3":
   Guarantees 95.66% over 90d window as measured by "orders_slo" with: {
@@ -195,7 +197,9 @@
     req_0_field_1: true,
     req_0_field_2: 51.39
   }
-  Escalates to "@slack-devops_14_10-oncall", "@pagerduty-devops_14_10"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-devops_14_10"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_14_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_14_10-oncall"
 
 "devops_14_10_scheduler_slo_2":
   Guarantees 96.12% over 90d window as measured by "scheduler_slo" with: {
@@ -219,7 +223,9 @@
     req_0_field_1: true,
     req_0_field_2: 43.55
   }
-  Escalates to "@slack-devops_14_10-oncall", "@pagerduty-devops_14_10"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-devops_14_10"
+  Escalates burn when above 5.6x for 6h to "@slack-devops_14_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_14_10-oncall"
 
 "devops_22_10_billing_slo_0":
   Guarantees 95.81% over 7d window as measured by "billing_slo" with: {
@@ -270,4 +276,6 @@
     billing_slo_param_4: 37.58,
     billing_slo_param_5: 36.29
   }
-  Escalates to "@slack-devops_22_10-oncall", "@pagerduty-devops_22_10"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-devops_22_10"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_22_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_22_10-oncall"

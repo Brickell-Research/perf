@@ -86,7 +86,9 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "lwcfsepgadulp"
   }
-  Escalates to "@slack-devops_9_10-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-devops_9_10-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-devops_9_10-oncall"
+  Escalates silence when longer than 30m to "@slack-devops_9_10-oncall"
 
 "devops_9_10_profiles_slo_1":
   Guarantees 99.31% over 7d window as measured by "profiles_slo" with: {

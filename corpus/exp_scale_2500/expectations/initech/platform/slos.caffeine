@@ -7,7 +7,9 @@
     analytics_slo_param_4: 44.82,
     analytics_slo_param_5: 10
   }
-  Escalates to "@slack-platform_2_0-oncall", "@pagerduty-platform_2_0"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform_2_0"
+  Escalates burn when above 6x for 6h to "@slack-platform_2_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_2_0-oncall"
 
 "platform_2_0_analytics_slo_1":
   Guarantees 98.48% over 7d window as measured by "analytics_slo" with: {
@@ -68,7 +70,9 @@
     billing_slo_param_4: 44.53,
     billing_slo_param_5: 55.18
   }
-  Escalates to "@slack-platform_2_0-oncall", "@pagerduty-platform_2_0"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform_2_0"
+  Escalates burn when above 6x for 6h to "@slack-platform_2_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_2_0-oncall"
 
 "platform_2_0_billing_slo_3":
   Guarantees 99.98% over 90d window as measured by "billing_slo" with: {

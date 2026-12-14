@@ -83,7 +83,9 @@
     inventory_slo_param_8: 8502,
     inventory_slo_param_9: "dmxrqtadcmpot"
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_inventory_slo_6":
   Guarantees 95.27% over 90d window as measured by "inventory_slo" with: {
@@ -239,7 +241,9 @@
     inventory_slo_param_8: 8544,
     inventory_slo_param_9: "zbbfkw"
   }
-  Escalates to "@slack-mobile-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-mobile-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_inventory_slo_17":
   Guarantees 95.19% over 7d window as measured by "inventory_slo" with: {

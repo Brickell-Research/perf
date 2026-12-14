@@ -18,7 +18,9 @@
     req_0_field_0: false,
     req_0_field_1: 24.39
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_inventory_slo_2":
   Guarantees 98.72% over 30d window as measured by "inventory_slo" with: {
@@ -29,7 +31,9 @@
     req_0_field_0: false,
     req_0_field_1: 42.56
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_0":
   Guarantees 97.86% over 30d window as measured by "checkout_slo" with: {
@@ -39,7 +43,9 @@
     checkout_slo_param_3: [true, false, true],
     checkout_slo_param_4: 201
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_1":
   Guarantees 96.32% over 7d window as measured by "checkout_slo" with: {

@@ -7,7 +7,9 @@
     cart_slo_param_4: 22.56,
     cart_slo_param_5: 231
   }
-  Escalates to "@slack-ml_4_12-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-ml_4_12-oncall"
+  Escalates burn when above 6x for 6h to "@slack-ml_4_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_4_12-oncall"
 
 "ml_4_12_cart_slo_1":
   Guarantees 96.31% over 90d window as measured by "cart_slo" with: {
@@ -52,7 +54,9 @@
     inventory_slo_param_7: 82.53,
     req_1_field_0: "uzynfl"
   }
-  Escalates to "@slack-ml_4_12-oncall", "@pagerduty-ml_4_12"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-ml_4_12"
+  Escalates burn when above 6x for 6h to "@slack-ml_4_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_4_12-oncall"
 
 "ml_4_12_inventory_slo_1":
   Guarantees 95.29% over 30d window as measured by "inventory_slo" with: {
@@ -79,7 +83,9 @@
     inventory_slo_param_7: 28.9,
     req_1_field_0: "qqycjvge"
   }
-  Escalates to "@slack-ml_4_12-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-ml_4_12-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-ml_4_12-oncall"
+  Escalates silence when longer than 30m to "@slack-ml_4_12-oncall"
 
 "ml_4_12_inventory_slo_3":
   Guarantees 96.86% over 30d window as measured by "inventory_slo" with: {

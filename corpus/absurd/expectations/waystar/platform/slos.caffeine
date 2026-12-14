@@ -73,7 +73,9 @@
     checkout_slo_param_9: 2267,
     checkout_slo_param_10: ["rsfpxrdwjuwwsc"]
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_5":
   Guarantees 96.92% over 90d window as measured by "checkout_slo" with: {
@@ -105,7 +107,9 @@
     checkout_slo_param_9: 5050,
     checkout_slo_param_10: ["qhxntun", "jgwvuhnekjrc", "tyojx"]
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-platform"
+  Escalates burn when above 5.6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_7":
   Guarantees 96.65% over 30d window as measured by "checkout_slo" with: {
@@ -151,7 +155,9 @@
     checkout_slo_param_9: 1829,
     checkout_slo_param_10: ["sxwezu", "jrvsuckvwd"]
   }
-  Escalates to "@slack-platform-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-platform-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_10":
   Guarantees 98.51% over 7d window as measured by "checkout_slo" with: {
@@ -288,7 +294,9 @@
     checkout_slo_param_9: 4901,
     checkout_slo_param_10: ["cghtkkxmhfbkbam", "drnikeb", "gbvsjhcizasgld"]
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-platform"
+  Escalates burn when above 5.6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_19":
   Guarantees 98.66% over 7d window as measured by "checkout_slo" with: {

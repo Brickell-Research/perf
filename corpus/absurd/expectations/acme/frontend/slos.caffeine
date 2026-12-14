@@ -136,7 +136,9 @@
     notifications_slo_param_9: { key_0: 2.68, key_1: 93.51 },
     req_0_field_0: false
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_9":
   Guarantees 95.86% over 90d window as measured by "notifications_slo" with: {
@@ -232,7 +234,9 @@
     notifications_slo_param_9: { key_0: 6.7, key_1: 27.19, key_2: 46.65 },
     req_0_field_0: false
   }
-  Escalates to "@slack-frontend-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-frontend-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_15":
   Guarantees 96.89% over 90d window as measured by "notifications_slo" with: {
@@ -339,7 +343,9 @@
     notifications_slo_param_9: { key_0: 95.68 },
     req_0_field_0: true
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_22":
   Guarantees 98.61% over 7d window as measured by "notifications_slo" with: {
@@ -355,7 +361,9 @@
     notifications_slo_param_9: { key_0: 19.43, key_1: 49.91 },
     req_0_field_0: true
   }
-  Escalates to "@slack-frontend-oncall", "@pagerduty-frontend"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-frontend"
+  Escalates burn when above 5.6x for 6h to "@slack-frontend-oncall"
+  Escalates silence when longer than 30m to "@slack-frontend-oncall"
 
 "frontend_notifications_slo_23":
   Guarantees 96.42% over 7d window as measured by "notifications_slo" with: {

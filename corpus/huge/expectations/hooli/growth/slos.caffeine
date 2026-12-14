@@ -33,7 +33,9 @@
     auth_slo_param_6: [1.15, 0.17, 48.17, 77.77],
     req_2_field_0: false
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_auth_slo_3":
   Guarantees 96.13% over 90d window as measured by "auth_slo" with: {
@@ -70,7 +72,9 @@
     auth_slo_param_6: [19.91, 99.37],
     req_2_field_0: true
   }
-  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-growth"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_auth_slo_6":
   Guarantees 97.83% over 7d window as measured by "auth_slo" with: {
@@ -198,7 +202,9 @@
     payments_slo_param_11: ["rdgycl"],
     req_2_field_0: true
   }
-  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-growth"
+  Escalates burn when above 5.6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_payments_slo_6":
   Guarantees 99.45% over 7d window as measured by "payments_slo" with: {

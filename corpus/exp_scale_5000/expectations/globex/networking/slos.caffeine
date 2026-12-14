@@ -15,7 +15,9 @@
     checkout_slo_param_3: 36.14,
     req_2_field_0: "mcayibj"
   }
-  Escalates to "@slack-networking_1_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_1_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_1_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_1_19-oncall"
 
 "networking_1_19_checkout_slo_2":
   Guarantees 95.13% over 7d window as measured by "checkout_slo" with: {
@@ -52,7 +54,9 @@
     users_slo_param_3: ["jarwpwb", "jhftfkbdfjq", "xrymjmzssxpgy"],
     users_slo_param_4: 41.19
   }
-  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-networking_1_19"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_1_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_1_19-oncall"
 
 "networking_1_19_users_slo_1":
   Guarantees 97.52% over 90d window as measured by "users_slo" with: {
@@ -155,7 +159,9 @@
     catalog_slo_param_4: 86.14,
     catalog_slo_param_5: 80.83
   }
-  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking_1_19"
+  Escalates burn when above 6x for 6h to "@slack-networking_1_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_1_19-oncall"
 
 "networking_1_19_catalog_slo_1":
   Guarantees 96.05% over 30d window as measured by "catalog_slo" with: {
@@ -166,7 +172,9 @@
     catalog_slo_param_4: 40.44,
     catalog_slo_param_5: 72.49
   }
-  Escalates to "@slack-networking_1_19-oncall", "@pagerduty-networking_1_19"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-networking_1_19"
+  Escalates burn when above 6x for 6h to "@slack-networking_1_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_1_19-oncall"
 
 "networking_1_19_auth_slo_0":
   Guarantees 95.75% over 7d window as measured by "auth_slo" with: {
@@ -274,7 +282,9 @@
     inventory_slo_param_7: 27.29,
     req_1_field_0: "bwzjpyss"
   }
-  Escalates to "@slack-networking_9_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_9_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_9_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_9_19-oncall"
 
 "networking_9_19_inventory_slo_3":
   Guarantees 97.37% over 30d window as measured by "inventory_slo" with: {
@@ -337,7 +347,9 @@
     shipping_slo_param_6: 73,
     req_1_field_0: "nqbfaugce"
   }
-  Escalates to "@slack-networking_9_19-oncall", "@pagerduty-networking_9_19"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-networking_9_19"
+  Escalates burn when above 5.6x for 6h to "@slack-networking_9_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_9_19-oncall"
 
 "networking_9_19_shipping_slo_3":
   Guarantees 97.87% over 7d window as measured by "shipping_slo" with: {
@@ -350,7 +362,9 @@
     shipping_slo_param_6: 29,
     req_1_field_0: "daunbzirffyx"
   }
-  Escalates to "@slack-networking_9_19-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-networking_9_19-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-networking_9_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_9_19-oncall"
 
 "networking_9_19_shipping_slo_4":
   Guarantees 99.72% over 7d window as measured by "shipping_slo" with: {
@@ -421,7 +435,9 @@
     auth_slo_param_3: { key_0: 2681, key_1: 2019 },
     auth_slo_param_4: "active"
   }
-  Escalates to "@slack-networking_25_19-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-networking_25_19-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_25_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_25_19-oncall"
 
 "networking_25_19_auth_slo_1":
   Guarantees 98.22% over 7d window as measured by "auth_slo" with: {
@@ -459,7 +475,9 @@
     catalog_slo_param_4: 71.84,
     catalog_slo_param_5: 38.38
   }
-  Escalates to "@slack-networking_25_19-oncall", "@pagerduty-networking_25_19"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-networking_25_19"
+  Escalates burn when above 5.6x for 6h to "@slack-networking_25_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_25_19-oncall"
 
 "networking_25_19_catalog_slo_1":
   Guarantees 98.21% over 90d window as measured by "catalog_slo" with: {
@@ -490,7 +508,9 @@
     catalog_slo_param_4: 74.6,
     catalog_slo_param_5: 54.57
   }
-  Escalates to "@slack-networking_25_19-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-networking_25_19-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-networking_25_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_25_19-oncall"
 
 "networking_25_19_notifications_slo_0":
   Guarantees 96.58% over 90d window as measured by "notifications_slo" with: {
@@ -532,7 +552,9 @@
     users_slo_param_3: ["ajaybftrhgwbo", "ktndijxcagvag"],
     users_slo_param_4: 25.42
   }
-  Escalates to "@slack-networking_25_19-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-networking_25_19-oncall"
+  Escalates burn when above 6x for 6h to "@slack-networking_25_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_25_19-oncall"
 
 "networking_25_19_users_slo_1":
   Guarantees 95.16% over 30d window as measured by "users_slo" with: {
@@ -551,7 +573,9 @@
     users_slo_param_3: ["kvsyveqdvdtw", "mgcor", "niwtswvoqjlltz"],
     users_slo_param_4: 23.15
   }
-  Escalates to "@slack-networking_25_19-oncall", "@pagerduty-networking_25_19"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-networking_25_19"
+  Escalates burn when above 10.8x for 6h to "@slack-networking_25_19-oncall"
+  Escalates silence when longer than 30m to "@slack-networking_25_19-oncall"
 
 "networking_25_19_inventory_slo_0":
   Guarantees 98.08% over 90d window as measured by "inventory_slo" with: {

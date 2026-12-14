@@ -177,7 +177,9 @@
     users_slo_param_3: ["hlhxbsor", "eclspkzdtf", "amsjlaujafyjzon"],
     users_slo_param_4: 60.28
   }
-  Escalates to "@slack-data_1_7-oncall", "@pagerduty-data_1_7"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-data_1_7"
+  Escalates burn when above 10.8x for 6h to "@slack-data_1_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_1_7-oncall"
 
 "data_1_7_users_slo_2":
   Guarantees 99.45% over 30d window as measured by "users_slo" with: {
@@ -187,7 +189,9 @@
     users_slo_param_3: ["mmzanrmznhr", "zwzabtdwvksnj", "rslqgtfcien", "bsphzhtujphgibb"],
     users_slo_param_4: 32.92
   }
-  Escalates to "@slack-data_1_7-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-data_1_7-oncall"
+  Escalates burn when above 6x for 6h to "@slack-data_1_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_1_7-oncall"
 
 "data_1_7_users_slo_3":
   Guarantees 96.48% over 90d window as measured by "users_slo" with: {

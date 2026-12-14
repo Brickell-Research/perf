@@ -13,7 +13,9 @@
     orders_slo_param_2: 248,
     orders_slo_param_3: "rkmyapo"
   }
-  Escalates to "@slack-mobile_4_4-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-mobile_4_4-oncall"
+  Escalates burn when above 6x for 6h to "@slack-mobile_4_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_4_4-oncall"
 
 "mobile_4_4_orders_slo_2":
   Guarantees 98.2% over 30d window as measured by "orders_slo" with: {
@@ -40,7 +42,9 @@
     users_slo_param_3: ["pytgdcglqgz", "lybdxeusdnso", "bfzjwgmv", "abxliolmp"],
     users_slo_param_4: 71.34
   }
-  Escalates to "@slack-mobile_4_4-oncall", "@pagerduty-mobile_4_4"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile_4_4"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile_4_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_4_4-oncall"
 
 "mobile_4_4_notifications_slo_0":
   Guarantees 98.3% over 90d window as measured by "notifications_slo" with: {
@@ -73,7 +77,9 @@
     shipping_slo_param_6: 81,
     req_1_field_0: "hmhrsqhxvr"
   }
-  Escalates to "@slack-mobile_4_4-oncall", "@pagerduty-mobile_4_4"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile_4_4"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_4_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_4_4-oncall"
 
 "mobile_4_4_shipping_slo_1":
   Guarantees 95.21% over 7d window as measured by "shipping_slo" with: {
@@ -197,7 +203,9 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "cenmzat"
   }
-  Escalates to "@slack-mobile_12_4-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-mobile_12_4-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_12_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_12_4-oncall"
 
 "mobile_12_4_shipping_slo_1":
   Guarantees 97.55% over 90d window as measured by "shipping_slo" with: {
@@ -222,7 +230,9 @@
     shipping_slo_param_6: 53,
     req_1_field_0: "oscmdsihxxlh"
   }
-  Escalates to "@slack-mobile_12_4-oncall", "@pagerduty-mobile_12_4"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-mobile_12_4"
+  Escalates burn when above 10.8x for 6h to "@slack-mobile_12_4-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile_12_4-oncall"
 
 "mobile_12_4_shipping_slo_3":
   Guarantees 95.73% over 30d window as measured by "shipping_slo" with: {

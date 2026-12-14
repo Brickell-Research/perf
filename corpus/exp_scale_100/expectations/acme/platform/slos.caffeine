@@ -37,7 +37,9 @@
     notifications_slo_param_4: 21.9,
     notifications_slo_param_5: 70.05
   }
-  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-platform_0_0"
+  Escalates burn when above 10.8x for 6h to "@slack-platform_0_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_0_0-oncall"
 
 "platform_0_0_notifications_slo_3":
   Guarantees 95.55% over 30d window as measured by "notifications_slo" with: {
@@ -79,7 +81,9 @@
     profiles_slo_param_5: 76,
     req_2_field_0: "bllqyvt"
   }
-  Escalates to "@slack-platform_0_0-oncall", "@pagerduty-platform_0_0"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-platform_0_0"
+  Escalates burn when above 5.6x for 6h to "@slack-platform_0_0-oncall"
+  Escalates silence when longer than 30m to "@slack-platform_0_0-oncall"
 
 "platform_0_0_profiles_slo_1":
   Guarantees 95.77% over 7d window as measured by "profiles_slo" with: {

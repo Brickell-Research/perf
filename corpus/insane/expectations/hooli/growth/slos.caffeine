@@ -36,7 +36,9 @@
     req_1_field_1: 7191,
     req_1_field_2: true
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_token_service_slo_2":
   Guarantees 98.21% over 30d window as measured by "token_service_slo" with: {
@@ -76,7 +78,9 @@
     req_1_field_1: 1186,
     req_1_field_2: true
   }
-  Escalates to "@slack-growth-oncall", "@pagerduty-growth"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-growth"
+  Escalates burn when above 10.8x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_token_service_slo_4":
   Guarantees 95.82% over 7d window as measured by "token_service_slo" with: {
@@ -193,7 +197,9 @@
     req_1_field_1: 9743,
     req_1_field_2: true
   }
-  Escalates to "@slack-growth-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth-oncall"
+  Escalates silence when longer than 30m to "@slack-growth-oncall"
 
 "growth_token_service_slo_10":
   Guarantees 97.08% over 90d window as measured by "token_service_slo" with: {

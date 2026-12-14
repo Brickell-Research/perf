@@ -67,7 +67,9 @@
     catalog_slo_param_4: 55.69,
     catalog_slo_param_5: 84.19
   }
-  Escalates to "@slack-reliability_4_9-oncall", "@pagerduty-reliability_4_9"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-reliability_4_9"
+  Escalates burn when above 5.6x for 6h to "@slack-reliability_4_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_4_9-oncall"
 
 "reliability_4_9_catalog_slo_1":
   Guarantees 96.27% over 30d window as measured by "catalog_slo" with: {
@@ -78,7 +80,9 @@
     catalog_slo_param_4: 58.62,
     catalog_slo_param_5: 97.71
   }
-  Escalates to "@slack-reliability_4_9-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-reliability_4_9-oncall"
+  Escalates burn when above 6x for 6h to "@slack-reliability_4_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_4_9-oncall"
 
 "reliability_4_9_catalog_slo_2":
   Guarantees 97.12% over 7d window as measured by "catalog_slo" with: {
@@ -119,7 +123,9 @@
     notifications_slo_param_4: 90.52,
     notifications_slo_param_5: 47.47
   }
-  Escalates to "@slack-reliability_4_9-oncall", "@pagerduty-reliability_4_9"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-reliability_4_9"
+  Escalates burn when above 6x for 6h to "@slack-reliability_4_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_4_9-oncall"
 
 "reliability_4_9_notifications_slo_1":
   Guarantees 98.65% over 90d window as measured by "notifications_slo" with: {
@@ -199,7 +205,9 @@
     users_slo_param_3: ["zpljjxsokeph", "wxfakdhcqg", "cosqyxahd", "rnicdmslkrujra"],
     users_slo_param_4: 17.59
   }
-  Escalates to "@slack-reliability_12_9-oncall", "@pagerduty-reliability_12_9"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-reliability_12_9"
+  Escalates burn when above 10.8x for 6h to "@slack-reliability_12_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_12_9-oncall"
 
 "reliability_12_9_auth_slo_0":
   Guarantees 95.03% over 7d window as measured by "auth_slo" with: {
@@ -288,7 +296,9 @@
     payments_slo_param_4: 81,
     payments_slo_param_5: 1821
   }
-  Escalates to "@slack-reliability_12_9-oncall", "@pagerduty-reliability_12_9"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-reliability_12_9"
+  Escalates burn when above 6x for 6h to "@slack-reliability_12_9-oncall"
+  Escalates silence when longer than 30m to "@slack-reliability_12_9-oncall"
 
 "reliability_12_9_payments_slo_1":
   Guarantees 96.89% over 30d window as measured by "payments_slo" with: {

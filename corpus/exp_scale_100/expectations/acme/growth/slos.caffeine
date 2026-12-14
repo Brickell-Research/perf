@@ -33,7 +33,9 @@
     orders_slo_param_2: 211,
     orders_slo_param_3: "jdhxe"
   }
-  Escalates to "@slack-growth_0_2-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-growth_0_2-oncall"
+  Escalates burn when above 6x for 6h to "@slack-growth_0_2-oncall"
+  Escalates silence when longer than 30m to "@slack-growth_0_2-oncall"
 
 "growth_0_2_orders_slo_3":
   Guarantees 95.5% over 90d window as measured by "orders_slo" with: {

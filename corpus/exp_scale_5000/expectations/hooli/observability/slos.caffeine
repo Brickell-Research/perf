@@ -62,7 +62,9 @@
     inventory_slo_param_7: 88.03,
     req_1_field_0: "dypyb"
   }
-  Escalates to "@slack-observability_3_18-oncall", "@pagerduty-observability_3_18"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-observability_3_18"
+  Escalates burn when above 10.8x for 6h to "@slack-observability_3_18-oncall"
+  Escalates silence when longer than 30m to "@slack-observability_3_18-oncall"
 
 "observability_3_18_auth_slo_0":
   Guarantees 98.22% over 7d window as measured by "auth_slo" with: {

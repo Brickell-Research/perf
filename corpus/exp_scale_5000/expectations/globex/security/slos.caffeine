@@ -91,7 +91,9 @@
     notifications_slo_param_4: 38.15,
     notifications_slo_param_5: 53.15
   }
-  Escalates to "@slack-security_1_8-oncall", "@pagerduty-security_1_8"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-security_1_8"
+  Escalates burn when above 5.6x for 6h to "@slack-security_1_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_1_8-oncall"
 
 "security_1_8_notifications_slo_1":
   Guarantees 96.74% over 90d window as measured by "notifications_slo" with: {
@@ -354,7 +356,9 @@
     req_0_field_1: false,
     req_0_field_2: 41.28
   }
-  Escalates to "@slack-security_17_8-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-security_17_8-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-security_17_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_17_8-oncall"
 
 "security_17_8_scheduler_slo_2":
   Guarantees 99.19% over 7d window as measured by "scheduler_slo" with: {
@@ -377,7 +381,9 @@
     req_0_field_1: true,
     req_0_field_2: 42.85
   }
-  Escalates to "@slack-security_17_8-oncall", "@pagerduty-security_17_8"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-security_17_8"
+  Escalates burn when above 6x for 6h to "@slack-security_17_8-oncall"
+  Escalates silence when longer than 30m to "@slack-security_17_8-oncall"
 
 "security_17_8_scheduler_slo_4":
   Guarantees 98.6% over 90d window as measured by "scheduler_slo" with: {

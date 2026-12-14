@@ -42,7 +42,9 @@
     notifications_slo_param_9: { key_0: 14.1, key_1: 92.48 },
     req_0_field_0: true
   }
-  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_3":
   Guarantees 97.76% over 7d window as measured by "notifications_slo" with: {
@@ -58,7 +60,9 @@
     notifications_slo_param_9: { key_0: 15.85 },
     req_0_field_0: false
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_4":
   Guarantees 95.14% over 7d window as measured by "notifications_slo" with: {
@@ -199,7 +203,9 @@
     notifications_slo_param_9: { key_0: 90.87, key_1: 83.13, key_2: 95.49 },
     req_0_field_0: true
   }
-  Escalates to "@slack-commerce-oncall", "@pagerduty-commerce"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_13":
   Guarantees 99.46% over 7d window as measured by "notifications_slo" with: {
@@ -360,7 +366,9 @@
     notifications_slo_param_9: { key_0: 18.77, key_1: 5.52 },
     req_0_field_0: false
   }
-  Escalates to "@slack-commerce-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-commerce-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce-oncall"
 
 "commerce_notifications_slo_23":
   Guarantees 96.62% over 30d window as measured by "notifications_slo" with: {

@@ -85,7 +85,9 @@
     req_0_field_1: false,
     req_0_field_2: 45.46
   }
-  Escalates to "@slack-payments_2_1-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-payments_2_1-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-payments_2_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_2_1-oncall"
 
 "payments_2_1_scheduler_slo_1":
   Guarantees 98.66% over 30d window as measured by "scheduler_slo" with: {
@@ -97,7 +99,9 @@
     req_0_field_1: true,
     req_0_field_2: 7.33
   }
-  Escalates to "@slack-payments_2_1-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-payments_2_1-oncall"
+  Escalates burn when above 6x for 6h to "@slack-payments_2_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_2_1-oncall"
 
 "payments_2_1_scheduler_slo_2":
   Guarantees 97.52% over 90d window as measured by "scheduler_slo" with: {
@@ -109,7 +113,9 @@
     req_0_field_1: true,
     req_0_field_2: 38.92
   }
-  Escalates to "@slack-payments_2_1-oncall", "@pagerduty-payments_2_1"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments_2_1"
+  Escalates burn when above 10.8x for 6h to "@slack-payments_2_1-oncall"
+  Escalates silence when longer than 30m to "@slack-payments_2_1-oncall"
 
 "payments_2_1_scheduler_slo_3":
   Guarantees 98.52% over 30d window as measured by "scheduler_slo" with: {

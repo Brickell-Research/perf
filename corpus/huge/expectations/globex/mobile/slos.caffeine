@@ -74,7 +74,9 @@
     req_1_field_0: 50.1,
     req_1_field_1: true
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_rate_limiter_slo_5":
   Guarantees 95.08% over 7d window as measured by "rate_limiter_slo" with: {
@@ -167,7 +169,9 @@
     req_3_field_1: 944,
     req_3_field_2: 5975
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 5.6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_circuit_breaker_slo_3":
   Guarantees 95.98% over 7d window as measured by "circuit_breaker_slo" with: {
@@ -198,7 +202,9 @@
     req_3_field_1: 2098,
     req_3_field_2: 1077
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_circuit_breaker_slo_5":
   Guarantees 96.94% over 30d window as measured by "circuit_breaker_slo" with: {
@@ -214,7 +220,9 @@
     req_3_field_1: 8380,
     req_3_field_2: 3071
   }
-  Escalates to "@slack-mobile-oncall", "@pagerduty-mobile"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-mobile"
+  Escalates burn when above 6x for 6h to "@slack-mobile-oncall"
+  Escalates silence when longer than 30m to "@slack-mobile-oncall"
 
 "mobile_circuit_breaker_slo_6":
   Guarantees 96.85% over 7d window as measured by "circuit_breaker_slo" with: {

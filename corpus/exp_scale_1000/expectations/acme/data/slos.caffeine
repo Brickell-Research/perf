@@ -63,7 +63,9 @@
     search_slo_param_4: "archived",
     req_1_field_0: "dxxtri"
   }
-  Escalates to "@slack-data_0_7-oncall", "@pagerduty-data_0_7"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-data_0_7"
+  Escalates burn when above 5.6x for 6h to "@slack-data_0_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_0_7-oncall"
 
 "data_0_7_search_slo_1":
   Guarantees 98.12% over 30d window as measured by "search_slo" with: {
@@ -104,4 +106,6 @@
     search_slo_param_4: "archived",
     req_1_field_0: "vglcahrva"
   }
-  Escalates to "@slack-data_0_7-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-data_0_7-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-data_0_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_0_7-oncall"

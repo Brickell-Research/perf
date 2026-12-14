@@ -83,7 +83,9 @@
     monitoring_slo_param_5: 28.51,
     monitoring_slo_param_6: 57.05
   }
-  Escalates to "@slack-commerce_18_16-oncall", "@pagerduty-commerce_18_16"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-commerce_18_16"
+  Escalates burn when above 6x for 6h to "@slack-commerce_18_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_18_16-oncall"
 
 "commerce_18_16_monitoring_slo_2":
   Guarantees 95.94% over 7d window as measured by "monitoring_slo" with: {
@@ -182,7 +184,9 @@
     billing_slo_param_4: 51.58,
     billing_slo_param_5: 47.9
   }
-  Escalates to "@slack-commerce_18_16-oncall", "@pagerduty-commerce_18_16"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-commerce_18_16"
+  Escalates burn when above 10.8x for 6h to "@slack-commerce_18_16-oncall"
+  Escalates silence when longer than 30m to "@slack-commerce_18_16-oncall"
 
 "commerce_18_16_billing_slo_3":
   Guarantees 97.01% over 30d window as measured by "billing_slo" with: {

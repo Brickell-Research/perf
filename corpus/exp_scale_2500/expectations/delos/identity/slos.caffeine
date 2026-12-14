@@ -6,7 +6,9 @@
     auth_slo_param_3: { key_0: 6480 },
     auth_slo_param_4: "pending"
   }
-  Escalates to "@slack-identity_6_15-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-identity_6_15-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-identity_6_15-oncall"
+  Escalates silence when longer than 30m to "@slack-identity_6_15-oncall"
 
 "identity_6_15_payments_slo_0":
   Guarantees 97.5% over 90d window as measured by "payments_slo" with: {

@@ -234,7 +234,9 @@
     req_2_field_0: false,
     req_2_field_1: "caxbxqwaucroav"
   }
-  Escalates to "@slack-platform-oncall", "@pagerduty-platform"
+  Escalates burn when above 14.4x for 1h to "@pagerduty-platform"
+  Escalates burn when above 6x for 6h to "@slack-platform-oncall"
+  Escalates silence when longer than 30m to "@slack-platform-oncall"
 
 "platform_checkout_slo_13":
   Guarantees 97.3% over 30d window as measured by "checkout_slo" with: {

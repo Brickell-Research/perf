@@ -145,7 +145,9 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 273
   }
-  Escalates to "@slack-data-oncall", "@pagerduty-data"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-data"
+  Escalates burn when above 5.6x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_13":
   Guarantees 98.34% over 30d window as measured by "rate_limiter_slo" with: {
@@ -202,7 +204,9 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 262
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_18":
   Guarantees 99.92% over 30d window as measured by "rate_limiter_slo" with: {
@@ -214,7 +218,9 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 202
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-data-oncall"
+  Escalates burn when above 6x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_19":
   Guarantees 97.67% over 7d window as measured by "rate_limiter_slo" with: {
@@ -237,7 +243,9 @@
     rate_limiter_slo_param_5: "canary",
     rate_limiter_slo_param_6: 186
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_21":
   Guarantees 96.59% over 90d window as measured by "rate_limiter_slo" with: {
@@ -249,7 +257,9 @@
     rate_limiter_slo_param_5: "test",
     rate_limiter_slo_param_6: 263
   }
-  Escalates to "@slack-data-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-data-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-data-oncall"
+  Escalates silence when longer than 30m to "@slack-data-oncall"
 
 "data_rate_limiter_slo_22":
   Guarantees 97.08% over 30d window as measured by "rate_limiter_slo" with: {

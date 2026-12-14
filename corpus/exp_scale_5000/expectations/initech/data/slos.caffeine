@@ -187,7 +187,9 @@
     monitoring_slo_param_5: 48.72,
     monitoring_slo_param_6: 28.9
   }
-  Escalates to "@slack-data_18_7-oncall", "@pagerduty-data_18_7"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-data_18_7"
+  Escalates burn when above 5.6x for 6h to "@slack-data_18_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_18_7-oncall"
 
 "data_18_7_monitoring_slo_1":
   Guarantees 96.68% over 7d window as measured by "monitoring_slo" with: {
@@ -272,7 +274,9 @@
     req_0_field_1: true,
     req_0_field_2: 48.52
   }
-  Escalates to "@slack-data_26_7-oncall", "@pagerduty-data_26_7"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-data_26_7"
+  Escalates burn when above 5.6x for 6h to "@slack-data_26_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_26_7-oncall"
 
 "data_26_7_messaging_slo_2":
   Guarantees 97.75% over 90d window as measured by "messaging_slo" with: {
@@ -352,7 +356,9 @@
     users_slo_param_3: ["fsnfwqo", "jcmavjzetssc", "ampkupu"],
     users_slo_param_4: 75.58
   }
-  Escalates to "@slack-data_26_7-oncall"
+  Escalates burn when above 14.4x for 1h to "@slack-data_26_7-oncall"
+  Escalates burn when above 6x for 6h to "@slack-data_26_7-oncall"
+  Escalates silence when longer than 30m to "@slack-data_26_7-oncall"
 
 "data_26_7_users_slo_2":
   Guarantees 95.28% over 30d window as measured by "users_slo" with: {

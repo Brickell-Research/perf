@@ -36,7 +36,9 @@
     inventory_slo_param_7: { key_0: false, key_1: true },
     inventory_slo_param_8: 9
   }
-  Escalates to "@slack-infrastructure-oncall", "@pagerduty-infrastructure"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-infrastructure"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_inventory_slo_3":
   Guarantees 97.35% over 7d window as measured by "inventory_slo" with: {
@@ -181,7 +183,9 @@
     shipping_slo_param_7: true,
     shipping_slo_param_8: false
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 21.6x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 10.8x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_shipping_slo_6":
   Guarantees 96.31% over 90d window as measured by "shipping_slo" with: {
@@ -274,7 +278,9 @@
     req_3_field_1: 5067,
     req_3_field_2: 4169
   }
-  Escalates to "@slack-infrastructure-oncall"
+  Escalates burn when above 16.8x for 1h to "@slack-infrastructure-oncall"
+  Escalates burn when above 5.6x for 6h to "@slack-infrastructure-oncall"
+  Escalates silence when longer than 30m to "@slack-infrastructure-oncall"
 
 "infrastructure_notifications_slo_4":
   Guarantees 97.5% over 7d window as measured by "notifications_slo" with: {

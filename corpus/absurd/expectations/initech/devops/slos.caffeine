@@ -270,7 +270,9 @@
     checkout_slo_param_9: 1228,
     checkout_slo_param_10: ["osndtnedsle", "djyjzpsajzvt", "yhmcalahh", "vjbnpnlcnl"]
   }
-  Escalates to "@slack-devops-oncall", "@pagerduty-devops"
+  Escalates burn when above 16.8x for 1h to "@pagerduty-devops"
+  Escalates burn when above 5.6x for 6h to "@slack-devops-oncall"
+  Escalates silence when longer than 30m to "@slack-devops-oncall"
 
 "devops_checkout_slo_18":
   Guarantees 95.84% over 7d window as measured by "checkout_slo" with: {

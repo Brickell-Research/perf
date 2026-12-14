@@ -76,7 +76,9 @@
     req_3_field_0: 24.65,
     req_3_field_1: "hmuzuxmoqmgbnh"
   }
-  Escalates to "@slack-payments-oncall", "@pagerduty-payments"
+  Escalates burn when above 21.6x for 1h to "@pagerduty-payments"
+  Escalates burn when above 10.8x for 6h to "@slack-payments-oncall"
+  Escalates silence when longer than 30m to "@slack-payments-oncall"
 
 "payments_storage_slo_6":
   Guarantees 95.86% over 7d window as measured by "storage_slo" with: {
